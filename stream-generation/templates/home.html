@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uber Streaming Data Platform</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family: Arial, sans-serif;
+            background:#f5f7fa;
+            color:#333;
+        }
+
+        .hero{
+            background: linear-gradient(135deg,#c8102e,#8b0000);
+            color:white;
+            text-align:center;
+            padding:80px 20px;
+        }
+
+        .hero h1{
+            font-size:42px;
+            margin-bottom:15px;
+        }
+
+        .hero p{
+            font-size:18px;
+            max-width:800px;
+            margin:auto;
+        }
+
+        .container{
+            max-width:1100px;
+            margin:auto;
+            padding:40px 20px;
+        }
+
+        .card{
+            background:white;
+            padding:25px;
+            border-radius:12px;
+            box-shadow:0 4px 15px rgba(0,0,0,0.1);
+            margin-bottom:25px;
+        }
+
+        .section-title{
+            color:#c8102e;
+            margin-bottom:15px;
+        }
+
+        .tech-grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+            gap:15px;
+        }
+
+        .tech{
+            background:#fafafa;
+            border-left:5px solid #c8102e;
+            padding:15px;
+            border-radius:8px;
+        }
+
+        .btn{
+            display:inline-block;
+            background:#c8102e;
+            color:white;
+            padding:14px 30px;
+            border-radius:8px;
+            text-decoration:none;
+            font-size:18px;
+            margin-top:20px;
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            background:#9c0c24;
+        }
+
+        .center{
+            text-align:center;
+        }
+
+        footer{
+            text-align:center;
+            padding:20px;
+            color:#666;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+        <h1>Uber Streaming Data Platform</h1>
+        <p>
+            Real-time ride booking simulation powered by FastAPI, Azure Event Hubs,
+            Databricks, Spark, Delta Lake, and Power BI.
+        </p>
+    </div>
+
+    <div class="container">
+
+        <div class="card">
+            <h2 class="section-title">Project Overview</h2>
+            <p>
+                This application simulates Uber ride bookings and streams ride events
+                into Azure Event Hubs. The data is processed through a modern Lakehouse
+                architecture for analytics and reporting.
+            </p>
+        </div>
+
+
+        <div class="card">
+            <h2 class="section-title">ITI Graduation Project</h2>
+            <p>
+                Developed as part of the Information Technology Institute (ITI)
+                Data Engineering Track. The project demonstrates real-time data
+                ingestion, streaming analytics, medallion architecture, and
+                business intelligence reporting.
+            </p>
+        </div>
+
+        <div class="center">
+            <a href="/book" class="btn">Book a Ride Now</a>
+        </div>
+
+    </div>
+
+    <footer>
+        Powered by FastAPI | ITI Graduation Project
+    </footer>
+
+</body>
+</html>

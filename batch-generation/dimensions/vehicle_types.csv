@@ -1,0 +1,6 @@
+vehicle_type_id,vehicle_type,description,base_rate,per_mile,per_minute
+1,UberX,Standard,2.5,1.75,0.35000000000000003
+2,UberXL,Extra Large,3.5,2.25,0.45
+3,UberPOOL,Shared Ride,2.0,1.5,0.30000000000000004
+4,Uber Comfort,Comfortable,3.0,2.0,0.4
+5,Uber Black,Premium,5.0,3.5,0.6000000000000001

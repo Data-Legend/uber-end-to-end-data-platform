@@ -1,0 +1,2001 @@
+vehicle_id,vehicle_make_id,vehicle_type_id,vehicle_model,vehicle_color,license_plate
+6f9bc732-f138-4bd0-af23-7d741ef98cd8,4,2,Malibu,White,xMv-2801
+b5e1483f-8f4c-40d3-a08c-ab811cab03f2,7,4,S-Class,Deep Red,srE-6875
+654c4085-b55c-4d76-89c0-7ba6397c2b6c,3,1,Edge,White,EZp-8150
+776f0d45-898c-477b-a50c-3b987f484891,6,1,7 Series,White,XoO-9129
+9d14dc2c-501d-407e-8c20-f436d33988e9,4,5,Equinox,Dark Blue,DUh-3678
+7b484b2d-a7f2-43e6-a83e-32b834b2705a,4,2,Silverado,Red,dyg-3365
+832c1edc-f7ad-4a7d-8911-c3ca17510a7a,7,4,GLE,Red,AGn-3278
+39563f1d-4df0-40f4-8368-b63d4e178e94,3,2,Mustang Mach-E,Blue,TKe-2176
+33882d25-1e49-4bfb-bb87-000cbd47d281,1,1,Corolla,Blue,WOu-2682
+0369772b-3306-4b00-8215-3b72b1f1df89,2,5,HR-V,Black,puF-5268
+b0f4878b-d8c5-49f2-8ccc-8dd555c385b9,5,3,Maxima,Glacier White,ggC-7153
+4e66e839-828e-4be8-b12a-3557e250c232,3,1,Fusion,Dark Blue,NpS-1162
+4d01b633-ef53-4ba6-9c7d-942f6e3278ad,3,5,Fusion,Dark Blue,MvD-4933
+e5f00d93-7b83-45ed-aac2-53e1d7a46718,6,2,X5,Blue,rez-7258
+924fcd0d-3c6b-4420-ab3b-e396246825b2,1,5,Corolla,Pearl White,iiH-8338
+9377e2f0-7ae3-42e8-b798-f7e09c332e37,5,4,Maxima,Pearl White,CpZ-5544
+22974ae0-8659-4e9b-85a7-f985975a7e63,5,1,Pathfinder,Black,hna-2204
+6971d30d-b387-4096-865a-f8cf8b32410b,4,5,Malibu,Pearl White,FGX-3532
+a5aa64d7-09d4-4187-bb46-d6d828c8a2d4,6,4,X5,Dark Blue,hKd-3054
+8e23216a-288f-45d3-bfe7-6f2af690f51b,7,4,GLC,Dark Blue,JbV-2349
+5a1f2910-4d90-4d42-9389-a0cf516d5a1e,5,3,Altima,Pearl White,pvw-1277
+c4103b01-54ca-48f4-8a57-d8537feec7ce,2,2,Accord,Midnight Black,vba-6499
+8eb43fde-23bd-4da9-9016-0f1b7d0ca478,7,4,C-Class,Midnight Black,eCK-4779
+3584eeb3-9ee8-45e5-94fa-6ec3b2e40b01,3,1,Fusion,Red,izk-8791
+4c436a07-dda8-4450-836e-6d34a4e5d5fb,2,4,Civic,Deep Red,TGW-0800
+4b5582a8-0f17-4924-8b83-f7659e850ae4,6,3,X3,Silver,IWf-1626
+85ed1324-0c9a-438a-af6e-334b40c95bda,7,3,GLE,Glacier White,FXD-7170
+3308d06f-61c3-4ddd-9ac7-25b1dabbbdf1,6,4,X3,Deep Red,Dyg-1732
+8003f837-8382-4c15-af03-4baaca99efb4,1,5,Prius,White,yRs-1187
+d75b7f90-4b34-4159-bfd4-b7e47c7e7410,4,4,Malibu,Silver,PWu-1505
+fdc1279f-9ab3-45f7-98ff-80b9e7f6ba4f,4,3,Malibu,Pearl White,mLD-5812
+4098c614-c4ff-4efa-aba4-d11cdee69f99,4,4,Silverado,Red,YdQ-2520
+c6a586ee-98c0-464c-b225-d5802ce8990c,6,2,X5,Glacier White,ONK-3383
+fca9ecc6-3552-4977-9ab3-d74c73c84e7a,7,2,E-Class,Pearl White,CLh-3833
+ceb80b5f-71fe-4ad4-8e7e-3b6f82fa9484,1,3,Corolla,Red,otH-0554
+51f7bd91-3194-44a2-b827-c8a8e1b502f3,3,2,Mustang Mach-E,Glacier White,SOj-4629
+c82be29f-d229-4e55-b7c0-151a5622f8d9,1,3,Camry,Blue,WXD-2618
+8e507cdf-ae4d-47c8-9f2e-7a7687cbb57b,6,2,5 Series,Pearl White,kAp-2590
+ef73b726-43e5-4253-b167-1c978b4ee7dc,7,2,C-Class,White,mvq-4439
+4017bdc0-66e6-4e83-ac30-1798c310744f,7,1,E-Class,Black,BGd-7985
+b91ddf4b-9890-46cc-8e58-83ac41634943,3,4,Explorer,Glacier White,fFx-5054
+35482bd5-4a8e-465d-8498-8799544030f3,2,1,CR-V,Black,qsB-4432
+271a0856-5b4b-4dcc-a8ee-ff5919d41809,3,5,Fusion,White,WTU-5229
+0a6daa30-aed4-4e4e-ac8f-4bb7f079182b,4,4,Suburban,White,ErP-7312
+cc808283-a960-4a6d-aae7-d5b554a92ee8,1,2,Highlander,Pearl White,wOP-6020
+b1c28329-2c4a-4510-8119-f4c7a0c6d690,7,3,GLE,Midnight Black,xLI-1056
+b47b5d9d-00cc-4a81-ab42-b2e8764b3ee8,5,3,Rogue,Dark Blue,oQq-2694
+488f8307-63d0-4aae-b6df-68941f7b3b82,1,4,Prius,Dark Blue,QqA-2588
+cf55ec65-0e87-45dc-b32f-e510108c84a3,2,3,CR-V,Glacier White,Dfn-8797
+67528dac-ee44-4dc1-85ec-49bc97fd6b04,7,1,C-Class,White,QcK-6649
+137c228e-f468-4195-856b-d4bd921895f9,2,2,Civic,Silver,wOx-7285
+39527dd7-a424-4c38-a4c2-d081210f4baa,3,3,Fusion,Gray,yzX-2276
+f5a8f32e-cece-47c7-81a4-b1720538b94e,1,2,Corolla,Red,EoL-7805
+793d9660-963d-4770-b4a0-c2e5aff497d7,5,2,Pathfinder,Midnight Black,sjq-7011
+36073b4c-9e79-4968-8390-d0a9c6784d75,3,2,Escape,Red,CTz-6255
+01ac62d7-bc59-44ff-85aa-5b4a59284f8c,3,4,Edge,Pearl White,pPT-0001
+fa3986f7-37e3-4c82-83f3-7038a93d7233,6,3,7 Series,Pearl White,sKX-2943
+20f8bf2e-2860-4b32-8d72-a771d97f5051,2,1,Accord,Black,mQG-6095
+00f2d124-d22e-48eb-a150-31fce55776bd,5,2,Pathfinder,Silver,Xza-2888
+a3bb3716-2993-4e30-ba7c-d57ce6b027b3,1,1,Corolla,Pearl White,zBz-9369
+608347b4-f5c6-47e7-802d-c6924bc07972,2,1,Pilot,Gray,FQn-4812
+76b0a02f-8f63-4b66-ad65-d4c605e743db,1,2,Corolla,Red,MGu-6499
+237bb097-9e20-4fa4-a7dc-28da3edf25a8,5,5,Pathfinder,Midnight Black,jvz-7733
+822a68a9-3749-493a-8dfa-88672d575808,6,2,5 Series,Gray,Lkv-4588
+be009d1a-d618-428f-9ffc-97e2da3b378c,3,4,Mustang Mach-E,Silver,Syp-8696
+d245a8cd-6863-40d7-9127-682e55cdc3d9,2,1,CR-V,Red,Bgp-4020
+a38634fb-9dcc-4b4a-8b2b-d51a140ba9a8,7,1,C-Class,White,tbE-7941
+fd590977-1791-40f3-a924-856bba70f7e0,5,5,Rogue,Blue,pZl-6531
+dd03947e-1ae4-4274-af37-90b915bbd03a,2,2,HR-V,Deep Red,YJz-5143
+5c03ace3-98f1-4295-9f08-dca17aae9d83,5,5,Maxima,Deep Red,SAX-6339
+b25b3571-46cd-4e31-abc5-c97ebee98167,4,4,Tahoe,Pearl White,Ujr-9833
+667e7f8c-1947-477e-baf8-cd9d9e8ed410,6,4,7 Series,Blue,xOn-4833
+3ff91681-fecd-40cd-9793-8459226880ec,1,3,Corolla,Glacier White,uyw-2960
+9c28e9d7-baca-4c05-9dd9-5e53d3e02693,5,2,Sentra,Black,VaR-4996
+95910d08-8df2-4d43-8372-0233835fa8a1,3,2,Edge,White,nlv-4782
+bc5f7b39-c527-448f-8d1f-867c7e27dac6,6,5,X3,Gray,EMe-5045
+645026d3-7712-41eb-8da9-041c76208ef3,7,5,GLE,Blue,euy-8660
+3049a705-468c-4b10-8ed5-71868610f512,4,5,Malibu,Red,ujk-4121
+029eae3d-21f4-41d5-85a3-38141072bab4,6,5,7 Series,Dark Blue,Nlm-5990
+9e98a18e-339a-447e-911a-1ca2dc4ceb12,4,4,Tahoe,Midnight Black,wzK-7214
+1fefc61f-1781-4158-9f53-658b833c3136,2,5,CR-V,Dark Blue,NTg-6606
+88f0855f-ff6e-4290-b32d-5cf7a50f6d9f,3,1,Explorer,Dark Blue,NrA-0971
+8a9a299e-0577-46b0-935a-a90bfd8bc885,6,5,X5,Deep Red,fox-7624
+03dd07ea-c3bb-4c7a-904c-636c7751cba9,7,2,GLE,Midnight Black,nbK-6295
+4effe4a3-9ae3-4221-ba92-a7629d3b6227,2,1,HR-V,Midnight Black,Ipn-4757
+763c3344-b1b2-40a4-a4ed-484f8f246947,1,1,Prius,Red,kcL-1336
+5f905196-c857-4822-a201-b443dd9282f6,3,4,Edge,Black,QlW-7395
+8e922be7-2954-453f-aff5-ee08c76180db,5,1,Pathfinder,Black,pto-0118
+12d2b4ae-752a-49de-8ff5-4dd54134d9a0,7,5,GLE,Glacier White,oHB-5101
+85805056-25e3-446f-ab83-57a39ab8b2ce,6,3,7 Series,White,OPx-5791
+b164be39-e953-4d30-8257-bd2e6b0de3b2,3,2,Fusion,Silver,mqm-5317
+8a8c4387-40b8-48ec-b9a2-205d226de3f0,2,5,Accord,Glacier White,WOG-8772
+758d4f31-e6b5-45ba-ae91-77d412dce8f6,1,3,Corolla,Midnight Black,hZu-0970
+b536d2d0-1c71-42d2-bee5-0b58529e4bb2,3,5,Escape,Gray,JFy-3596
+0666f2f3-bd8d-43cd-af2a-503359bff274,5,3,Rogue,White,wdK-6974
+163b4f95-6a33-46f6-ba08-f477978096f9,7,2,E-Class,Gray,Eky-6870
+c64d972e-07ef-45d8-9cdb-f1f7b181d070,6,1,7 Series,Deep Red,Izz-4446
+243d3d4d-0be5-4e0f-8ead-93d5762ececd,7,3,S-Class,Gray,NaR-3671
+98dba570-52da-4b9b-94de-7407e42b3f48,2,1,Civic,Black,KpT-4551
+bc9815ba-4cd4-410b-a14a-0487f2af9b6b,4,5,Equinox,Glacier White,Iib-1389
+38b0ea1e-d837-4f4b-9e23-1a182a68628c,6,2,3 Series,Black,vlX-0576
+3aa3b3c0-d71c-4e2b-9bf6-5d4e825ece6e,5,3,Rogue,Blue,MFs-1989
+66414ab9-bb04-43d6-ad78-944e0291a1db,6,1,3 Series,Dark Blue,ViD-7522
+d905ec0e-fed4-4a6e-b659-ccf9f8fb9284,6,4,3 Series,Midnight Black,HRd-3531
+b6eae94f-9cf5-4bf7-a1c8-c7b9f7101487,2,2,Accord,Pearl White,Gwx-9742
+771fbe59-0680-4311-95ab-abea274c2928,5,2,Rogue,White,bDw-3636
+de680ee5-bb45-4e65-a27d-8ecb4c8fea63,7,4,GLE,Blue,hAw-2645
+99dd07f1-4186-416e-9e24-10e548b64896,4,5,Suburban,Black,kGc-8723
+f4470c70-81a9-4fb9-b332-8f82f5b85522,2,3,Pilot,Silver,Asr-6791
+8d9f6a40-5635-4cd4-bf09-80311f192c62,1,5,Camry,Red,SdB-2727
+53c5659d-7d6d-4cfe-9d58-e820c6d8f6a3,2,4,Pilot,White,JnR-2170
+3d3941aa-9af3-4cca-ac1a-dd18626dd154,7,2,S-Class,Blue,Bru-0400
+53b91720-538e-462d-929f-7c5f8716bc88,4,1,Malibu,Red,eUy-6346
+d9c8e1c5-c1d1-4e46-bce5-578bd16a0e22,3,2,Escape,Deep Red,psO-3446
+6758a321-adf2-44b2-a5bb-71d3ad23b426,1,5,Corolla,Pearl White,qSf-4742
+f611ac2f-3876-421d-96c5-84673c6be566,1,3,Corolla,Gray,gCq-8669
+88e33f94-eb88-4c52-a79c-e6c3aa695ca7,4,2,Equinox,Pearl White,VnE-7959
+82c007a9-59a4-4c22-a85d-26af2961821f,1,4,RAV4,Red,XEb-3791
+b05d42ae-00d5-4c46-ba53-800c04c9f12a,5,1,Rogue,Gray,nRH-0895
+568fe0f3-f1d3-4d5b-9673-3664ab6b117b,1,3,Camry,Dark Blue,xmL-3378
+1902807d-65e3-4cf1-b469-dd4229602da4,6,2,3 Series,Black,hnM-0642
+0d635485-46f6-46af-aa13-f39092518191,2,3,Civic,Deep Red,nia-8588
+de9bbf00-63e8-41a8-82e5-edab0067a0fc,5,3,Pathfinder,Silver,hPU-8959
+d24fd9c1-b9e3-4e93-83aa-b066742b6a3b,3,5,Mustang Mach-E,White,qNl-8158
+b5367dc4-5de6-4af1-9557-0b6f53208aca,7,2,S-Class,Dark Blue,iZt-1471
+2add09de-95ce-4ecb-a23c-486bafbd36ba,3,5,Mustang Mach-E,Midnight Black,DnY-3685
+04104bf8-a9d8-4bbe-9f53-79292e8494eb,2,5,Accord,Red,hKb-9104
+94f69c8c-fe57-4ec0-805b-63081bc3d12d,4,4,Suburban,Gray,QEY-3961
+6286aa88-4b7b-4edb-9ab3-eae5bd07f938,7,1,GLC,Black,ioR-6340
+b87def02-1cf6-40f1-99bf-56263bde56a5,7,4,S-Class,Dark Blue,Kei-0415
+20648064-04aa-46a2-a974-6435bb1e76f4,4,4,Tahoe,Midnight Black,YFs-4200
+7518f4e5-48de-48b3-b20b-326c039eda65,1,2,Prius,Glacier White,akt-1867
+16d5ff5e-f289-4b71-abf3-4b489d6f8bc2,3,4,Mustang Mach-E,Midnight Black,Xek-7250
+c0b6e608-22f8-4d09-9184-3b492232dfe0,4,3,Suburban,Glacier White,MNq-5769
+c4c36520-7d30-4e41-94cc-ac1c7128df1c,2,1,Pilot,Silver,XWL-0013
+8ad31c77-9585-4447-8522-52e0c52f35a0,6,2,X3,Black,jLo-1612
+d31ddbed-8f50-4b8b-a8d2-0cb2aaeb46d3,4,1,Silverado,Blue,tvL-7352
+eb5cc6a6-637c-4e5a-a0d2-46bb7837b0ae,7,2,S-Class,Gray,qAU-0629
+41d91743-8c16-481b-bec7-f4c7e0121b31,2,3,Pilot,Dark Blue,Zqh-9543
+b1646f30-cbec-4862-9154-28597e5972b3,5,1,Rogue,Black,PzC-7275
+fb763fcf-81af-4059-ba8c-74a86526090f,6,2,X3,Silver,GPn-5462
+7194b177-d999-4d0f-a127-4b3a72fbbd41,6,2,X3,Glacier White,MUH-6280
+5adbc0ea-4360-45a9-9cf9-2657c49ed4fa,5,4,Altima,White,ugY-6240
+1d276a5e-574d-4b65-94c2-5eb88488383a,4,4,Tahoe,White,raB-6632
+73f441ed-140b-43ec-8df8-a9d35d49646b,6,3,3 Series,Midnight Black,Wgb-3450
+532cd51a-8a64-4666-bed5-4b4b48504f0d,2,3,CR-V,Dark Blue,ocZ-0391
+007bf532-1d0b-4548-8392-40ad418ceef1,5,3,Sentra,Dark Blue,xOr-7015
+56c0e06f-79a0-4226-9051-25334cd139f9,7,5,C-Class,Blue,BqX-8825
+6791e268-aaad-4747-a72f-fcc18839e7dd,6,5,7 Series,White,okl-2615
+0d42986c-8c72-4359-8926-cad907305bdc,6,4,X3,Blue,ioO-4742
+4e3b17da-29ef-4e3e-9b08-fdbed275cfc9,6,3,X5,Red,RDA-7930
+09f27f5b-5caf-4d08-afcf-19d6e85c4ff0,5,5,Maxima,Blue,EPo-6355
+29ee9ed0-4bd4-4240-91d1-6e63296fdc47,3,4,Escape,Midnight Black,HWM-3485
+a39aaa8e-59ab-477f-bcc6-3062ba3f93c8,7,5,GLC,Gray,GFk-0898
+9e60b4c9-fa5f-459f-a0b1-d2181d4d2701,7,4,GLC,Midnight Black,TSQ-0107
+4fe228e7-c7c2-404c-b6df-d4a15a2a18ee,7,3,E-Class,Black,sWV-1049
+2f7360a8-ec65-4d33-acf3-3dab74244c83,4,4,Equinox,White,RWy-7897
+263f1d68-54ca-41f7-8b49-43dfdd9961b0,7,1,C-Class,Gray,Jta-3103
+5404454f-2dc4-44ee-ba11-8578dcadab8e,5,3,Altima,Black,Viy-1053
+2d82b30a-d7b4-445e-bd9b-cb11a6f3ccb4,1,3,Prius,White,Rdb-1434
+7f50ab33-7990-40a7-af52-86a6405730a4,6,5,X5,Dark Blue,RzY-0657
+42fe8073-22d8-4c8c-a487-1cc69ec68535,3,3,Escape,Pearl White,Wlv-2806
+f40aa867-ae01-47fe-8b2c-da9225e7907f,3,3,Edge,Gray,cXp-2496
+3e9f1d1b-279f-43ef-81db-c61ca87dd22f,6,4,X3,Dark Blue,lpH-1369
+da56f808-1d71-4358-b4d9-16fb66453ff2,1,4,Camry,Red,piO-1680
+82c7337a-19f7-46e7-a784-9e4fcdf59075,6,5,X5,Black,Epm-1240
+deb016fe-b415-41b6-8c5a-8fd601d499a8,5,2,Sentra,Deep Red,Cmz-9051
+8de0d47a-6536-4f42-980a-151d830f4a99,1,1,RAV4,Black,lIA-5781
+ef84fd1c-d854-42e9-b7f1-1cb191c52ff1,7,5,C-Class,Blue,hbn-6083
+02d6de04-3887-449d-a840-92d6a395daaa,3,5,Escape,Silver,KUC-4126
+aa2fe8f9-d402-41df-b392-18ad626d8fdb,6,3,7 Series,Silver,yMe-0850
+7106679f-fc6b-42b9-aa2c-75e924339a10,6,2,X3,Silver,OMR-5485
+1af0cd43-2cf2-4717-a97d-2993cdc4c74b,5,3,Sentra,Pearl White,bMk-1588
+f10a6ce6-d24f-4085-ba54-de71082afed9,6,4,X5,Glacier White,AtM-1089
+f3327bcd-ac5d-4f3d-8cb8-76394369e7eb,7,4,C-Class,Pearl White,NaZ-6622
+90b9c3a0-9d7a-436e-a31d-c9a618be19a1,5,1,Maxima,White,zFh-7576
+888388e1-6b9e-4357-abed-c7a6c8039670,1,5,Highlander,White,OQP-6022
+3036766a-58ba-4ce9-b63a-750adf59f173,5,1,Maxima,Gray,Rfa-9056
+e2165cbe-0953-42af-81cd-60244f94d7a3,3,3,Escape,Gray,cuo-3139
+1aa60a4b-553a-4489-8c22-48fce372558b,3,4,Explorer,Blue,tKP-1154
+054179f5-110a-416e-a064-6154dbd20898,3,4,Explorer,Silver,ipM-9505
+1f30272f-9e43-42e1-9ad1-602b3217b7a5,4,3,Suburban,Pearl White,Utd-8450
+45090e13-e4ec-4372-af5f-431971b7bdb5,4,4,Suburban,Pearl White,ShN-5064
+38ed8ed0-c27a-4587-aca9-868eca992c8a,3,4,Fusion,Glacier White,wMh-9863
+998d0ecf-4031-4557-b673-ca274b1a050b,2,5,Accord,Pearl White,pvb-8190
+867245ab-bdec-4d08-a58d-da3f0eec0073,6,2,7 Series,Blue,dby-8357
+c1f4b71e-5bfd-4bf3-b986-967630dc8dbd,1,1,Corolla,Dark Blue,Aek-5931
+5bb17252-b8da-41d0-bb84-e07a60acc223,7,4,GLE,Gray,hlo-6508
+f5853ff6-a3da-4523-8208-1513e71cdb19,7,1,GLE,Glacier White,zHG-0900
+a7a3c05d-a338-44da-b553-e5b8d521a4b8,5,2,Rogue,Glacier White,tzK-7349
+200b3b40-c683-4829-b23d-80ca5fa40ca0,3,3,Mustang Mach-E,Pearl White,Nxm-7215
+97ad65d6-f60e-4299-950d-346b17d5bc70,3,1,Fusion,White,YMn-9219
+cf145ef2-28c4-4f21-bd97-223c98ec45be,6,5,7 Series,White,jVf-3778
+596c0bf3-a029-4177-abff-a91db07e551c,1,2,Camry,Deep Red,ims-2962
+701b89ff-39db-4c05-bd08-6d43b65503ef,2,5,Accord,Midnight Black,uJh-3527
+f4800ef9-b107-47ef-adc2-14ba1dcad28e,2,2,Accord,Blue,XHz-8855
+c6392409-80ce-44d8-a8d8-0eebef047273,1,1,Corolla,Red,lrv-1672
+f79d7ed8-2b47-4979-98b3-4619b5510ec5,4,5,Suburban,Dark Blue,Xtl-9091
+4093f06c-3661-47e7-998a-6223cc7ef6c7,3,1,Fusion,Blue,VGJ-3291
+96e172d9-924d-4a88-a127-fc5867887614,1,3,RAV4,Blue,xiG-9827
+2c99eb4e-2938-4b03-9a53-74b491938095,6,2,X5,Dark Blue,gYd-6278
+03a945f5-d621-4b95-968e-ef35bf799b08,6,4,5 Series,Gray,hMh-9013
+c954af49-6348-49d8-bd84-1b20c7108552,2,1,Pilot,Blue,kvL-9465
+971d1b33-3937-45f6-afa5-b68063b08cf9,6,2,X5,Dark Blue,WRE-5085
+ce66274a-e4de-4319-8220-58fa2a607528,7,1,E-Class,Blue,DfX-2163
+1bbe0384-f27a-4a2f-a1a7-3a994ae3e570,2,4,Civic,Glacier White,DZj-7015
+c2fcdfb2-7841-4cd1-aa3c-475f180ce384,7,1,S-Class,Gray,UnB-4812
+95373dcd-cf83-4a01-85a0-0cc8eb235801,2,2,Civic,Pearl White,PaV-9156
+9e3f5f3f-c93d-4a5d-aef1-b3618aaecfd6,4,2,Silverado,White,ytD-4550
+98845927-6016-4ba3-9352-07f6409dc922,2,2,Civic,Deep Red,hpU-8138
+f7d046aa-6e6d-4980-983e-c5a1970fa564,6,4,3 Series,White,KAp-3109
+8f9500b6-1d53-4ef6-8887-4544deebeffc,5,3,Sentra,Red,pvy-7436
+4ef0facc-c98a-406d-8d32-4cd3ea5b756f,7,4,E-Class,Gray,oSS-3792
+e45d336e-9a9e-43b7-9090-0aa5b7c0522a,3,4,Mustang Mach-E,Black,ZQG-0690
+135bba4b-edd4-481d-9ab7-71bf5ad8d667,4,1,Malibu,Dark Blue,dpC-2833
+c5b684fe-97aa-4254-8161-9e1249a80b21,1,3,RAV4,White,pTa-8770
+7f54f46f-8a91-4c5a-81dc-66bd207408d0,4,1,Equinox,Gray,ZFN-6068
+76536da0-5da3-4922-a5ae-8dd95ec96253,3,2,Mustang Mach-E,Gray,dVE-7845
+ca1708f1-acbe-474d-a2cd-f5138720ea93,2,1,Accord,Glacier White,UFO-7464
+70eed2c3-5bca-42ce-9f44-c65e262e3cbb,3,5,Escape,Dark Blue,tNV-2567
+55dfb01a-b6f1-4982-8ee4-88ce0b27a0ff,2,2,HR-V,Midnight Black,SCq-9672
+1e197af2-5226-461f-a34b-763666338429,3,2,Fusion,Black,lRg-0868
+c677cbaf-3b35-4cea-a2e3-d3b180879f6c,6,1,5 Series,Dark Blue,XGW-7706
+bf182e1a-12ad-4879-901a-ca9872879995,2,2,Civic,Deep Red,lrY-5192
+e2f0c408-c64d-4365-afc8-d5f99e5bd558,7,2,GLC,Red,edm-6022
+6c8cd793-a036-4941-aced-787c05cbf300,3,5,Fusion,Glacier White,ODc-3279
+9ddcb5b3-9f0b-43de-96c1-1e297e32e523,5,1,Sentra,Dark Blue,Uyi-1954
+6039fd51-3316-42ad-93bc-9656e430eee2,1,1,Corolla,Black,TLn-9664
+88aa5c0e-e5ef-4cc6-9045-e3a299e8db4a,1,2,Prius,Dark Blue,kyb-2323
+a9498e9d-a023-4201-b0b2-81dca1e4cf0e,1,5,RAV4,Midnight Black,zkH-5483
+69561598-8117-44ce-8411-bb65524c63fc,5,4,Sentra,Dark Blue,LiG-4305
+77a3446c-6419-4f46-a56a-c826a160bbc3,2,5,Pilot,Glacier White,zSm-2000
+35235e13-7c14-41ee-a59b-25081ade3e95,5,2,Pathfinder,Pearl White,hkK-6916
+a985b87a-f832-4f99-8895-de0744f9bd6d,3,4,Edge,Gray,jot-1512
+3d40f705-90d8-4ea3-b037-335671723124,6,2,X3,Dark Blue,Jiu-7698
+e1affe46-30c7-41b3-baa6-b320e97e5367,7,4,GLC,Black,rif-1390
+829f59cb-fbc1-40e9-aa1d-01013b3fe3a6,1,1,RAV4,Black,qgl-8736
+1cfff5cf-c684-4a88-9c05-70556961ca22,1,2,Camry,White,oaW-7119
+cb7ee26e-fcba-47d6-800d-4a4a892d7201,6,2,X5,Dark Blue,ywc-8913
+26fcbc06-1a5e-468a-bd0f-621c498361e7,4,3,Tahoe,Glacier White,hoE-9724
+a8137a04-1777-47b4-ab18-70279fc4369b,2,3,Accord,Deep Red,AbD-5241
+b7ab95b4-b581-49f9-abbc-52377f0eaa91,7,3,C-Class,Gray,JJN-6389
+dcdd9aaa-baa6-48d3-9010-9924c6464fc5,1,1,Prius,Red,iLn-4751
+b37b5b7b-d272-4e60-8b85-588b08ac0b58,2,3,CR-V,Blue,mdO-6696
+11b8631d-1979-4dd8-b89a-949462c0e630,3,2,Escape,Pearl White,Fku-2816
+8a86d48d-5246-4d7d-8fd6-60a64d878184,2,2,Pilot,Midnight Black,QYO-4181
+4887ec80-610a-445c-b6b0-d48a102fc328,4,4,Suburban,Dark Blue,HRv-5995
+df8e725e-48d0-41e8-8241-363253369f38,6,1,7 Series,Gray,AVQ-8652
+bfecacdb-f3a6-4267-b83e-075cb4c40f32,2,5,Accord,Silver,yXA-1113
+59562716-722c-4d67-9a2b-571c47e34639,4,5,Malibu,White,uUd-1089
+c197bcfd-b076-4b4b-93d4-95e8abd11820,6,1,5 Series,Silver,Exe-0636
+1e92e8ea-be3b-48ca-a9c0-4a56138da1cf,5,3,Sentra,Pearl White,LAP-7160
+f9553ecc-4594-419c-85dd-5a4b7ec8b62c,6,3,3 Series,Glacier White,sdL-9031
+e287cfa3-5e36-4b82-b1cc-12ff79818918,1,1,Corolla,White,PCD-8151
+ac4f9397-7d09-426d-9f77-345b3acec848,5,4,Rogue,Black,jcF-1039
+0a16f8a8-9367-4a2a-8ee5-45a754e99609,7,1,GLC,Red,DGH-9455
+b5346d4c-fbda-4736-b247-1fe0768225a6,3,3,Escape,Gray,jMT-2172
+abdf8ffb-575d-4f39-9eb1-5277052aa120,6,3,X3,Red,RCa-0698
+a904bf50-6025-4215-a50e-3d9abdbc80ca,2,5,CR-V,White,Pca-5657
+3f331e37-d01b-4dc7-ad81-edc665491e14,5,5,Maxima,Red,EkK-4687
+efc4309d-8a0f-453f-b8b4-204f913e7efa,7,4,S-Class,Midnight Black,heu-3743
+880b372f-ded5-46ed-be2c-4f4bf242d1be,3,3,Escape,Red,OGZ-9950
+24ef763d-2b93-43b4-9c6b-d465de482fec,6,2,3 Series,Midnight Black,qOP-6660
+f74cd36a-3176-4563-b55f-85291dc41278,5,5,Altima,Red,FbQ-9245
+f0f95346-57aa-4b25-b7d3-744601a98b43,2,3,Civic,Silver,azB-5484
+06a52b85-fc4f-47ee-8dad-f8c49f87331d,6,4,7 Series,Black,tLe-4540
+064221c9-de30-42c2-8548-41eebee6dd1b,1,4,Camry,Midnight Black,Tmb-9036
+ba1eb3e7-d0a5-41b5-88f2-3f0ab9c4b0ec,2,4,Pilot,White,fbK-3730
+0b1f3c66-dcde-4b8c-bc17-286a7b965883,6,4,X3,Pearl White,VGs-2702
+c370a0f6-5a81-4b19-96dc-5d108e6b8570,5,2,Maxima,White,yti-9026
+d5b3f9a6-6e3a-4c52-a0e8-b4cb610a1028,5,2,Rogue,White,lCZ-8178
+7845ade7-e3dd-4a7b-9b33-218ab1c1d276,1,1,Camry,Glacier White,qIa-5061
+e4d8c75d-c093-44a0-8732-f1b3858d8249,3,2,Escape,Midnight Black,WEM-4491
+243549b6-5d0b-4b5c-8f83-0b7dfd7de384,4,4,Malibu,Pearl White,ppu-1542
+82eb5c6e-4c37-4c58-a7de-7e7875f4797a,5,3,Sentra,Black,TXz-7480
+c8c277f0-aa14-486d-bd9c-7d1943c1ecc1,6,1,X3,Silver,NmA-8350
+e755abea-4901-4455-8af1-de36a31a0c3a,5,5,Altima,Glacier White,UGH-8940
+d36cb02c-2c11-4433-9c30-343fbbf01e79,5,1,Altima,Silver,iUS-5919
+c37fd5a8-9440-4402-b921-d07f36646840,1,5,Highlander,Blue,rBj-5970
+23178d93-84c7-470c-80e6-cf4bf7bb317a,3,5,Fusion,Midnight Black,HOH-7540
+75ec3daa-932e-4d3a-b294-d095c115ce8d,7,3,S-Class,White,Uyt-9072
+18b677c7-f459-42b9-a0a5-99e2106b9092,4,2,Suburban,Gray,tGA-0839
+50c8e9e7-1d43-4686-bc51-535908066d18,4,2,Silverado,Blue,MVx-0114
+ac6452db-4055-403b-b63a-821d415d6361,1,4,Camry,Black,LBo-2981
+d53cb90d-8adc-4b75-b8f4-b4b15a27ae14,4,1,Equinox,Silver,QkJ-9765
+457cb0e4-56ca-45f6-98c3-e48b3fcfd2d8,4,3,Malibu,Deep Red,rrW-7656
+e1b8fd10-b79f-41cd-b710-e2def9a6b32d,6,4,3 Series,Deep Red,Fky-5512
+21593852-738e-46e4-bb7d-19ecd4862583,6,5,X5,Glacier White,sCZ-9042
+c8bd20a0-ded2-4727-bffc-98e5dfbe1918,1,4,Highlander,Pearl White,rSo-4390
+f968fc3c-a586-4980-8c5c-d369b7f8c334,7,1,S-Class,Pearl White,XNE-8925
+c87b503c-86ed-4f56-a8d5-8ef5037360a6,4,4,Tahoe,Midnight Black,bRY-6215
+bcde8e85-22f6-4baf-920b-82b06c571b40,1,4,Corolla,Glacier White,MQI-5248
+763750ab-d92d-4f6f-b424-2afb3ea7ef32,5,3,Rogue,Deep Red,lVo-6544
+ba9f2e6e-244e-44e2-b953-64a2611a11e7,4,1,Equinox,Silver,mhG-3722
+de91655f-a0c3-44fa-b566-96113efcb95a,7,3,S-Class,Gray,MdG-3116
+a1d98ba9-72f4-4a09-ba07-80a64f09c44c,3,4,Mustang Mach-E,Dark Blue,VYr-4914
+62def15b-3991-45d9-9b2f-09269db4ac7d,6,2,X3,Black,pZm-0309
+6f24cb61-d7f8-4c28-aa9f-8386a5d8ce0c,6,1,5 Series,Dark Blue,cYw-0695
+8f197b4b-4cbc-4422-a4a6-f6d578ad9e74,1,3,Prius,Silver,hOg-5853
+e199533d-9928-4a64-bb02-7ba408b86943,5,4,Rogue,Blue,OrO-2998
+8bef9c03-c546-4d01-98aa-8f77d51d81f4,2,5,Civic,Deep Red,qpu-6165
+f862c014-e099-4503-9059-71c7b528241c,1,2,Prius,Silver,rcA-9918
+187e1c8c-213a-45ad-a65c-a858b814041d,3,5,Escape,Black,HHb-5938
+b18dfbc9-13f8-4215-906a-2e50669b0f0c,7,5,GLE,Black,FtG-8200
+244d4fdb-292c-460e-9194-652126a33d58,2,4,Pilot,Silver,xCQ-8626
+7b9f7aff-f412-447b-a2c0-d3e95eb80d49,6,4,5 Series,Dark Blue,pMA-3104
+34b0112f-00d1-452b-94a1-ace72df66d42,6,2,X3,Silver,Wor-4318
+c8ade552-ca99-4392-90e2-fc624d8705d2,4,2,Silverado,Red,tYI-9301
+b9b3eaa4-ce40-4241-8b79-b213bbc2f8ea,2,5,Accord,Red,EFp-5713
+e77f9137-9bc1-4560-bbf5-c2b7fdd8f2b6,6,4,X5,Gray,HhZ-0369
+d3f1a97b-2f6b-4bea-957f-5c0f80a26e07,6,4,X5,Midnight Black,PNF-0178
+c09be9ee-3c3d-4df2-b781-54cac3c1f5fc,7,5,S-Class,Red,ein-5621
+07617e0f-233c-4f9a-b92b-83c092e276c3,7,5,E-Class,Glacier White,UQD-9348
+dba05816-01e8-403a-9ff0-631984858adb,1,3,RAV4,Silver,oki-5781
+093f3c38-8e6b-450d-b25a-d170d2f1c1f2,3,4,Edge,Dark Blue,PAJ-0052
+766f6e50-12c6-4e40-b060-410d1a51479b,4,3,Equinox,Red,rRt-3948
+60bec9c9-6d77-4ab8-8efb-7b123c5b5784,6,3,7 Series,Red,nvj-0882
+7496b5a2-4813-49c9-91cb-16c057d8d2e7,7,3,GLE,Silver,Ats-0653
+b0fdf8fb-66ce-41dd-9ee3-7201b10f3a6f,4,5,Equinox,Dark Blue,cRf-9168
+105b1c96-3ac6-4f30-a4a0-8d7d0eef3b0d,6,2,7 Series,Gray,Tpi-3034
+c1b50e11-606a-4a1c-be74-34af8b7d37e6,3,5,Explorer,Red,iHW-2955
+57666338-df02-4fdc-beb6-65103523bd30,4,4,Malibu,Deep Red,WNE-0866
+9489f60a-c22d-4a1c-be29-46205eb0f343,2,5,Pilot,White,qwb-2910
+1eaef4ce-2f38-4b3c-b1fc-bba5ee8cdc6d,7,3,E-Class,Glacier White,rjT-9039
+b511649d-ef18-4d62-933d-4f1208bdf132,5,4,Sentra,Silver,sQo-0961
+08634060-34e5-4822-a7da-b23dd5c55191,1,5,Highlander,Blue,Xde-5840
+3d6c39c5-0758-4074-8dfb-a334b59a1c02,7,3,S-Class,Gray,fpA-9158
+6c25d158-85d9-40dd-8cfd-a899eac7beff,2,3,HR-V,Deep Red,ehj-3102
+b1b2b62b-7cdb-4828-bab3-532077e850e1,1,3,Highlander,Red,CDx-7307
+4a3f828a-fc53-40db-aec6-e3aa2e696976,1,5,Camry,Black,bTn-1112
+31c4a97a-6f57-4c14-8beb-bfbf5cf185fa,1,4,RAV4,Gray,vqr-9125
+a765ed54-c08a-4096-955b-1bb21d0e96f0,5,4,Altima,Blue,uxZ-7466
+1707aeb5-8e30-4374-976d-23d1f7e81a0a,5,2,Altima,Deep Red,mXz-6399
+80df1b67-36d4-4eb0-88ac-34695b8781b7,2,2,Pilot,Dark Blue,RgE-2793
+5f0687c4-07ac-42f9-b4e9-63b2d176c317,5,2,Rogue,White,kdf-3174
+802a189c-b2fb-4336-b707-19b326c412e9,7,4,GLC,Pearl White,pDn-2060
+6fc4a1c5-7c36-4d75-b53e-c6825c3d9ca6,6,1,5 Series,Silver,ozM-7268
+c90e19e6-2423-443d-acf1-4f134bc24553,7,2,E-Class,Deep Red,nRh-6201
+d7351663-9e9f-409e-a2eb-15a745a6240d,3,3,Mustang Mach-E,Glacier White,pzk-1989
+73861361-69b5-4a0c-9e5f-0acc4732e6cc,7,2,GLE,Deep Red,eiu-0721
+8d7d933f-e4e7-4fad-b8ab-51df2efc431c,4,4,Malibu,Gray,ocb-8681
+369ce6af-0d9e-4445-8189-35a0f47db823,1,3,Corolla,Pearl White,KEH-3077
+4ff6c7b4-b181-4bbb-9812-367abff4395d,6,3,7 Series,Gray,URI-2597
+ec50d335-54a4-47c6-a05c-762301b760b5,5,4,Pathfinder,Red,eDo-4281
+376d5a9d-c189-4dbe-b4fe-32bf1026a982,2,2,Pilot,Silver,IhB-6437
+4ee2a4e8-a03a-43af-adf1-f4b678ef9ade,1,1,RAV4,Gray,AxN-9261
+673ea834-cfd8-4ae2-8a6b-454fb0a03bc9,3,1,Explorer,White,KWF-1485
+e18c36b9-beb6-43a9-a212-284dac655810,7,1,S-Class,Midnight Black,Xyv-1907
+b6604ec1-a25e-4a67-af55-4294bc64cb44,2,4,CR-V,Gray,HxP-4876
+f3b8b94c-e05e-4dda-a9c0-0fee578f778d,5,4,Rogue,Glacier White,oDg-8404
+94060855-7ad2-4e75-998c-58c351d64ee1,3,5,Fusion,Dark Blue,FnL-8893
+53c4ca54-508b-4509-9ad2-f512e877e09a,4,5,Suburban,Gray,Eun-2985
+711127e3-9b1c-4969-a23f-1644ef5e706b,2,5,HR-V,Pearl White,Oke-9586
+602af30d-1d0b-44ea-8dd3-3a30bea76ae5,2,5,Pilot,Glacier White,lNc-4231
+fda4be33-7e65-479e-a4ae-2fded52128f8,3,4,Fusion,Glacier White,zgr-0000
+109d2976-46c6-48d0-9845-50ee564ac314,5,4,Maxima,White,PIu-7582
+48e5868f-d706-47f6-9ed3-1f140497a26c,7,1,S-Class,Pearl White,mGb-2704
+f40502f8-a2f2-4651-85c4-d4d6929cb083,3,1,Fusion,Black,juj-7279
+c2a44e7f-9c2b-49ac-9a27-2ff027088784,3,4,Escape,Blue,YQu-8502
+7709b6d2-a517-4403-bcfa-75c6cd6f40cf,4,3,Equinox,Pearl White,oDf-8301
+36eb813d-6153-4844-99a4-97b1af9c07a5,5,1,Maxima,Deep Red,mSh-6278
+d9fb71e2-9df7-4663-a3f6-b07f1178bf45,5,3,Sentra,Black,PjS-2906
+cd520f96-07ad-43e6-9994-c6a54310fa05,4,5,Malibu,Red,PUo-3388
+29eb3d73-ea86-4e4e-adf1-4d56dbf56ef8,5,1,Maxima,Gray,eGu-5214
+01781283-c4e8-48b4-b46e-85cf26d2fb52,4,1,Silverado,Gray,mWA-3585
+4ea67351-469f-4aa0-9e5b-fe3070bf1436,5,5,Rogue,Dark Blue,Ddz-6233
+4353b325-e3de-49c1-ace4-f4ae0cc4bafd,6,1,X5,Pearl White,pCp-1289
+53e79457-def9-4299-a5d2-b9c10053dc84,5,1,Sentra,Pearl White,lbi-4836
+c1b184e4-8af8-47bb-a1cf-2855931eb253,5,1,Altima,Deep Red,gdj-6928
+336ea74a-f414-4737-8ec6-424b1e5b9617,2,3,Accord,Red,QJO-4885
+e7fa94d7-6495-46e2-93ef-d13f4d4c15fe,3,3,Edge,Black,lZW-6140
+9a5b409c-4ca9-42e8-a19f-e24770136772,7,1,C-Class,Dark Blue,XYo-7245
+d842242d-26b4-4703-a611-ab09c3a822d1,7,5,S-Class,Dark Blue,oDp-7504
+62ae1287-0ef8-4fa9-8190-63a9462d40f5,7,5,E-Class,Glacier White,FPN-8325
+873b6ca4-9c0c-4875-bb3e-8fe0c56920e2,4,5,Suburban,White,wIG-2945
+d8114189-e3af-471e-8c55-8b0d8585299b,4,4,Silverado,Silver,Xgx-2553
+f2448d0e-d275-41ea-8170-d95b10fa1d1c,2,2,Pilot,Gray,Moy-9607
+efc08f00-1dcd-4e03-a39e-81c8e8f0fc24,1,1,Highlander,Pearl White,hdM-4255
+9df0b972-a491-4722-9255-20719f029a54,5,5,Pathfinder,Gray,kMH-2749
+92de8023-4ca0-46ca-b4ce-f123057aba8b,5,3,Pathfinder,Midnight Black,Ypu-5216
+26918e3b-6d06-4342-b078-1a0db61ffb8d,4,1,Malibu,Midnight Black,bXD-1996
+a7983b65-8e5d-4e73-9493-23b1a3e6177d,3,2,Escape,Black,BtL-4029
+d41fac3b-72d1-4fd9-93d2-87fba48f5c69,4,3,Malibu,Deep Red,UFY-5059
+e1a767d6-193e-41eb-bdd4-2d84a4f5fca3,3,2,Mustang Mach-E,Gray,Kic-8461
+16a1995d-0e93-4cef-b35a-10ae95eda8b7,6,4,3 Series,Dark Blue,gCL-6133
+cf43b477-1f91-4c2e-85e7-de64d2e02c3c,3,3,Escape,Midnight Black,XWE-4804
+34394f88-f1a7-4738-b722-9c82fa948b6e,7,2,C-Class,Glacier White,vuX-4267
+22d592f7-2939-4359-b081-fc51ef0b4b49,2,3,CR-V,Blue,Qdv-9403
+960bea7c-0827-45d5-83f3-97633a9e7a25,7,1,E-Class,Midnight Black,fYL-5089
+7c7908c8-87d7-4e98-81de-b68d1708afcb,4,4,Malibu,Pearl White,HeJ-8256
+3ac02ec8-73f2-40bc-b0f4-0af6a170ac6a,3,1,Escape,Blue,tDy-3348
+6d258549-47d3-423b-8f24-0e95f947c95b,2,4,Pilot,Glacier White,AxA-3585
+d501d3b4-c3f3-48a5-8edb-15ca103cf3d7,1,4,Prius,Midnight Black,eEz-3479
+0bb0c06f-0a4c-4147-bbfe-52d8d8c83759,7,3,GLC,Dark Blue,yGG-8629
+4857f805-ae3e-474c-be68-68b3cd71893c,2,2,Pilot,Midnight Black,DCO-6158
+0b4a3fc0-26e6-44cd-ab1d-0983bc387b4f,5,2,Maxima,Silver,hKh-8497
+6c2c31ce-984f-4e62-87e5-5e15a9d44138,5,4,Maxima,Red,nnO-9115
+c5e254ef-f7ef-4a6e-b6e8-5126a3d293c0,4,4,Suburban,Glacier White,zMV-1741
+0ac22dc7-3d6c-49b6-ad88-8c1c6fefc720,7,4,E-Class,Glacier White,sZz-1172
+691252dc-8157-4f8f-a3df-1c3ab4ca5e10,4,4,Malibu,Glacier White,ZZh-1546
+f21bb07e-546f-46ed-a842-785b168fa50c,7,5,S-Class,Gray,eip-4771
+b7618b84-1a65-4fd2-a639-9cbf3da5fa96,3,5,Escape,Gray,ull-8712
+f9878d17-5d16-4c70-bce4-81797d025bfd,2,4,Accord,Black,ehP-6508
+08ea039e-d925-41f4-b3cd-7a8d814c6bd4,7,3,GLE,Gray,MXy-7399
+5f12402a-ea1d-4a1c-8231-a8fd1ebc38fe,5,2,Pathfinder,Gray,DAg-2519
+85ff6bd3-ee64-44a8-9610-d898ceadcc93,5,3,Maxima,Pearl White,Zcl-1944
+cf1e79ac-e431-4848-a0fe-4a89feb6a3f4,2,4,HR-V,Gray,LkO-3956
+61540901-c9e9-4d88-a9d5-33954358ab43,3,2,Edge,Glacier White,ktO-1664
+25e50db7-3e27-426a-be8d-24f98be943f4,2,4,HR-V,Deep Red,fcn-8205
+a4eab1ae-f57c-4484-a698-873dacd4773a,1,3,RAV4,Blue,PTN-1137
+60d2a7f9-dc9b-4b56-8e68-c1f6bc903bca,6,2,7 Series,Blue,yYQ-9375
+49e7be49-4aaa-4e02-ad58-e3f10eb9afd9,6,4,X3,Glacier White,rSO-1768
+2fb773ab-6cbb-4a98-a079-64edf2222ba6,2,5,Pilot,Glacier White,mrS-1219
+a61e1649-fa66-414f-a726-b53569cb63ae,4,2,Malibu,Black,uho-2807
+2207be4e-f9d3-426f-96c2-bb23e572a97f,5,5,Sentra,Gray,JFt-4501
+5930648c-cee0-4f47-bdc9-438eb2526640,6,2,X3,Dark Blue,NDO-3964
+1eed35b1-e1eb-4a7b-b186-1dff395406db,1,4,Prius,White,nvn-0377
+676ab271-8118-4608-bfc2-8f54b11f4bba,6,2,3 Series,Red,BJm-7417
+f6b9287f-9cb2-4fd6-a824-b5886df94064,1,3,Corolla,White,auk-0010
+e9172346-2fd3-4ab4-830c-9705c027110b,2,5,Accord,Deep Red,zIZ-3677
+70793bf5-195e-40b4-b8be-b1bcb383c04e,1,4,Corolla,Blue,Efm-1637
+d0f483d9-0349-4442-a55b-1048577d58f9,5,5,Pathfinder,Deep Red,xWv-4098
+ba0fb25d-9c46-4f31-8823-7f8c332fef12,6,3,7 Series,Red,vhN-8288
+2b9fd212-c91a-478a-be9d-798db77e6dc5,7,4,E-Class,Deep Red,bdt-5967
+b2ca3e30-9e9d-403c-ac4e-5f5298fa7d93,5,4,Pathfinder,Glacier White,PLI-8842
+18fc86ee-1f45-4784-a07e-2ffb460b933a,1,2,Camry,Silver,dMj-0712
+188acc94-4afa-4256-85f0-7856338b72a3,7,1,S-Class,Glacier White,EAi-5215
+86879590-ef98-4dd9-851a-db9723f0acdd,4,2,Malibu,Red,kEe-6454
+503aeb61-311f-4ba7-bf8b-331511661558,4,1,Silverado,Midnight Black,kVf-6022
+42e9ad3e-8968-4d68-8e9c-ca04138ce987,3,5,Mustang Mach-E,White,hJr-8513
+977e80c1-0a39-472c-9d93-2aa4ba85df84,1,1,RAV4,Pearl White,jKr-5925
+8568c78b-3f72-42a4-b2d2-a830b6ff85e9,5,3,Altima,Dark Blue,dmy-1525
+6b316777-ec02-43c2-8cf7-aa95a881762c,5,3,Rogue,Black,Fdg-4437
+eb25839a-f817-4858-8f9d-4909904117f9,7,4,S-Class,Pearl White,Dbm-0345
+c681a5f5-4c9e-43aa-9571-62a730644d57,2,3,Civic,Black,Mmd-2460
+8f3f011d-a594-42b9-a6d6-c14109ca558d,5,1,Altima,Blue,zhp-0076
+56b65115-4792-44ba-823e-10ff5b12b535,7,3,C-Class,Silver,reC-3465
+3c64b01a-bdcd-4d2e-a5e6-918b8b0acb7b,7,1,C-Class,Dark Blue,FqQ-1955
+9add5863-b940-4012-895f-0872604c8109,4,3,Suburban,Pearl White,dDs-7049
+f5c66ef9-9316-4da0-abdc-d93473cd6a8b,3,4,Fusion,Pearl White,hEE-9575
+34e077a4-37af-4cd3-9c16-cd71a682a5d7,7,4,E-Class,Midnight Black,ULL-1012
+96c538df-8e24-4096-a107-f830a721a207,7,5,E-Class,Pearl White,JMO-7681
+2ecb8bc7-1d80-40b6-909e-f4b0a159c821,6,2,7 Series,Deep Red,wFQ-0209
+46a01752-adad-4560-b32c-07efedca6a03,4,2,Equinox,Dark Blue,kGX-5753
+41e003d4-47f6-45c3-8a07-94c9f2817c8c,3,2,Escape,Pearl White,lWO-1759
+9f06c64c-39cc-4e70-a678-eace6860d712,1,4,Corolla,Red,PYZ-0398
+7dd8d0e0-8d75-47b1-8d3a-7e414158f9fc,7,1,S-Class,Black,NHg-0454
+0e7da08f-044f-41c4-8f73-e30a2391da16,3,3,Explorer,White,RmX-6587
+7a2d34a1-5f52-4184-bfbd-650d62dab6b3,2,1,HR-V,White,YPg-3466
+214e4c69-d60f-46b3-bd29-fd36129d3505,6,5,X5,Pearl White,uYs-7091
+29b9d2d4-18b3-4f50-9149-f6068311eafd,3,4,Explorer,Silver,ZKL-9088
+f59d0674-7017-48b1-a91b-f1544300149f,6,2,3 Series,White,Trn-8433
+10bd223a-a852-413a-a3db-cbe73bc0d598,1,2,Corolla,Glacier White,oTO-8033
+3e776496-77b3-432f-a98d-a8c33de5445d,4,2,Equinox,Black,Dgs-0273
+04a6a039-352f-490f-a40c-f8f0514541a7,4,2,Suburban,Black,JXT-7740
+dc943fbe-d96e-402b-bf77-9fb381c13a91,3,3,Mustang Mach-E,Silver,fQB-3035
+423c96d6-3e8a-43bb-9b1b-f4700306a42f,5,4,Sentra,Dark Blue,Vmr-8811
+bb3dd0f2-9a4b-4430-80f4-eff3c1df7419,3,5,Mustang Mach-E,Deep Red,Rsj-3002
+e205bd82-f6a4-4929-8e03-1aeb58465211,1,2,RAV4,Silver,iSz-9113
+8547f46c-5b41-4022-87ac-0225db6d102e,4,3,Malibu,Black,MBY-0126
+3c61c93a-5afd-4a23-a26e-61eb8c887541,1,4,RAV4,Dark Blue,nmm-2959
+62dc5fc1-6057-4262-9105-c8d77b26c759,4,5,Tahoe,Black,lzs-3134
+e50eafe1-388c-4223-bfd9-883d803efbcd,1,3,RAV4,White,ELa-4074
+ef2a88f2-d73f-414c-836c-fb5f1141d3ee,4,1,Silverado,Deep Red,hOM-9508
+42b929f9-6e82-4e50-b197-888e59c89ee2,2,2,CR-V,Gray,OLI-1763
+d14fe6eb-309c-4706-a7e0-0196b544104a,6,2,X5,Red,YFO-6765
+f457d004-1db8-4383-89e1-8775038e7fdc,4,3,Equinox,Red,eFu-0667
+18853e8c-aa7e-47a6-b0f5-440c509f36c0,7,4,S-Class,Dark Blue,WaR-4345
+e58ab4b9-0301-479f-a346-933e28e6a15a,4,3,Suburban,Gray,rrV-0445
+665a5798-a07d-491c-87cd-2434eb51e276,2,5,Pilot,Gray,lhK-4384
+1d287389-b38a-4877-aef5-82710a898af2,1,5,Highlander,Glacier White,KzU-8266
+ac532ad5-7b18-4a78-ade2-ab1adb9c58fe,6,4,5 Series,White,BER-1296
+37953e0a-6299-419b-b25a-15d045649ff0,6,4,3 Series,Black,syL-6648
+811619e3-49c1-4929-bb9c-a641d4e5185a,4,1,Silverado,Red,RME-1256
+c021e4db-238b-42c7-aab7-52dd6d3f2751,4,5,Malibu,Midnight Black,Vzx-8454
+64248e66-1d68-4f81-89f1-a974e6916344,7,3,GLE,Blue,rSR-5564
+fa50d677-32a9-42c9-8a4b-1d64794d1bb5,2,5,Accord,Glacier White,Oho-4782
+3650d6e8-39f9-4253-97b4-0ef18001aefc,7,3,GLE,Gray,cjW-1989
+4091cfad-3c45-4b0d-b150-d9f22dc7a4b8,3,3,Escape,White,iSV-9396
+a44e445d-30b4-4287-9336-df664f152c5f,1,1,Highlander,White,WPN-1882
+40fb045e-fbfa-4d50-8da2-4209cf06850f,4,4,Silverado,Gray,gzX-7608
+17e14436-b341-4e04-9fff-976b3795cca0,1,1,Camry,Dark Blue,KiW-7648
+c8a249bf-34ea-48b5-9d48-be1e57f47e2d,4,3,Silverado,Midnight Black,kSn-3642
+5a245e0e-d7b4-4547-adac-385abba29b46,5,3,Rogue,Silver,GJZ-4090
+4a793bc0-d6f4-4948-9e65-9cbd49aa9b0f,2,3,CR-V,Black,Urw-3010
+f5375d33-73a7-4ae0-b69d-53cd9a71d401,1,3,Highlander,Dark Blue,QDC-7145
+7465c59e-0dbf-421b-8f35-b8d3bdfabafa,4,1,Equinox,Dark Blue,viw-0384
+078cf90b-b312-4545-9c28-9eaf51810c53,4,4,Malibu,Red,gwU-2865
+62877c43-2ba1-45bd-b5a2-c9c6aac25358,3,2,Mustang Mach-E,Glacier White,Iul-5172
+4fcc9682-eeab-4d29-bf99-18ab20771acf,4,5,Equinox,Silver,bVF-7096
+65475eb4-23ad-4f58-abc7-c4e0bda6154b,1,2,RAV4,Midnight Black,eKD-3840
+58600ab6-09ef-4725-9673-6e374f8b2a54,1,5,Highlander,Black,BEJ-1804
+baa0ec19-ee61-46c5-99b5-971461ebb917,4,3,Suburban,White,JEG-2328
+09b8c81c-cbb6-4742-bc4a-3d713ca16644,5,5,Pathfinder,Midnight Black,IPv-0796
+e0fb8b5c-66b9-478d-87a4-d0e0e0186c3e,3,2,Fusion,Black,fTJ-7004
+d4fb2ade-99e9-40db-b07e-1fe268025974,7,3,GLC,Silver,sdo-2961
+84d180c1-55f9-4f80-b0f5-ead813f04f84,5,2,Altima,Midnight Black,BoL-7668
+4c76f68a-e668-4d44-b4c6-8ff302b8648d,4,3,Suburban,Red,etL-2512
+2e511a3f-9f2f-4252-917c-51465da454ae,1,2,Corolla,Blue,BeT-7748
+f45ff197-ab9a-4dad-98ec-bcffc71f611f,5,3,Maxima,Gray,AtB-3549
+abc36007-6575-4531-9db6-1d6b0d77d117,2,5,CR-V,Midnight Black,JMC-2739
+350fc59d-e6fe-4c12-bd97-c1e8b95af65c,7,4,C-Class,Blue,fKS-0281
+6b67dd34-946f-4eaa-af86-818a2654d3c6,5,5,Altima,Red,NwJ-8067
+c20d2002-12ea-406d-b765-d6ee51239abc,3,3,Mustang Mach-E,Red,ALy-5380
+6cfe607d-477f-45b2-ad1e-d4619079f06b,4,5,Malibu,Midnight Black,czW-2693
+55cd931f-408a-4c7a-993c-3efe07036b4a,5,1,Sentra,Blue,dOV-3109
+96d13111-d250-4e51-8926-02aa1d97c8b1,5,3,Sentra,Gray,ZIi-6512
+86a34b89-57be-4df5-9513-e14fb62b9440,3,5,Explorer,Black,MEc-8569
+0da5eec4-c130-4e9a-a297-ac781be18c28,7,4,E-Class,Glacier White,pIU-1103
+03a98b39-167e-4c47-8aaf-1b323abc4071,3,5,Explorer,Silver,kqH-1352
+89a216ae-40ca-4c0e-9edc-36b79fc446f9,6,3,X5,Red,OBP-8796
+bc99b76c-ff01-460e-a5bd-282d825863ec,7,3,GLC,White,AWx-7698
+113467b5-10a3-419f-a4f9-89e536e7b52c,3,1,Explorer,White,UtJ-4591
+8a6e9302-33ac-4aa7-bac9-e36677d9c897,4,1,Tahoe,Blue,LJh-9570
+17f1fdaa-7591-4946-9f90-602ce46b197e,6,3,X3,Gray,sPN-1456
+f3f59f87-2e5b-4df6-8a83-cf7aafe34998,1,2,Highlander,Glacier White,TNC-3908
+c0c5b84e-3ff0-4a28-b502-793feb6ea272,7,3,E-Class,Midnight Black,VIu-8622
+8b20249b-1d5e-413b-b87c-decf27487bab,6,4,7 Series,Pearl White,TZc-3900
+1af9073c-1955-4cfe-8df2-68472f3011fb,7,4,C-Class,Deep Red,LkN-8921
+f5bdc29d-ec32-4e17-8217-f4b65fc537eb,1,2,Camry,Gray,EXN-5791
+b3dac3cf-2fa8-476f-a738-be4cf122c24c,3,4,Explorer,White,MuB-8817
+acabd8b5-cc55-406a-b8d1-9ebeeb3d3a03,6,3,X3,White,TZp-9674
+83046f0c-9123-460d-9ca3-e5b363887e4a,7,5,GLE,Dark Blue,HfS-5654
+1d2d7776-206b-42a5-9c57-4a9fb800062a,1,2,Corolla,Midnight Black,haG-0617
+d078352e-dc2f-4fa0-b9de-80389e71fc09,2,3,Pilot,Dark Blue,ZQl-7189
+3adfe077-0932-45fb-9e3c-1268f6f29a89,4,2,Suburban,White,BYK-6735
+1ef075c7-aa07-48b2-94b9-8da63888e8ab,6,2,7 Series,Dark Blue,IeW-1268
+e8aee8ca-4648-41ce-ad45-f80eba60a0ff,2,5,HR-V,Silver,HYf-8110
+5fd31fe0-d30f-4a47-b386-6a3cfe81d377,2,4,HR-V,Deep Red,tQi-5082
+c816dd96-cc55-40ec-9dcf-c9de91e1eea6,6,4,3 Series,Deep Red,jHs-2711
+5095ef3a-200e-4472-be9f-44443f76f6e6,4,3,Suburban,Black,zMu-6666
+42441f82-e1cb-4fa9-85c5-2e5647fbd9ae,3,1,Edge,Blue,Obc-1144
+fe85b3e8-1021-4aad-a2bc-d5e19311b0cf,1,2,Camry,Red,OsF-0925
+5e746c99-6f6b-49ac-b5ec-e2cb28a00156,5,4,Rogue,White,fPr-1149
+304457f7-3309-48ee-af9f-7700fb966e8d,3,4,Mustang Mach-E,Deep Red,NHR-5438
+155e7f64-e9f7-444a-941e-d9b6ecd1f2f9,2,3,Accord,Glacier White,mTI-1870
+77842a51-da04-4636-810e-656b26b3474d,2,1,Civic,Blue,efR-7636
+36967525-0e4b-47cb-a5d8-a0d1df01e655,1,4,RAV4,Glacier White,OfL-9164
+aff6dd39-8bc5-4a50-9247-3c657bcb6bbe,4,4,Equinox,Deep Red,ICQ-4167
+05570d7e-d2a7-49bb-97e4-698e6ae7cb0f,4,3,Equinox,Deep Red,wea-8990
+f7ace9cd-9681-4b2c-a594-9199d1aa6503,3,1,Explorer,Silver,tyk-6438
+737bf8ba-eb8d-43fe-afbe-53e1ea707b4e,3,3,Edge,Red,BBC-1604
+0f79f20a-679c-44f6-9cf2-26984d78aab7,6,3,3 Series,Midnight Black,rUA-2494
+5a500c24-45bd-4c06-a9fc-b3490fff720e,1,1,Camry,Silver,Xcq-2790
+c949242f-dbe9-4646-a11f-e44b706289d5,6,1,7 Series,White,EtA-8815
+cf9a6356-6739-4025-a5d4-7e628e31bbb7,4,3,Equinox,Glacier White,Eyx-3849
+f368dca5-6298-4552-8a3f-99d8c8b7b563,4,1,Equinox,Silver,inY-3296
+4d766239-5ee3-4266-9a73-67723353f5c4,5,3,Maxima,Silver,EEO-0947
+daaa1101-2220-4d7f-84b4-1943f71d61bc,6,2,7 Series,Midnight Black,YlZ-2620
+dbcd5769-d84a-4bf8-9c4f-51865f9afa53,4,4,Equinox,Deep Red,NuL-3082
+9ad55e22-b3a1-44f4-a14e-f8ea5eaca94d,2,4,HR-V,Deep Red,bzy-4450
+211debb2-1f55-42c5-a830-53bbe00460ba,4,2,Suburban,Gray,mhS-0242
+16cdbb5c-21a7-4f03-959c-a61c1453e48a,2,4,HR-V,Deep Red,bwD-1631
+d5802dc1-22b8-4fac-903e-a5e2c5b2783a,1,4,Highlander,Dark Blue,Zog-8107
+491f1b05-db86-4055-b55b-2420eecab97b,3,1,Edge,Silver,Tnd-8208
+ec153227-5c50-4ad5-8819-a236d2c57973,1,3,Prius,Pearl White,mKS-8468
+c647d96f-f3c3-46f0-ada8-1d5e89771d23,6,3,5 Series,Blue,UaM-5785
+45a43504-a775-4c48-b659-81a8c52e8880,1,5,Corolla,Deep Red,SMZ-6362
+69ceb50d-f3a8-486f-a2f4-817f03e63925,7,3,GLE,White,LBc-1557
+0378ed4f-ae20-4356-ad97-51d2a67e349a,6,3,3 Series,Blue,hla-3285
+06f427aa-450e-427f-9fb5-3d7d1f95be16,6,4,3 Series,White,Goq-1695
+f7b5fd9e-2e9a-4091-92f7-35f3cc6cff03,5,1,Sentra,Black,eMF-4924
+17ad0510-a3d4-44a6-b52c-16a2d1b712a9,5,4,Sentra,Gray,DmB-1387
+92c01b03-84e9-4d0b-a917-c5b56b5fbe17,1,1,RAV4,Pearl White,PKD-0461
+8ce3222a-a4af-4860-b6c2-1e722417e37b,7,3,C-Class,White,Xgj-0045
+3f77213a-5293-4762-ad99-647c4baaaffd,6,1,7 Series,Blue,yXx-7201
+636db490-775c-4f98-9ccb-ca292fcc2651,3,1,Escape,Red,Jdm-5043
+d5f6276d-36ee-4f41-9278-5c71df399f83,2,1,Accord,Black,OmG-2795
+d48c6d14-b071-466d-9b65-accd8733f986,2,2,CR-V,Red,sKJ-8544
+c8a042f8-4ad8-463e-83fe-ccdb8e0d0243,4,4,Silverado,Silver,Aok-6210
+1dba339f-d4af-4d1a-a687-e1c5ed71ea2a,7,5,E-Class,Pearl White,unt-5262
+98f98c42-e7f3-4048-b051-b104be33b02f,7,4,GLC,Dark Blue,CrV-0722
+80c4252a-93b2-4152-bbe7-6e9d6fb5725e,4,4,Silverado,Pearl White,MmJ-0939
+8fa932d0-6ffc-42a7-93e9-46ac38225aa2,4,2,Suburban,Gray,lkS-0987
+7aa30e8e-a65f-4c17-867a-69962a9a81d5,4,5,Tahoe,Pearl White,yNC-9922
+0762b19e-624b-46df-8bb7-0688bc4b007e,2,3,Pilot,Silver,Rbw-5617
+94520a9b-32c3-4b7e-be98-a575597e9769,4,4,Equinox,Blue,Xha-6587
+49495317-85cb-43a2-b1c0-3f2335fd26ab,1,4,Prius,Silver,lcJ-3695
+aa53b723-73f7-4512-ba55-b570b796bdd7,3,3,Escape,Glacier White,lqE-6359
+1af9b4aa-43b8-4770-ab5f-e44d45273665,2,5,HR-V,Silver,Fjp-5276
+824264d1-0e39-46db-9536-a57ad11fba07,7,4,E-Class,Blue,emr-1811
+cda81a26-e4ed-4b56-87d6-1a9d6df35547,3,1,Escape,Glacier White,jIG-8790
+497c7972-1134-469a-a0e1-5943e5be6114,1,1,Corolla,Dark Blue,frK-7211
+b76cd188-60eb-4067-ab01-99212c408fd8,3,4,Escape,Gray,umm-4584
+e7261092-b44c-4853-a3b1-4043804ff003,5,3,Maxima,White,AUk-1657
+2403de5f-bb34-453f-861b-71b86629fa09,7,4,GLE,Blue,BVV-1598
+b28e0c96-d620-430f-a570-bd1c72af85c1,6,2,7 Series,Midnight Black,ihk-3420
+c5308e50-76a8-4f41-84e1-2404bcae049f,4,1,Suburban,Black,DaM-3660
+d197dddf-c4f7-45e9-b136-727783ac384e,4,5,Malibu,Dark Blue,fWp-5612
+f2673e5c-dd0b-4830-aa83-076f4b1ce296,6,4,X3,Blue,cnm-8140
+b607c4a5-1f6d-4b20-a60f-e933bad9fffd,2,5,Accord,Blue,aXg-3804
+57e8089c-0b4b-454f-a49c-300fcd37ea9d,4,4,Malibu,Dark Blue,pcW-8980
+27d4d172-bb53-4a60-aa12-d93426d263a2,6,2,5 Series,Gray,PxT-6813
+614e8198-1187-43f0-913a-065eefadb789,2,5,Pilot,Blue,bWQ-3276
+11f181f2-e219-4f12-b24d-4a6db03d6fe2,5,1,Pathfinder,Red,dRN-3424
+13ebc816-459e-4cca-838d-48e500cf8d98,2,2,CR-V,Silver,RlW-3070
+1abcfcce-ae14-45d2-984d-d2a30e95d298,1,5,Highlander,Midnight Black,Mcp-7868
+94b57e98-4490-4b6e-a965-10ee08d710ae,5,5,Rogue,Red,Sbc-4120
+a7fe54a3-44a1-4343-8ecf-eb586f65d65e,6,3,5 Series,Black,ueu-3634
+17ee3400-3a8a-4d16-a942-be74c173ad10,6,2,7 Series,Blue,HkL-9473
+87846399-af80-4ed5-a6f2-ceed3a213272,7,4,E-Class,Glacier White,Jlb-8868
+3cd0df05-1142-462c-af1c-055c2b891e80,2,2,HR-V,Red,PYC-7864
+d5b209e7-9446-43cf-b75e-3a3fc7800c74,7,3,GLE,Gray,cvl-9809
+b2e6839f-f40e-4c7e-82f3-d119d93621de,5,4,Rogue,Deep Red,DZv-1846
+a344acd9-57d3-4e23-8bd4-bfd2df366641,4,1,Silverado,White,vbt-4192
+59681047-05e3-4052-a29c-cc07ed305810,5,4,Altima,White,fFk-5708
+247103d7-6ad9-42ce-8f60-c18ed1f1c7c1,1,5,Highlander,White,DeZ-8862
+91675538-72c9-4398-a878-fdac40394114,7,5,C-Class,Midnight Black,vEs-5338
+d18b7f9a-a10b-4d83-863e-ef7bd8b4c516,5,4,Altima,Midnight Black,pjX-1647
+b40a392e-77b8-45c5-885b-1467525da17f,6,2,3 Series,Black,Rbw-2150
+2b9245a4-4b99-4e08-b74d-70c77aa16924,5,5,Maxima,Red,daT-2779
+dcc5e370-665d-40e8-95db-3c0ae5de42e4,5,4,Rogue,White,cCG-7552
+77e192ff-496d-4be6-a7a5-40804ddcf452,6,4,3 Series,Dark Blue,nAN-1852
+9b241ca4-d496-4c01-8197-0df0ace13e7f,6,5,X3,White,slV-3212
+1979c834-bd65-4fa1-b46f-be1eaaaa14d5,2,5,Pilot,Midnight Black,LPR-1670
+fd473e33-db48-4e2e-94fe-58c2092040d1,6,4,5 Series,Glacier White,ynk-9399
+513cb99f-19da-4117-a8cf-a2c8747af2e3,1,2,Corolla,Red,AOg-1855
+7860f2a9-9a16-4954-85e7-d74dc8e7f06c,7,2,GLC,Glacier White,wNb-0285
+95a97f16-a06b-4d70-bb2e-9975aa80851c,4,3,Equinox,White,lJL-4242
+f35c5181-a412-4636-b996-601c9f09447e,5,2,Pathfinder,Black,Tzv-6243
+ed69d9e5-9a24-43f5-a357-80d8be73882e,5,3,Rogue,Blue,mRf-7630
+aff648c4-7af2-4b62-8a47-e106673b2a4c,4,4,Equinox,Gray,QFc-1214
+817eef16-fbdc-413d-ad2f-aa676dd1835b,4,2,Malibu,Deep Red,XBm-2025
+6ef486a5-cc28-4ead-8b6f-130ba175cda3,5,5,Maxima,Midnight Black,Gwl-1099
+02c21d53-f67c-4335-b3d8-1b4c389bd062,1,5,Camry,Pearl White,vMK-1136
+d94472d2-f826-44ba-a62b-ca3c3e76a911,3,5,Mustang Mach-E,Glacier White,qqS-8352
+a562ea30-9d2c-4281-9bd0-4017a5ae4a88,3,1,Fusion,Black,mmO-8352
+87e73876-cee7-4dbc-9865-b6c1d4f4ecc9,7,4,S-Class,Gray,SQI-3766
+f57b2c8c-916a-4b73-955d-0e8f63212d96,5,5,Maxima,Black,Kmp-2241
+6499ecef-b70f-4541-91df-93f9de6b2958,3,1,Escape,Dark Blue,BPQ-6124
+ff14c54d-0a8a-4cd5-87cf-38bc917661f3,2,2,CR-V,Gray,osC-1840
+053d7499-ffbf-4e85-9fb6-71dfe3710273,2,1,HR-V,Deep Red,NRh-2007
+77b6f6fb-5230-44f1-a76c-4559d11bfeae,3,5,Fusion,Glacier White,tfG-9061
+8a96fc39-1b80-426d-9a95-1a24d4b75479,1,2,Corolla,Glacier White,QxB-6726
+51efe124-71f9-4309-aa03-ba314c3fa238,3,3,Mustang Mach-E,Red,DHi-3685
+bb75ad0e-6142-467d-add2-e30387aecc31,4,1,Silverado,Dark Blue,SBj-1140
+e0b9196a-c9a3-42c1-8fa2-381cff7df918,2,4,HR-V,Gray,aGw-0466
+0c2d2802-dece-44e0-b2ea-95c1a39c3e8b,3,2,Edge,Pearl White,MXi-9030
+65504c8e-4378-406b-a2c0-59d26eb92660,3,5,Escape,Red,pXr-3752
+ea998164-ded9-468c-b717-26e220068a85,4,1,Silverado,Midnight Black,wQb-2128
+f5156e42-b2c0-4200-bb86-10a4ceed42d7,5,4,Maxima,White,EjF-6532
+81bb1eac-e949-4c06-99cd-81f3e0cca956,3,3,Edge,Blue,NFw-3739
+780ae07b-4fde-4707-a938-095911773c56,3,4,Edge,Blue,yHn-0641
+3157e139-543e-4a0a-805e-8c6585a3c6d1,4,5,Suburban,Red,AtT-0840
+41d16657-20a8-4e68-b1c5-c15e0c230c97,3,3,Escape,Gray,AIr-4328
+8b58dfca-9373-4236-a49d-1a89a993021d,7,3,S-Class,Gray,WYo-5480
+0d6c6dc3-f877-4bf3-ac68-dc58cbf25748,1,5,Corolla,Silver,vHQ-3174
+adef12e4-7e31-4172-83fd-5bebb07204a3,5,3,Rogue,Pearl White,QPs-5913
+235ef857-75c9-4400-83ed-38cc997dc3e8,4,1,Suburban,Silver,ofq-4353
+d827ee9c-3308-4eaf-a196-91fac6832f2f,2,1,CR-V,Black,pqy-6330
+4f3f94a8-92b4-49af-b796-d19399bb6ba7,7,1,GLC,Deep Red,VzU-1466
+b50870c1-e4b6-474a-b118-b3d105593a17,3,4,Explorer,Silver,qcE-7312
+e772f68e-111d-4cbd-9d6f-d534cd5ebb88,6,1,7 Series,Gray,rRX-1688
+2149c048-ba7f-45f1-814b-da89495471e9,2,4,Civic,White,Nid-7716
+b88f6117-3a73-4eeb-ac6d-693afb9aa4c6,6,3,3 Series,Red,nwP-9246
+1b4042dd-b593-465c-8a74-894b18d8ef87,4,3,Equinox,Glacier White,woB-4033
+93641b34-5a0b-4847-9aaa-9fd1a489e0d7,1,1,RAV4,Red,lgH-5877
+15e1035d-b4ca-4813-a4ec-318828e81a88,4,3,Equinox,Glacier White,kVE-8395
+7ed971cb-e8b8-4c1e-af85-cbab39ef4988,3,2,Explorer,Pearl White,uCb-9746
+32e14206-cc3f-42ca-b5b1-0764112d33e7,5,3,Altima,Blue,JZt-7025
+14e8bdd6-eaed-4912-a592-ebfdbb44ceb7,7,5,GLC,Midnight Black,YlS-6887
+ddd3e9e2-2799-47ac-b7e7-f7bf7aa7ca95,1,3,RAV4,Glacier White,fmZ-1436
+a77cdaeb-d298-4746-a87c-d04916168a0f,6,1,5 Series,Blue,csX-5520
+8bb3b8f5-6d1b-45df-b9e6-f6143a92bd10,3,2,Fusion,Silver,MqC-7142
+cfeaeb8a-079a-4e9b-9323-53c97f87828b,5,4,Altima,Dark Blue,MBU-9830
+530f4157-8689-4b42-9842-921bf70c744b,4,2,Silverado,Glacier White,mms-5432
+f9b18bf1-c1a7-4ff3-92a6-ed1e11c8ffc7,6,4,X3,Glacier White,wXi-1709
+1b52ad24-2bee-4fd7-8aec-1c105f483d76,5,3,Sentra,Black,usm-1519
+c6e6b14a-5387-44ec-8505-443abab8f982,5,4,Maxima,Black,Kvu-6352
+5198587d-24f6-4907-9031-37beca19e52e,6,2,X5,Gray,KPN-0365
+46cb9620-cc24-4b5a-a76c-6cc5a6ce988f,6,3,5 Series,Gray,KSV-2762
+f931ecfc-6621-43de-892a-690db859332d,2,4,Civic,Blue,KCC-9591
+5e307730-9c73-44e2-bbf0-21d79fc1a08e,4,4,Silverado,Red,BJW-3454
+c2d7e621-2524-4df7-ba98-9be434da73aa,1,4,RAV4,Midnight Black,BMq-9916
+34c662bb-60b6-4e94-9291-0f2bb0c4777c,4,2,Tahoe,Deep Red,KYV-6186
+e3436f56-bdc7-4efb-96ac-894dde4708c4,7,1,GLC,Dark Blue,pKc-1627
+c191a115-59a4-4813-ad76-41b083f0e3ae,5,4,Altima,Glacier White,Fjv-5018
+a555ca9f-510a-448d-9d35-be339d5addf9,1,4,Highlander,Gray,Xcu-7030
+5f53c247-c200-4b4c-a240-a8e49be5576e,2,4,Accord,Deep Red,NGC-5762
+cefcc89e-f320-4c59-857f-56bcb501c6c1,7,1,C-Class,Black,gnx-4216
+ba9964cd-ffd8-4778-8a86-c732d8b3d965,2,1,Civic,Glacier White,RQF-7315
+7dec121f-8a34-48f4-81e4-fde63a8d19df,7,5,GLC,Silver,OCk-6185
+a400fadb-8895-4d2c-a8ac-75072c81bb38,6,4,X5,Blue,AQR-3188
+459af01c-e707-45c0-85c5-72a8c23b8637,1,4,Highlander,Gray,kMf-9592
+657916e5-9b28-4017-ad43-f1ec92f4b127,2,4,Civic,Dark Blue,IkX-7705
+3c1fe9c8-39e2-488c-93b1-508d8aa49c6a,2,2,Pilot,Silver,uQl-1474
+73cdda25-37d3-443e-bde1-e0651e61cf1d,3,3,Fusion,White,DVE-3895
+e1565aad-392f-4835-aa7c-ab62178a808c,1,3,Corolla,Midnight Black,TeJ-5148
+f1a81fef-11bc-4e36-a048-53e44ab2f950,7,3,GLE,Black,siH-1949
+e29266bf-5ae4-4ef8-a36b-9968ace16892,4,5,Silverado,Black,szR-2137
+d53cd2ef-9219-44c1-9b94-0ea2d561d27f,4,1,Suburban,Pearl White,rRf-7132
+a617b943-46d1-4ead-a121-1f9794bf4db4,6,1,X5,Gray,rEe-6350
+9a6fcc51-acd6-4d45-8208-06b58e45a9eb,3,4,Explorer,Silver,Gcq-7763
+25bb8515-a3ce-4c15-9fd1-be03232d85f0,2,4,Civic,Deep Red,IoG-7074
+f2bb50d9-5d53-456e-a626-6fb9aaafc969,7,3,S-Class,Pearl White,TfR-1477
+fc3dfbf4-a05e-4212-a08b-21d6cedde923,7,2,GLC,Blue,YdX-0201
+e75afa4c-6aaa-4897-86d8-c240cf10ed91,1,4,Camry,Pearl White,OXz-4791
+33ee878b-af25-4239-b2ec-10f64d7f698f,1,3,Highlander,Pearl White,DCx-4200
+34f0a3dc-68de-4587-8b51-f2a65cf93937,4,3,Malibu,Dark Blue,jJZ-0094
+b8ad7a48-d93c-4447-a407-3c75f05b7296,6,5,7 Series,White,Kdx-6733
+7e142840-f067-41ba-98cd-42e1c82819ad,6,1,X3,Dark Blue,MiH-5615
+eb034113-ab9c-472f-8333-b466ae605551,3,5,Fusion,Midnight Black,TTR-2330
+3df6d045-f3bc-49e7-9e92-2e04e1950496,5,4,Altima,White,ahR-4934
+571f7d4f-c13f-4515-8a69-026049eedba1,3,5,Mustang Mach-E,Gray,MVB-4305
+3ab10360-2f54-4579-94e1-5cdf5d6ad98b,7,2,GLE,Deep Red,SJv-8818
+d136bf9b-cac7-4197-a73b-03acb1ffe5a3,3,4,Edge,Glacier White,YFl-0433
+82d7409f-b8f9-4503-b4c0-de270f8fa19d,7,3,S-Class,Silver,Eoi-0407
+4992c178-f09b-492f-97a8-aa71353d4cb8,3,5,Explorer,White,Cnv-5869
+3eb278ea-e551-4977-889e-71164601932c,5,4,Rogue,Glacier White,pRQ-1984
+52ed1b86-e36a-4677-87d6-2f98df23cc85,2,2,HR-V,Glacier White,aaH-7784
+97873326-5cc8-47b0-a2e8-df3b5ce9875b,7,4,S-Class,Glacier White,lSL-2432
+a6ea47c8-4d03-4456-8d51-209bb2b56657,7,1,E-Class,Midnight Black,sCW-5468
+faf59ae1-395a-407a-9c45-13ae4e38e0e2,1,2,Camry,Red,DEw-0760
+80e4ce51-5ec5-4e0f-85d4-d8e678435e0f,3,5,Explorer,Deep Red,PUS-7356
+74fbb56d-0edc-4160-9b18-950a57d341c9,3,4,Edge,Red,PAc-7635
+4e9ba727-8b95-4e86-9d0b-0e67975bfccc,6,1,X5,Black,Apm-0490
+45bc5e64-926a-4aba-81a9-dc1af1e7e258,7,1,C-Class,Deep Red,zNY-5809
+4c95f562-32fb-4cc4-8ebc-9e4d41572f35,1,1,Corolla,Dark Blue,zQE-3512
+60321fe7-ba05-4c43-b4ce-1af69e035b31,1,4,Highlander,White,reg-3598
+f2925956-b84d-4e88-887a-81527a7e8d45,4,4,Silverado,Midnight Black,QAp-3956
+f5355350-0d15-4d94-83a9-8a5f01f00096,2,2,Accord,Blue,tvC-9321
+b0da2f6e-f3af-4446-a3b9-00e07189dbe6,3,3,Explorer,Glacier White,AQN-4491
+ba3998e9-eeaa-4ff6-abf3-79a0e0b1ef57,1,5,Highlander,Glacier White,whc-4888
+c520631a-68ed-49ad-9ec2-d8e982b929f2,4,2,Silverado,Pearl White,yFd-5519
+3efbf91e-9d5b-4203-a8c8-e7acd132aa5e,6,4,X3,Dark Blue,QPB-5363
+eebbe132-0eda-4796-8e31-0dd41ba793f9,6,1,5 Series,Red,TaO-4072
+dd553fd6-6a6f-4d2d-b96f-96eab672980a,6,1,X3,Dark Blue,hgo-2674
+ddf59121-a51a-4f87-9c87-69f56202667f,6,1,7 Series,Silver,FSz-5508
+c29ce9b4-e393-4b9f-b622-5e853de861a3,6,4,X3,Gray,Fka-5497
+c524c1aa-d2ee-4e69-b82e-f2704921395c,3,5,Explorer,Red,zjE-0698
+f03dd275-18f5-405f-93ca-15b5e5fc1ff2,4,3,Suburban,Glacier White,ulh-1418
+3ce3962f-22c4-4520-a3ea-d86a0423dc3c,5,2,Maxima,Red,dyq-2177
+640574f3-ca91-4c97-9056-57f886b1a877,6,1,3 Series,Black,Oxq-5697
+977bdaa8-25b8-43e5-afaf-3cfcde71a3c6,2,1,Civic,Red,ooa-8439
+0b8e176b-7b94-4d25-aa3f-8534ac8a9164,3,2,Mustang Mach-E,Deep Red,PGf-9642
+912b1558-d618-4874-940e-af3fb4cf9286,5,3,Altima,Black,VSu-2449
+bda7c778-2716-426b-83bc-e78e366c6c79,3,5,Mustang Mach-E,Glacier White,wFI-5218
+aa864cd5-4c78-4d2e-8d76-00e91c22532f,2,1,Pilot,Silver,QTd-7434
+042cd877-5ef3-4ac9-b913-638a28f97e85,5,4,Pathfinder,Glacier White,Qvc-1595
+2ed8c1a5-4da4-4a45-9194-a98ac901793a,5,1,Sentra,Red,Whm-1292
+83e74ebf-a442-492e-ab57-a1bb325ab68c,5,3,Sentra,Black,DLN-4514
+31c445bc-f7fc-4ddf-8cd1-8983eab3a5bd,4,1,Tahoe,White,dTc-1725
+459e2c0a-74f9-4e74-aa7d-8b8b064ce44b,2,1,Pilot,Black,ScK-1276
+fe49bcab-1135-4b06-9245-a950dbbb2fc1,4,5,Tahoe,Glacier White,KeH-3240
+2d08cebe-8567-49a2-87ca-08baa55ba966,6,4,X5,Deep Red,AzJ-5469
+9c19424c-fe0a-4e55-9102-3c0769f194f5,6,1,3 Series,Silver,Rry-3431
+12ca4464-432b-4823-8658-ca647b699d75,5,4,Sentra,Red,qIg-0078
+58c21d9c-2729-4aeb-85a3-9e62e83df00f,4,4,Tahoe,Black,FyA-7195
+6e0cf3fb-8d85-4835-97f7-ebb02e465ddd,4,1,Tahoe,Black,qdY-2434
+98b63e66-de3f-4927-94e2-b23b9bffe7ca,3,5,Explorer,Midnight Black,gib-8334
+9c55e971-e4ac-4745-9c84-2c6be0448154,5,1,Maxima,Glacier White,oNO-4797
+55b6d6b2-30fc-4a10-bd0f-27a2070ca7b8,1,5,Corolla,Gray,amS-9534
+25d2195c-2f95-47ad-892f-325d40cc563e,6,3,X5,Midnight Black,qUt-3036
+7d14bec6-97ff-4d73-abef-0779baff727c,2,1,Civic,White,wFH-4078
+5632dc22-b823-43a9-8a6d-b150ce229229,7,1,C-Class,Silver,HJk-7333
+7efa0c2b-7dfe-432d-9983-084beddc8823,3,2,Edge,Deep Red,YEG-5258
+eb07aa44-87ac-49c0-9c95-92439344f751,4,4,Silverado,White,UcE-2244
+df917080-e4fe-43a2-aa8a-f6856faf6d7c,6,4,X5,Red,HrS-6802
+3d3ae91a-8094-48ea-bf74-8c51d183803a,2,3,Civic,Blue,iDN-2514
+be23791b-bcb1-4fc9-9094-44e98ce863c1,2,2,Pilot,Pearl White,qUS-5350
+70a7163d-1200-49ca-bfb0-1241e84c626d,4,3,Equinox,Blue,LrK-7423
+5df9bb5c-f9d7-43eb-8753-2f66352a32c8,3,3,Fusion,Deep Red,kmz-5188
+96906cbb-749a-47d1-9179-8b516b736c30,7,4,C-Class,Red,euq-2470
+fa932021-edf2-4cc8-8c87-ef97fa8b488a,5,2,Rogue,Silver,VXN-9772
+c86033e1-0fb3-4197-9112-dcb0e1a33d4f,1,2,Corolla,Midnight Black,Hka-0351
+3fc36b05-4679-4d3d-83c5-afa9375ec16c,6,2,7 Series,Dark Blue,yWi-6643
+61c3c747-8094-452a-ab5b-eef137dfc264,3,2,Mustang Mach-E,Midnight Black,zXs-5885
+504f1c91-b0ce-4ed9-9323-5df8b8cd705d,6,3,5 Series,Gray,WoE-5450
+9920236b-b9e3-41af-ab0a-5924a60800b9,3,5,Escape,Silver,jqs-6524
+f0471096-9702-4b52-853e-4b6b95901735,6,1,3 Series,Silver,TbG-9202
+05c5edca-5f8e-4f6d-8b13-adcc6a04f29b,7,3,C-Class,Black,mZe-5491
+317b3a45-81d2-4938-ab71-7768ce10d860,7,3,S-Class,Gray,eDm-2328
+f6f60147-3f56-4279-8646-3637526561c4,5,2,Pathfinder,Gray,oYO-3524
+f9815dcb-3c45-494f-97ec-ad73221052ea,5,3,Pathfinder,Blue,GHo-8957
+fe9f52a7-f029-4495-8ea0-a116b49c490e,1,1,RAV4,Black,ycf-4191
+d0581ffa-85ea-4ade-8952-e3c574216626,2,1,Pilot,Dark Blue,GeE-5715
+506c34f8-5ef6-4416-816d-a5b07054c1ed,4,5,Suburban,Black,Pez-7716
+80808c52-702c-47a8-a6ed-4437c913d754,4,1,Silverado,Dark Blue,Gca-7988
+60026ea7-a864-4b85-aa84-8966b030a09b,7,4,C-Class,Black,vSE-4144
+160c93ef-0c26-4cc9-bb1f-5cab0be643a1,5,5,Maxima,Pearl White,svh-2270
+647f9fe8-054f-4417-b9a8-3f0196159542,4,4,Malibu,Glacier White,Kva-7978
+efde01b8-826d-4bb5-becc-6d5a850389b6,6,5,X5,Gray,tFo-8458
+af4b5e11-ece5-49a9-9432-040dfdabd74a,4,2,Tahoe,Gray,Jpa-7942
+f09d3aed-8e16-4965-b90e-4353709c1269,6,4,X5,Pearl White,QeG-1311
+5fc964c7-e5ad-461d-b84e-c5ce52d598d0,1,4,Prius,White,Tpg-5306
+e2362141-bad7-485d-b9db-3298ccb03aff,3,3,Explorer,Blue,AXp-8914
+b2e616c2-d277-493e-ac20-9895c1d0ef34,7,4,GLC,Silver,Ecv-7686
+19a14354-6b00-4424-875c-cd77b36c4515,7,5,S-Class,Midnight Black,aWK-1115
+10732496-54ae-4011-93cc-1c04bcc9ad41,1,4,Corolla,Silver,ANb-2468
+cccfcc66-c3f7-40f5-adb9-389cbc684108,4,2,Equinox,Deep Red,wLk-6642
+02f9d653-58c1-4e2c-a191-8aea7c1755ed,7,4,C-Class,Gray,jqV-1320
+d510d746-98bd-4f9f-bdf1-8ad263080ca4,7,2,C-Class,Red,rMX-9699
+01a4a652-a167-4f2f-b5d5-7e3b32d4e441,7,4,C-Class,Black,hOT-4833
+a63415a8-9258-4754-abaf-d84fea53759d,3,1,Mustang Mach-E,Gray,LhL-6032
+585846a5-8c21-4bdf-bba8-7f70fad1aac5,4,4,Silverado,Blue,KFb-6826
+b16fbbb4-4742-4239-b4da-4698f23cba7c,6,3,3 Series,Gray,Fsy-0301
+509da91f-f467-481b-aa17-cfda1fc7cd67,1,3,RAV4,Pearl White,FeF-0571
+29403e63-a496-4edb-a720-add0bf301ab5,6,4,7 Series,Pearl White,uZQ-9899
+cd92611a-4847-4d64-bbc7-bb98692ceda7,7,2,E-Class,Gray,JXT-7775
+b086512c-e22c-44ad-be41-7d34ed714f4f,1,1,Highlander,Red,wGI-9726
+ff3f1a1c-80ee-49c0-b462-1dbe511994b6,6,2,X3,Dark Blue,eBU-8491
+4ca530ec-543f-4b9f-96ea-f67da8957bb4,5,2,Rogue,Pearl White,LbH-7723
+68620c0a-10bf-4196-a2f5-a7b7ba90e230,2,3,Pilot,Deep Red,PBv-5305
+43771ca1-058d-4b85-8b62-65ee12b6bd3a,4,2,Equinox,Glacier White,CCo-1938
+46a0deb1-9889-41cd-87b6-c65ae44e2ac3,3,1,Mustang Mach-E,Dark Blue,WVq-2807
+e9134d39-a72e-4282-be48-8e4223dfeb9e,6,3,3 Series,Midnight Black,bSd-4054
+39dfb15c-d9c8-4bb4-96f2-85dd203a7ed8,1,2,RAV4,Dark Blue,nap-7736
+b7da6c1e-4333-46b4-9bd1-b458c366c5e8,3,4,Explorer,Midnight Black,wlJ-3420
+0b1ed025-3499-4a0a-82fb-56ecd0b63f64,5,3,Rogue,Blue,pch-3667
+4961aeaa-9829-4ee0-9af6-89ddfd30aa73,6,2,X5,Silver,DvE-1561
+7921aa56-b194-4985-8518-65c201a862c0,1,3,Corolla,Glacier White,GDS-7700
+500f8b09-8e8d-4486-a230-f784271a167a,4,1,Tahoe,Blue,RoL-6440
+fbe5266c-4891-4ea1-9ac5-c1d53c56f23f,4,5,Equinox,Dark Blue,YIg-5982
+6f44e2f2-7160-4ab3-95e2-3b975c1cc426,6,2,X3,White,KCZ-2319
+0df0f0df-fafe-491d-980d-a634f2a35fdd,7,2,C-Class,Black,ZNk-5907
+32c5c78d-9ee8-4cb3-b16e-41b45051cecc,4,3,Silverado,Pearl White,erE-8408
+a345c3cb-d732-432f-b618-de5637a35732,5,4,Rogue,Red,sct-5257
+1c9cdaba-5b29-4aad-b1cf-f6204f68a843,7,5,C-Class,Glacier White,LWS-8431
+ffe7035d-1adf-4b58-8a7d-c0ab0ddc7579,6,5,X5,Red,Ueg-1869
+e4ce3e7c-9a4b-4d0b-8568-e050e2a3e238,7,2,S-Class,Silver,iCn-4112
+67377fb9-480b-4294-9921-e8f475260038,6,2,X3,Blue,tlO-4275
+5a774109-fd06-443e-b54e-a9c32af730c2,3,5,Edge,Red,SAc-0859
+425a0e63-8c58-4ff2-b698-326fc108c04a,4,1,Suburban,Black,WYe-8414
+1d329e55-410c-409d-ba59-aba8fe2c0819,6,4,X5,Midnight Black,Ztw-7809
+caf1b287-78d1-4903-8763-fa186bf63d51,4,3,Malibu,Pearl White,tMa-0998
+394c3943-c9f9-4080-b47b-bbb10cb2f9f1,2,2,Pilot,Glacier White,NVb-6707
+90eab35a-f1bd-4657-8b92-bc08495aa138,6,2,X3,Glacier White,Uiy-8057
+28f036d3-4616-4ae3-99af-87231f9dc190,3,4,Explorer,White,VgP-7208
+cdee42af-ddad-4188-a3c1-127d9ba1fa2f,4,3,Malibu,Midnight Black,jAP-8816
+8caebba6-1775-438a-829d-3e5164a71d7d,1,5,RAV4,Gray,rql-9452
+67f63bd7-7637-4140-a495-6ddd2603a952,6,4,7 Series,Glacier White,Dnl-7116
+267f7cb7-9990-47cc-86c4-e86058145f2b,1,3,Camry,Deep Red,TMe-3052
+4947064a-b21d-4b5b-886a-a130a49421ae,1,2,Highlander,Dark Blue,los-8169
+1d46b69e-7a56-4c60-84bc-4693e8ba3d38,4,5,Malibu,Deep Red,UeF-3785
+d2e447e0-594e-41ab-89ce-1da5452a9220,1,4,Corolla,White,UDI-8916
+7f78e771-fa75-40df-b9bb-1cca17d2a29e,1,3,Prius,White,FqW-2948
+c9d1ccbb-0264-42ee-8370-51a17d783f76,3,5,Mustang Mach-E,Black,JSu-8684
+498ef16c-e5bb-4344-8975-c4953f6c4a17,4,2,Malibu,Silver,kff-1894
+e2ae3382-52d6-47be-95b8-4a53d4e5113c,7,1,GLC,Glacier White,AQo-7043
+9f764e61-5a58-4065-be6d-26ea09a3e52d,6,1,5 Series,Pearl White,RqO-7479
+6ce452e9-5e13-4724-9572-b363629cd3f3,3,5,Fusion,Glacier White,QMt-0426
+c89125a5-3004-4eab-be4c-068c192689a9,1,3,Prius,Glacier White,xPt-5663
+f8d4b81a-41e7-4082-9e36-eda174b0d01f,6,3,X5,Midnight Black,teq-7418
+318c4084-43b9-4415-95b0-6a7ae77ee4e8,2,3,Civic,Blue,jCa-4738
+6a0ddc56-1ec9-4c9d-adef-72a0e5a55e60,1,2,Highlander,Silver,Tmd-1116
+2763ef9a-2474-4cdd-a8f8-262363564a27,7,1,C-Class,Glacier White,GYf-4705
+4d18ef79-8671-4b71-b9ff-67a7c2d28ab7,1,5,Highlander,Midnight Black,nBy-1813
+495b11c2-3b20-433b-9b2b-658cbc1c6310,5,5,Sentra,Blue,RyB-4794
+9149ca83-eac2-4f5e-bf68-ca0601505ff2,6,4,7 Series,Deep Red,Vpi-0340
+3c34ab49-ff8a-4522-98da-6feca3b18795,7,4,S-Class,Midnight Black,HRK-1000
+e6f50df7-ab49-4793-85b9-25cf054c3a9d,5,3,Maxima,White,osQ-9136
+c4188206-2c95-4763-b99b-f54cc8417a53,5,4,Maxima,Deep Red,Ipa-8947
+8781383f-eb6f-4233-90d1-29d9d3741f58,5,5,Maxima,White,XvP-3709
+cbc1fe02-b910-4a81-8133-ed4996369ccc,1,4,RAV4,Dark Blue,OAG-4957
+c15e00ff-8d7a-48df-8ea0-502784935a7f,4,5,Tahoe,Pearl White,Kvr-7919
+522441c2-f9cd-48f8-a977-6f341da29c0c,5,1,Pathfinder,Deep Red,Hqx-8344
+f64154cd-656f-44af-a3c6-474a78d21bf9,4,1,Tahoe,Glacier White,Xec-6155
+43704b22-bfac-4e2b-8208-d44ba66fdcac,1,1,Highlander,Midnight Black,zpp-8032
+5987525e-6002-4793-ab0a-44713818a57d,6,2,X3,Blue,DgO-3946
+22b7a4a5-5229-43a3-8b1b-9d37316b6e16,6,2,7 Series,Midnight Black,VRE-2920
+ac42bbd9-95dd-4dab-a9eb-0518623aa0e3,6,2,X5,Black,rbr-1714
+040c9c60-6bae-4b61-b4de-da37b21ae647,1,5,Camry,Deep Red,mSI-1144
+508775fd-fdea-4fa7-a557-a8ed329da23c,2,1,Accord,Blue,tYf-0580
+04dbb99f-b350-4855-896c-aaaeb5875a5c,4,5,Equinox,White,vFY-6275
+5334a50c-f6a6-4c09-a730-09985a0f5d73,6,3,X3,Blue,DQM-0193
+c27f08db-41b1-448d-91e0-72a0f31416d5,3,1,Mustang Mach-E,White,YZT-4931
+4edecdea-7505-4546-8dcd-316265960a83,3,5,Edge,White,hHu-0679
+4102e45f-518f-4419-b01a-f7126cd592dd,2,3,Civic,Pearl White,pLh-9369
+18b45822-2c38-4276-932f-d65c63aa9a04,1,4,Prius,Blue,PEA-5503
+cc9d1618-fc2e-4bb7-99cd-156a56274ba7,4,5,Equinox,Glacier White,lWd-4421
+b871324d-fa22-4a7f-853d-91400b54fe0d,1,2,Corolla,Glacier White,FxO-9657
+dc309911-3e75-42e0-bf6d-8afc252d6be9,5,3,Sentra,Blue,lth-2667
+d522ea4a-7a5e-4f33-8bf6-b9fd93db30da,3,5,Edge,Red,uAa-7900
+96ff3496-5b33-4794-8524-a413082d211d,2,3,Pilot,Midnight Black,wTh-9968
+97ba4f72-dc36-43ac-98e4-54949ee95856,7,1,GLC,Red,uZO-5298
+4a89b609-0553-49b2-a54d-e52ace35935a,2,2,Civic,Glacier White,qzI-1893
+a0bb03ed-a550-4c6f-92cf-cbf6273176dd,2,1,Pilot,Gray,bBz-5075
+e32127b7-b4c9-48bf-a06d-50f8a6721598,5,2,Altima,Silver,PNG-2902
+5f1a851b-d25a-438b-a18d-7b0d1b629e93,4,4,Malibu,Black,VkZ-3414
+a59fe471-cdb2-4657-a34d-7e4a522e7139,1,2,Prius,Blue,gSI-6436
+d17f6f8f-5602-4f01-b2ae-806e7d2c8682,6,4,X5,Midnight Black,orw-5944
+f6b127e6-6720-4857-891a-7c2e8ebe0e66,3,4,Edge,Gray,nDJ-3022
+8f35f2e5-3d6e-4c1e-8c69-7710e721bc27,6,4,3 Series,Gray,wvt-7777
+ca641a4d-6fbf-4a7b-80e0-626c4c0bc74f,4,4,Malibu,Dark Blue,DEf-8606
+fdc61461-7eed-4594-ae1c-db8f4464493c,2,2,Civic,Deep Red,wYn-3398
+910ae326-0bd3-42b1-8407-e7487e9e3204,1,3,Corolla,Gray,Tvv-5212
+2a19bef0-27c9-4617-8c85-05466d61978d,4,3,Malibu,Midnight Black,UHi-6081
+9f78d81c-b39a-45c3-930f-fbfc4fc74d35,1,3,Prius,Pearl White,FQD-3162
+da33d2c0-403a-48e2-a945-db7b35c6d237,4,1,Silverado,Dark Blue,vti-0818
+8707a757-4bff-4fa6-92f3-b6237b8fa837,5,3,Sentra,Blue,DMn-6969
+375c0873-9cd0-45a3-9d4d-d99a8a3519e1,5,3,Maxima,Midnight Black,xVn-5024
+85767569-5192-4072-8319-74e042e79765,4,5,Silverado,Glacier White,JQz-6415
+669d926c-5584-4d03-973d-eb71d7d10b14,4,1,Malibu,Red,yoe-1594
+ad1bd4e7-6ace-412c-9a4d-e559ed133a9f,2,3,HR-V,Silver,WAa-4440
+dc68f0ea-f057-4ba4-9694-b3e9ad6c6a3f,5,5,Maxima,Gray,mci-0595
+dede2d10-8b10-4fb7-86d0-8c9aab70f392,7,3,E-Class,Dark Blue,ckq-9415
+1c37c7fd-308e-4fc5-8805-6faf004428cd,2,1,Civic,Dark Blue,goI-5380
+669faed6-e49b-4888-af05-d5ec9a4434e7,2,4,CR-V,Glacier White,ERA-9440
+9c2a901f-ec79-462b-b580-1a259304ec3c,1,5,RAV4,Gray,BVK-4679
+efb0c645-9312-420f-8d48-db758169ddc5,4,4,Equinox,Deep Red,UBd-2284
+99a2dead-4a32-42b5-8416-300c5183c082,1,3,Camry,White,JuE-5932
+bb26d62e-a37e-4498-94d1-bee5a0631467,5,5,Sentra,Silver,CFd-8674
+bd850070-0073-42d5-9d28-b880d96446bb,5,3,Altima,Red,HFv-8590
+3de56435-86ed-4a8a-a16d-e80530b83ab8,1,5,Corolla,Midnight Black,RIt-3370
+388fd65b-a5d0-4536-9f00-a99743d6ab8a,7,5,C-Class,Dark Blue,SZf-6781
+d82ba77d-a659-4a0f-a1d8-3fb8fa529065,5,1,Rogue,White,fKy-7900
+fe9b2306-7a8e-4e10-be9b-a0f03bd8f64b,7,3,S-Class,Deep Red,krE-4767
+7cb50594-3305-4176-87b2-f0ba830f53ca,6,5,7 Series,Midnight Black,ZMR-1844
+4f1f0576-30cd-42e7-948e-e1b740397b4c,3,1,Fusion,Silver,gFv-0905
+b9cf6366-89ee-4878-918a-cad1da23bdf1,3,5,Fusion,Silver,kiZ-5260
+3c8c9843-1183-4745-9682-355820d504c0,5,4,Sentra,Silver,OXL-4893
+8cfff404-02db-4233-955a-de6fe9f8d953,6,5,3 Series,Dark Blue,xwj-5147
+856041ea-a9b7-4473-b247-a070f2ea243f,4,3,Equinox,Black,nwQ-7459
+20589b0b-c5cd-4d2e-89cd-37cb7fcc79eb,6,1,7 Series,Black,gjq-1072
+e7dd5021-f0b8-4ec6-8845-9a789ece2043,5,4,Maxima,Black,SLo-9058
+3d03fd40-256b-4fd5-a9c9-31070d8126a4,3,3,Mustang Mach-E,Blue,cnk-5290
+e0c4400a-3844-46e1-b622-02180dfdcc01,3,3,Edge,Midnight Black,VXj-9538
+be93f66f-fb46-432a-a0d4-068398b33cfb,3,4,Explorer,Red,sCl-5539
+672575e4-9f0e-46c1-b8db-384fd1018763,2,2,Accord,Pearl White,ANn-1263
+9d721efd-1d28-4e46-857a-c1722a91ffda,3,1,Edge,Midnight Black,Imt-2100
+3891779d-05fd-4a4b-9ca6-718eadbea9d2,3,4,Explorer,Dark Blue,tJk-5843
+c2e81138-314d-4a57-9fb5-af19e24d81fa,7,3,GLC,Glacier White,oeC-7954
+f676b953-2c1a-4bec-a51e-6f0a634f1914,6,4,7 Series,Glacier White,Kyw-1613
+3ead786f-73e4-48c0-bdeb-92367dc26a46,3,1,Edge,Blue,QLm-6095
+5aef6f96-cdb4-44b7-80b3-e1b08398fc72,3,5,Mustang Mach-E,Deep Red,fmF-0381
+7b75295e-008d-4c66-8b65-75f216e58625,4,2,Malibu,Glacier White,xss-0684
+5d7e9566-65e0-4cf3-9d2d-fd68fbe81d0c,3,2,Fusion,Silver,UJh-4652
+89ec7f29-4ee2-4990-b8db-78b212d2db0b,2,4,Accord,Glacier White,wvO-0712
+0c4932c7-95d6-449c-8c26-807033b27202,6,4,5 Series,Dark Blue,YkB-4037
+5d097fde-c753-429d-9b1e-938fadef3f3e,5,2,Sentra,Blue,hzv-9243
+da5756a5-05ff-4fb3-a4c6-413b70f0f09e,7,3,E-Class,Deep Red,uNm-3939
+48b8143c-35e2-47eb-993c-9ac0d31cbb83,6,3,3 Series,Deep Red,coW-5445
+5420b149-ebb0-4021-a98f-d606c0ceb236,6,1,3 Series,Dark Blue,xsT-7334
+3f0680bd-a066-4ee5-af50-8cbf26ca1d0f,4,2,Equinox,Midnight Black,zAW-6481
+c4ef7ab3-ee24-4e96-b7d5-34140dbb9ccf,1,4,Camry,Midnight Black,MDb-2134
+5e26e46f-c1f6-4b97-8c4c-ac5625bc62d9,1,3,Camry,Gray,dCm-4529
+728b721b-7065-403f-bfbb-997cead03c67,6,1,3 Series,Dark Blue,pBy-9836
+ede4843d-dc76-40e0-847d-f1e8cd760c11,1,3,Corolla,Silver,Ekv-6210
+909114cf-1c00-4789-be40-e23846f296b7,7,3,E-Class,Gray,DeD-7722
+23c6463e-4ac6-4029-9223-d36f06a9168a,1,3,Camry,Deep Red,ZoL-7748
+4f70b9c6-567c-4f84-b3f9-db49684f90d7,7,5,GLE,White,WGD-2263
+b75976dd-60cf-40da-b567-0330ac95fa2e,2,4,HR-V,Gray,CfF-8683
+2297f105-d019-4456-acbf-8314d2cff143,4,5,Malibu,Deep Red,Czp-3371
+91362f7a-5d3b-4c24-8472-8ded8b4ed44b,1,2,RAV4,Dark Blue,HaC-5321
+55ff67a5-be35-494a-a108-5cd479f644f5,5,2,Rogue,Red,GcE-1362
+bb8196ae-8c9e-478d-894c-a8b08f70a364,1,3,RAV4,Glacier White,cQS-2242
+e8697165-5533-4946-ad18-a6bc6e4b7b5d,2,2,HR-V,Glacier White,WKp-6496
+5e936e08-d7e7-49ed-b9c6-1bd988d7699f,3,5,Explorer,Blue,yIB-6688
+10c3ee3e-5670-4f62-a654-7479dbf8393b,6,1,7 Series,Deep Red,mxC-6605
+1f86db9e-0f8d-4840-8581-5d7a166b6f77,2,2,HR-V,Silver,Uia-4004
+96fbc70a-f009-4a9a-b4f3-6acb2f645ea1,1,3,RAV4,Pearl White,rYw-0599
+d475e66d-741e-43f0-b0c4-2006de7451f7,1,3,Highlander,Blue,srI-4905
+6448da49-606f-4ea1-a60e-cae585465ea6,5,4,Maxima,Midnight Black,Sro-7834
+fe6e40d7-7c83-472a-85b4-689986d8bd13,6,4,X3,Dark Blue,eEf-2865
+48cf1a03-c66c-43c5-b31d-7ca6a16a29f2,4,4,Malibu,Silver,qtd-9638
+878788be-f15e-4341-a4d3-1a0920a56b15,3,2,Edge,Black,prB-4256
+79296e0c-b3e3-4d20-9119-04788dd31ddc,5,5,Pathfinder,Black,Khw-7769
+ce559ba5-c78a-452f-8cab-e6a3e569eba2,5,5,Pathfinder,Gray,uOd-1962
+b8f44261-3b75-42bf-b5e5-1782445c7776,6,4,5 Series,Silver,lZQ-7630
+c3bea203-b667-4adc-9b17-3286f9db547b,6,5,X5,Red,Bkx-8874
+3815eb0a-3313-48d8-9dc4-713dd1c548b4,6,4,5 Series,Blue,SMG-1906
+623d5a7d-c9c7-41fb-8e8c-f382bb87eeea,2,5,CR-V,Red,OIo-8450
+ba588b31-5b2b-478d-b688-c6ecc180ce52,2,2,Pilot,Gray,jxl-6328
+7daa3dc7-f2f8-4b2e-91ab-94c36fd90da0,5,5,Rogue,Midnight Black,zIx-2718
+28dc1865-584e-4b1e-8d79-c7b9f4d3cfd7,4,5,Equinox,White,Kts-0096
+d860b75f-4c76-49da-86b8-ee98ee1b3af9,3,1,Explorer,Red,Pgy-6857
+4e91cf6f-22a8-4f62-9581-89d614103e9a,4,1,Suburban,Deep Red,uDc-0661
+3dd2b8eb-52bb-4625-b8ba-90d6558cd442,4,1,Tahoe,Pearl White,dax-9749
+8b617fe3-e053-4959-9493-c964fea5f1ae,6,5,X5,Blue,zsx-1324
+c4e32a59-f8d7-4723-a153-aac3d5554162,1,3,Highlander,Midnight Black,TVl-5229
+685e59ca-684e-41d4-a2a1-aeda58815b0a,7,2,GLC,Gray,rMA-2278
+d687f594-1853-4f99-af51-ab4c20917ab1,3,2,Escape,White,TQb-1297
+e9f14b2b-12cd-48f8-9627-4729d136d5a7,3,2,Edge,Pearl White,JSs-5049
+813c6070-80b7-42db-baa8-d05700c3ffcf,7,5,GLC,Silver,UUI-0823
+2f45c37f-5082-4861-a525-d2aa87315aac,5,3,Altima,Silver,zxQ-3284
+95dfca61-a8c1-4cd8-8965-f25fce0aa63d,7,5,E-Class,Black,vQi-4712
+3697616d-c6f3-4012-86e1-d6c61f157732,7,2,E-Class,Midnight Black,xUC-1656
+44353833-c5a2-45b9-943d-b8865e60a22d,3,5,Explorer,Midnight Black,cAc-8791
+a5c94754-ae24-4a96-900e-dfc4bd59a3ff,5,3,Sentra,Deep Red,oWz-9386
+5bf4b40f-2843-42d8-83d9-bdea3e4bd8bf,3,2,Fusion,Red,Mdq-5005
+7dc9e5ac-3f6f-4302-9373-7344c4d9f4d8,7,1,S-Class,Pearl White,dnV-3338
+42446956-20f2-44b5-ba23-1feb583bad05,5,2,Pathfinder,White,zHh-8497
+21844d7b-d83b-442e-bdbd-33504d7c017c,7,1,GLE,Silver,Kjy-9239
+52b9963c-9f3b-4470-b2df-fd500c85189b,2,5,Accord,Midnight Black,gor-5297
+d59b54d6-419a-42bf-84f3-ac05bb775a4c,6,3,5 Series,Glacier White,jfO-7957
+4d987ff7-182a-45a0-b52c-efae240f92e3,7,1,C-Class,Glacier White,UNp-5189
+09bff621-a6b4-41aa-b652-03fd09b7a6c2,4,4,Malibu,Silver,cMH-0173
+aff88715-9904-4bfc-8f7c-d86885cc2163,2,4,Pilot,White,HHn-2367
+a8d9f8f2-5432-435f-9b30-dbb84ae9bd18,5,2,Maxima,Midnight Black,JCG-7506
+6b5f054a-bcff-49f1-8c89-fb8154b295d5,4,4,Malibu,Glacier White,fWK-9205
+054401d8-7401-40b9-bede-ddac6c62acad,1,4,RAV4,White,eBB-1900
+f5d9604f-a285-408a-a3a9-ebe77126d502,7,5,GLE,Silver,tJn-0409
+fe0e7931-e326-4e0c-af3b-d530880007a4,7,4,GLC,Red,pST-1759
+7794f3e4-eb58-4329-99b2-21c8ab99f961,6,2,3 Series,Red,rox-1320
+e2aac5c4-51ee-442a-9d70-863998f6e399,3,5,Fusion,Midnight Black,cwb-3759
+ae196ba0-89df-4be6-a902-ea41730b58a7,2,1,Pilot,Midnight Black,YLK-2582
+957bb8bd-b88d-492c-88ad-8e202b2e07e8,6,1,X3,Blue,lst-4168
+34ded16a-5bb9-4337-86e5-d158bc36ca2d,5,5,Pathfinder,Dark Blue,hCE-5416
+0eed5ba1-ffab-4d51-a94a-6e48ac505e34,1,2,Highlander,Midnight Black,HoV-6722
+922475a3-6a84-41a1-a73e-83f8cd7f4a49,1,2,Highlander,White,kQo-7070
+a24b5d87-388c-490b-a484-df0ac27c2633,3,5,Mustang Mach-E,Dark Blue,KnP-4284
+c34c8389-849c-489c-847c-17d6e26ced2b,6,1,3 Series,Red,IAE-0730
+2f50f842-b99c-47e3-b412-6f9c14dc0410,2,1,HR-V,Dark Blue,RsK-1919
+4e0fc003-f656-4ecf-9828-6817439c4b37,5,4,Maxima,Midnight Black,XPj-4648
+6511c79b-59be-446b-a39d-ac1acf203a94,4,3,Malibu,Red,hEk-3485
+651f27ca-61c3-4087-9884-0bcab07e5def,7,2,GLC,Deep Red,MPc-7136
+c994757f-5db5-4d4d-b1b6-6caafcd08df1,2,3,Pilot,Glacier White,Bal-4619
+ecac201a-f0da-4e24-b340-c22de5519cf2,3,2,Mustang Mach-E,Silver,MUV-1763
+2f4f6e15-8960-4057-aba9-13e9815367c4,1,5,Corolla,Silver,din-8010
+ed41589e-0154-4125-acbc-bfb49350aa16,6,5,3 Series,Glacier White,YAu-3144
+cfaffd68-83fb-44e0-b2b4-4f82d988bf0e,3,1,Fusion,Blue,uya-7489
+d79d67cb-f016-4f5d-97d0-608581d7c004,1,1,Camry,Black,WJO-7203
+7bd22413-ed40-4d47-8d07-8bed36eac75a,3,4,Escape,Deep Red,stE-3129
+d6393c11-b23d-49b3-b0e2-7e9c990d0ef7,6,1,X3,White,jYy-0386
+d16021b3-69cc-4be7-8bf3-1b926376ab08,2,3,CR-V,Gray,Hfh-2601
+5ebe3e29-1de5-49f8-bcdb-af29ea4a6217,4,3,Tahoe,Pearl White,VhH-0308
+7eba16ac-1c81-48a7-8fac-e6c149e2afec,2,1,Civic,Glacier White,mlJ-6456
+56b40bb6-ec9d-4286-9d01-ee0522a58ce0,7,4,S-Class,Red,CJZ-4052
+b613a205-0dcf-4233-a483-c292db7b419b,1,5,Highlander,Pearl White,Wmg-6178
+f92ac2e9-7ac5-47c3-891f-6c51f04fcd48,2,5,Pilot,Gray,TaP-1284
+e87c7ad4-d466-4a0e-86bb-437b6febd9bd,3,3,Explorer,Gray,wGS-0247
+30f8163a-68f0-4bd5-a005-c1a9419a8d08,7,5,E-Class,Red,DeO-8936
+5a0695a1-d555-4235-bdc2-86c7f35941eb,6,2,7 Series,Red,yBX-3307
+6bddfc48-06fb-43b3-a067-2ed564047724,3,4,Edge,Gray,cnh-2394
+4146e0e3-2ece-43a5-90e5-3c215d497e7a,1,4,Corolla,Black,Big-4694
+2e12be0c-c817-41d8-9829-e612a26fb7d5,1,4,RAV4,Gray,LBs-6207
+e56de199-929c-4388-ab5b-5b2f78bd3937,7,1,S-Class,Black,LuV-1538
+f84b6ec3-9dab-407e-8d2b-8c781c26afb8,4,3,Tahoe,Midnight Black,nec-5422
+25f8590d-02f8-4f3a-a670-7cbfc1a19e9e,6,5,X3,Silver,deS-5864
+90a35395-25c1-4054-820d-331b4dac944c,1,1,Camry,Blue,NYw-7784
+d52c083c-e3b8-4cb0-9ad3-3b9e33db28b0,6,5,7 Series,Black,Xwo-3243
+d5d13aaf-2f72-4a26-a3bc-7277ebbe7ae9,7,5,GLC,Pearl White,bzd-6146
+ae6097ab-deb7-43b5-a9f5-90975467b1a8,6,1,X3,Red,yHn-1143
+7327ee36-d436-4c31-b5df-1681e7741d54,4,3,Equinox,Blue,xuJ-6479
+a303fe31-aa39-4603-9240-70170dee348a,1,3,Camry,White,ZEJ-6676
+f8b8c82b-d414-46c9-913d-61ecd7938952,5,5,Sentra,Pearl White,lGv-6182
+e9037f9e-5da5-485a-b478-8f58f09a2e36,5,1,Pathfinder,Gray,nhW-7765
+70e622d8-fb84-4e87-8269-b238b2eb078b,7,1,GLC,Dark Blue,laY-9105
+0949a88e-48bd-4fa2-a664-927cd250c516,5,3,Sentra,Silver,djP-3951
+d75433b3-e9d5-4d8f-a081-6659356ffcd8,7,2,E-Class,Midnight Black,BLs-8837
+7017e089-d7ce-4b0e-a818-65d9d2f52986,7,4,E-Class,Red,EFG-3940
+b40fab42-f39f-412b-bdb9-2cecd1390d41,5,2,Altima,Silver,DNh-4401
+0a03373c-ebb5-4256-9699-ab36087bbfdf,3,5,Mustang Mach-E,Gray,BJl-8094
+1ad124e5-81e0-43d1-907e-b774f5cd4ce8,3,3,Mustang Mach-E,Silver,Mmn-7514
+f04edbf5-cabe-4ebc-a4dd-f80128ef7cf9,2,1,Accord,Deep Red,LDj-3707
+cefaa005-d96f-4d6c-919c-819dffe60651,5,4,Pathfinder,Glacier White,ral-8833
+d6361588-6a56-4f07-a31b-e7de3fc82c9b,5,3,Sentra,Red,ViR-1941
+53d916fd-e083-44ea-b2c5-2b5f984f5426,7,3,E-Class,Pearl White,AGH-4580
+829866c2-7dff-4672-9710-1f0f694a3e9b,3,2,Mustang Mach-E,Gray,akl-1244
+cd85e95e-b32f-46f6-8b91-39ddecea8c7f,5,1,Pathfinder,Glacier White,QUT-2428
+2750885c-4acc-46df-b38a-a69ce7877639,2,5,Pilot,Red,yMW-4427
+5e135ae7-1962-4bbe-903e-6841dffc45fc,3,1,Escape,Pearl White,xRR-2661
+20c00322-c20d-42a8-94f9-e78985768aa9,5,1,Sentra,White,pyt-4835
+e76bcc18-9b57-4fe5-ba99-d1425f99c88f,3,5,Explorer,Dark Blue,sMT-8942
+e9f467b6-fb36-4562-a516-0181dea6cf3a,2,1,CR-V,Midnight Black,BBi-2210
+ca28d521-be44-42df-a2c7-22fab7733562,2,5,Civic,Black,uWL-9367
+009d4b99-b0d6-4ab7-98a3-12e00d5d984c,6,2,3 Series,Gray,dIm-6839
+b99dca5a-a38c-4f7b-8303-242df414ddf0,3,4,Fusion,White,yJi-2883
+c78e266e-c462-4c44-b8b9-d26863cee740,2,5,Civic,Deep Red,RPt-2017
+900237a1-3c80-4f9d-8aae-944d9c3bc367,5,1,Maxima,Silver,CAm-5816
+e8da5416-70a7-4478-8e57-34e415523a1f,6,5,7 Series,Midnight Black,BMo-1286
+56865901-96c9-48c5-ad34-3d8fb153a4e0,5,5,Altima,Dark Blue,gaa-9970
+7b2e4a7c-6389-4e20-abb4-6d8e8099bb24,6,3,7 Series,Dark Blue,gpo-2581
+407f9b49-fe26-4550-89f1-afe174bdc677,4,3,Equinox,Red,dHs-4143
+d8da7a5e-f6f1-48d3-b43a-b4359fe20396,1,4,Highlander,Dark Blue,NsJ-4529
+ef815f2a-9a46-4aa0-b11a-4719c14702f8,3,3,Edge,Blue,dEg-9875
+0440972c-8f13-4f25-93a0-b80a8dfecfd3,6,1,5 Series,White,wxL-0853
+152b8128-53f4-4ded-9577-091c1ac57156,3,1,Explorer,Midnight Black,kdQ-5420
+40a99d4c-eef0-4324-b97d-ea8f7668981a,7,1,C-Class,Pearl White,urm-9387
+8a1e9319-21ef-4a69-9e82-a1760508f422,3,1,Fusion,Dark Blue,MhZ-3196
+50107f0e-a35d-4c85-bfbc-4b9393a29d0c,5,3,Maxima,Black,WTD-4733
+541b3d92-844b-4e01-896a-69226f0a8548,5,4,Maxima,Gray,Tnr-2048
+a1f3f769-2027-4907-b731-3676a3db81d0,1,1,RAV4,Dark Blue,rcH-0656
+a5ce523f-ea7b-4a0f-8bcc-b2e1d49c5dbb,3,3,Fusion,Gray,SAE-0015
+ec7bba50-acec-4cba-a8be-af31a45c762a,1,2,Prius,Black,mVb-0730
+05228702-72b4-4d0c-a56e-790bbd21b650,1,4,Prius,Black,qwu-0382
+eb3b8d68-59da-4a4b-a51c-cfa9c24377b2,5,1,Altima,Silver,bqY-2499
+9c7704e2-3814-4ba1-ad1c-11d78796b75d,7,4,E-Class,Dark Blue,cVd-0816
+7576e07d-bc2d-47da-acdc-579f4c9ef612,3,5,Escape,Pearl White,mJp-0331
+4da0f91a-dcda-478a-870c-f84006a893aa,5,3,Sentra,Midnight Black,BSv-2037
+17d9d2b2-ecaa-4c02-a4b3-1cef9bc79807,5,5,Sentra,Black,ABo-9581
+b58653bd-699a-47b8-b2ff-4a09c65866e2,3,4,Edge,Midnight Black,eWr-1530
+5c6a3749-9594-4a0c-bcb1-0860e5a41974,4,4,Tahoe,Deep Red,ZAZ-7772
+e8401b05-4420-453b-bf12-b31845a2bcdf,5,5,Altima,Gray,Wyt-0191
+1dd9f823-cfa1-4268-83b0-5435ba91c09c,6,2,5 Series,Black,YZp-7336
+1d1f659f-83a9-4c1d-8c18-98f36c958eb7,7,5,GLE,Silver,FHH-8635
+f55f5a79-fef7-4c2c-a9ba-d1aa65abe122,6,4,X3,Gray,xra-5723
+37e59505-a9ee-48fe-a128-573a79a1d4d0,4,4,Malibu,Blue,Uih-9708
+7b346e9c-f664-4b22-877d-6014d05526cd,4,1,Equinox,Dark Blue,Jfp-3702
+b4477426-7fd1-4025-87de-7ef295a02a38,3,2,Fusion,Pearl White,bUu-7986
+991ed507-da22-423b-9d1e-b3946a4cce89,4,1,Suburban,Silver,Qbg-9259
+693fd2e3-d243-4029-84c0-32d53784e704,5,3,Rogue,Silver,vFV-6551
+9302cfcb-ec5b-424e-b599-194f252887d1,1,1,Corolla,Glacier White,mqD-4485
+272e80e6-e46d-424e-86b8-41abdf8e1a52,7,2,GLC,Gray,tDt-2969
+db5de2d2-0f54-4442-a891-c2d26d4d921d,4,4,Suburban,Red,nNC-1129
+5fff5864-35d3-4e69-92d9-61f9311fb266,7,5,S-Class,Red,yJY-3173
+ab63d1be-abad-466e-bba0-d77ec8fa34fe,2,5,CR-V,Red,FkF-6553
+2025e0db-b0eb-4aa1-8661-a5ba7cbfbb17,7,4,S-Class,Blue,WRe-9431
+f08c1863-391d-4ae8-9da8-63699f6e7349,4,2,Suburban,Dark Blue,tSg-1376
+f052a86a-8524-4301-9e9a-cd10e85c0e5e,6,3,5 Series,Midnight Black,ZqZ-6827
+63a77497-b4d7-4c76-a7c3-19b92a124ac0,3,2,Explorer,Gray,Tii-7858
+83e744a2-00b0-4572-aac7-2077ea9bf1ed,3,5,Fusion,Glacier White,TpU-5081
+6f5766dd-eb21-4da6-bcf7-f63785f67998,5,5,Pathfinder,Red,fjX-9991
+b2c4fcce-6ae5-4db2-a485-2c2b97e2444f,3,2,Edge,Black,OoI-1871
+e4f07368-848c-433d-b663-4271e5b16316,1,2,Camry,White,Osz-8260
+68a0b2b2-254f-43d4-a65f-703b50504ba3,7,2,S-Class,Deep Red,ced-2700
+e4e31ffd-a7e6-4b51-a9f3-2031a59bf32a,4,5,Suburban,Midnight Black,vSV-3802
+e8f363bb-3ffe-453c-bb57-dd4dde10e443,2,4,CR-V,Pearl White,lAW-4565
+75dbe1cf-fdd3-4b27-ac57-09ea467b7bbf,2,2,Pilot,Midnight Black,hxY-4739
+d4b7953c-7737-4847-ad5c-bc15d6fb087a,4,3,Silverado,Midnight Black,dvC-9941
+e2255ffc-5082-4589-b60c-f13489df1973,3,3,Explorer,Blue,bTG-1415
+366d5aaa-bed6-4616-ae14-0c3911e2c2c6,3,4,Edge,Red,jUz-7163
+ab13ee15-4f24-43ee-88d7-69a34ae08187,4,4,Silverado,Dark Blue,Klc-6409
+8549e0a4-45e8-432a-97b5-cf7085e3cd2d,4,4,Malibu,Black,EHd-1911
+cd6b1500-6485-41d7-8a46-f5fad9136981,4,4,Malibu,Silver,rry-1953
+dddc238e-16e8-4e0d-8533-404805a53569,1,3,Highlander,Red,OAE-3911
+cf68c5ef-f16b-4a5f-aad5-c40e47b3b2db,1,2,RAV4,Pearl White,oKC-9480
+a5e80689-0e67-4873-9560-81a9d4b1388d,4,2,Silverado,Glacier White,EKH-7982
+b814742e-a441-4fe5-9f3e-f088401cde11,6,4,X5,Black,fyJ-4426
+55f3dce1-9cac-4b5f-801d-6c0a87cd2301,3,4,Edge,Pearl White,TOx-7283
+5286df6e-8b56-4001-8b7f-f71e0940ae6d,4,2,Silverado,Gray,ApK-8500
+c92e15e6-8b27-4e39-96a9-2afd6ffe47e7,1,2,Prius,Deep Red,Wsj-7927
+aa339c42-8000-481c-9581-113b2e0bca1b,4,5,Suburban,Gray,kvj-9638
+ad732213-99dd-4132-b081-aac272e98ae0,5,5,Sentra,Dark Blue,DAC-4419
+7314aec5-c17b-4b18-8374-23ceb6eb8a97,3,4,Escape,Gray,auU-1660
+25ebb70f-0374-4d26-b7f2-0cc76916856b,7,1,C-Class,Glacier White,crM-6208
+abbe1e52-2498-4287-9b06-3aea1bdefdeb,4,5,Silverado,Gray,Fvj-9528
+c9c6f9b9-b7c0-4c1c-83e0-2cc6610d4302,3,2,Escape,Pearl White,PCi-8604
+0d4f6b6e-efe5-444f-bc0e-6c54b160ebad,7,1,GLE,Blue,SgF-1116
+dd880cc1-edeb-415a-84ef-810e57692432,3,1,Fusion,White,weN-4146
+b15be727-0ed6-4d9f-9841-dbff5be1ec8b,1,2,RAV4,Blue,jLe-2551
+8e58dafb-9aa5-442d-8e31-4b5d8efafb73,3,5,Mustang Mach-E,Blue,pWi-1671
+3af476f7-7d5c-4ac3-8669-815d2b765a86,3,4,Edge,Red,RxY-3200
+2b8fc4a0-9f95-4c37-9905-5bcb72ffe674,2,2,Civic,Glacier White,UCW-7220
+45489aa8-d392-4170-93ac-8fb66760ba0f,4,1,Tahoe,Deep Red,nrr-8079
+e581cdb1-53f0-4e08-a175-e361ee5f99c7,7,5,E-Class,Black,JuH-4811
+0bbf1f89-5175-4620-aa0e-5714f02a1347,2,2,Civic,Midnight Black,Wzf-5672
+a5c658ba-b4ba-4766-ba11-e3effcfd2dc3,6,1,3 Series,Silver,MrR-2351
+5e16243a-a879-47d6-aaa3-c6b34aac7b47,6,2,7 Series,White,bFQ-9446
+623edad3-bff9-4080-bd1d-5e1d0dd21c7f,4,5,Malibu,Glacier White,gTj-2330
+57e8495f-66bb-4d09-a638-ffbb36b0e72e,7,3,E-Class,White,Voz-6948
+6b46827b-b549-4c59-b133-9210a2721382,4,2,Equinox,Pearl White,IGz-3567
+bbc2ae3f-6a9b-42e4-a025-796d4bf689bb,4,2,Silverado,Pearl White,YNx-8880
+ce6318c3-de79-4705-ad64-90a1ef8b0902,6,5,5 Series,Silver,lNT-1189
+07e68100-57e3-4a63-a972-ce6601bea296,4,4,Suburban,Pearl White,Gzg-2154
+3ad59912-eb08-4ab2-97f5-518820b63149,2,2,Civic,White,CoT-2753
+0a237bee-e408-4be3-8546-dc2897586d2a,5,2,Altima,Pearl White,HQP-4585
+6d2e31f4-29a1-4f73-8b08-18d8f1a4de21,4,4,Malibu,Glacier White,XCF-6509
+117c30b7-4b91-4afb-a344-6d4e02e34333,7,2,C-Class,Dark Blue,Vni-2782
+4b8319b6-471d-4ffb-b189-65d89b00b977,6,3,X5,White,ghW-3338
+d554baba-b1e8-4532-b40f-83e25b4666b4,5,2,Altima,Midnight Black,CDP-2422
+8eb16bdb-6d72-47fe-bf65-780e03732909,1,5,Camry,Midnight Black,NRk-8133
+217fdfdf-e024-47db-9251-977657d292ca,7,1,GLE,Pearl White,Brm-1993
+e1cee025-1ba6-4b17-95dd-ccdb946b2883,2,1,Pilot,Blue,JHg-1185
+037199a0-db8d-4e91-8937-7d66136c6294,6,4,5 Series,Silver,oTU-1591
+8f699768-6928-452c-8a8c-129a7df529f9,4,1,Malibu,Dark Blue,Gqj-8739
+9854fc64-5096-42a4-a2fc-048cbdd2633d,1,2,Prius,Dark Blue,Uou-8976
+97895ef0-029b-4a4f-87b7-84a488eca12a,7,3,S-Class,White,BPF-4954
+6bda43af-4851-48ec-b7e0-579c192df964,1,5,RAV4,Midnight Black,bMQ-7618
+42ef7c86-19cc-4eee-a727-465a3671d85b,2,4,HR-V,Deep Red,ngh-1210
+775f1647-cf09-410f-bf4e-e0ee36c1a85f,6,1,X3,Gray,VHu-3136
+b5c67a6b-d631-4d70-a020-b60b9390ee9d,3,1,Mustang Mach-E,Pearl White,ztk-0838
+a3055d00-a70e-4fd5-9c16-32a12938be7b,1,5,RAV4,Red,luO-4344
+2bfae015-ec28-4ed7-9755-86c52152a41c,7,4,GLC,White,yJP-0132
+1db4a726-91ee-452f-9b2c-183089fe6710,2,1,CR-V,Dark Blue,xak-5788
+d06cb130-5afc-4db8-a181-473baa296c5e,3,2,Edge,Gray,OnR-6901
+1225aa3c-4640-4460-b9c7-1ae575e58a1d,3,2,Explorer,Gray,vfx-2472
+b3046969-048c-45e2-a5c6-ac835366929e,1,5,Highlander,Black,vkb-4027
+986328af-4911-409a-b29a-783a133f0e5a,5,2,Pathfinder,Black,OKC-4693
+e450a148-b3a5-48c4-aa9b-8ac8a635b34f,6,2,5 Series,Black,Dhy-5791
+d9b649ef-ee59-415d-84d5-79ecc42a86d9,2,3,Civic,Midnight Black,hAm-6531
+ab6679cb-1416-4c17-b1db-e7e715779b14,3,5,Escape,Glacier White,JVQ-2961
+349a1b7b-899a-4577-a890-fe798dae5bb3,6,4,3 Series,Pearl White,ljv-1447
+42fa8279-0f40-4812-8c81-47da51e2e913,3,5,Edge,Gray,RcH-2580
+d2a16054-b73a-470c-8642-d0cdbc05de04,4,4,Equinox,Gray,mXg-6325
+b166aff0-aa9a-4b8e-be06-04f8bf19cb62,5,5,Sentra,Gray,fZL-7979
+f11379b0-bbd4-4606-b6ee-9c0684dbf633,6,1,X5,Pearl White,WSt-7167
+d5bf7759-354a-42a7-a680-974c5c657045,6,1,5 Series,Silver,Hle-0458
+d9f62122-2998-4d14-8c00-a563665bfc22,5,4,Pathfinder,Glacier White,HbB-0915
+0876a83c-9e87-45c0-a60b-d50098a28290,7,3,GLE,Red,ZoL-0476
+56437f7f-9307-492e-9a0c-0d7d626804e8,1,2,Camry,White,oCo-8786
+318fbf65-05db-4054-a823-f1fe2f84c435,3,5,Escape,Glacier White,kSf-3160
+f5952e01-f1ab-422f-8d56-23a043efcd0c,4,4,Tahoe,Gray,qYm-0453
+3015c9c4-f608-4b48-b4d9-5c45f3c16d1c,5,5,Rogue,Silver,pMn-7377
+1d3fe8c8-1576-4f52-b237-a96215cffb0c,5,3,Pathfinder,Deep Red,ZVQ-4264
+b1cae480-cd5a-4b4c-9fd7-01e07c7e0fce,1,3,Corolla,White,BQi-2725
+a89e74ba-81a1-4b62-ae9e-ee3c3ea841b4,6,4,5 Series,Red,Zae-7474
+e33153a0-1c9d-418f-a132-0526672b4973,6,4,X5,Red,Btd-9106
+84f47d16-b30f-47d4-9963-a5a9b218f187,4,4,Tahoe,Glacier White,iDA-3926
+754b3475-f370-4c3a-b9ba-f8f9db4aa216,4,2,Malibu,Black,poA-2241
+b6d853a8-8b8b-4548-842d-63958f85cbfc,4,4,Tahoe,Midnight Black,WiG-5383
+466aa51b-9c5d-48d0-8985-23e6faf6aecc,2,1,Accord,Blue,qpJ-3115
+29ecf1f3-00ce-4aef-949e-287a87c06c76,5,2,Maxima,Pearl White,JSg-6985
+be4c1fb9-38bc-47b3-b0c8-7630d72db9f6,7,3,GLE,Silver,CLC-3224
+57d65ea1-a51d-4846-9446-dff6065a8f27,1,2,Corolla,Pearl White,Wwi-2669
+48cb3e0a-fec4-4c81-b1f4-60cb28e557d1,6,3,5 Series,Red,zon-3057
+5aa2429c-4e37-4584-9930-642ae6eaf4d3,2,5,HR-V,Blue,EGy-6737
+e255ee9e-623b-40ef-b683-dd056690c7ac,5,2,Rogue,Midnight Black,fhj-8342
+d18d6d4f-4933-424a-9f5b-d72ce94303e3,1,2,Highlander,Dark Blue,dng-6429
+13dd9c18-21a4-4451-9cf1-1061534fa9e1,2,3,Pilot,Glacier White,Tbi-2586
+9bb549fb-c758-436d-b3f1-beaf0f975ce3,3,3,Edge,Dark Blue,rBk-4336
+d9abcbe3-5dc7-483b-a123-8786f2602f1b,6,3,5 Series,White,wwp-6474
+bf1fea62-1763-4e30-9b60-c0f11eb3049b,3,5,Escape,Dark Blue,udC-6407
+7e4f0009-7d1e-427f-bba9-a2406761d40b,4,1,Equinox,Red,xAs-4363
+fed93317-8ba0-4331-86a2-7b3b6eba92e8,4,4,Suburban,Black,QJN-4622
+cd047411-9202-46ee-8e93-6e0422582a89,7,2,C-Class,Blue,QmO-3518
+490b391a-3f74-4e3e-a945-61e06d2bca0f,4,3,Suburban,Gray,yxA-1660
+9889595d-7a1b-4158-8c30-8922e71bbc9d,7,1,E-Class,Gray,Sup-8987
+7a9a0024-e566-42cd-9433-ca4dee4b1a77,3,1,Fusion,Deep Red,olc-5896
+351eb8c2-0fee-4cea-a5e9-793b5b308c14,5,4,Maxima,White,Mpj-2047
+93fcc828-2c37-4306-ba36-ce7584923a56,5,2,Maxima,Blue,zJU-6300
+cdd272c7-95f0-469c-8692-e98b220bcd38,3,3,Explorer,Gray,lMY-0185
+c325b82f-de54-4eae-9733-6a129f5affa1,5,4,Maxima,Deep Red,zdm-5957
+d83e3b1e-b0c1-45e4-ab28-e5948b5c5e68,4,4,Equinox,Gray,Fxb-7825
+38aad444-4954-4a24-99b3-ba1654060f60,7,2,C-Class,Blue,EEB-1032
+e127ca29-0977-4774-9def-343e11361b9d,6,2,3 Series,Silver,MTl-3467
+3bc61ede-21f8-42d4-bc04-ccf2570dbddc,1,5,Prius,White,iAQ-0956
+74c309e7-85fa-4940-ae44-341bc04d537a,3,3,Escape,Gray,Ijk-1066
+966d0669-9cc2-48c6-add7-fcbb8bb80ada,5,2,Maxima,Midnight Black,ypP-9819
+104cdeb3-5ec8-4131-b5b3-54228a7d9fc6,7,2,GLC,Red,uOt-8405
+f57f192b-b4f5-4638-bbc1-dbe44e5adc97,5,4,Sentra,Gray,IUy-4226
+30a65e44-f58e-4a3c-87b1-e366fb57e16a,5,3,Rogue,Pearl White,Hny-6547
+6ce43ddc-1d2e-4efd-b7f7-6a77d384df5f,2,4,CR-V,Blue,CXA-2380
+371c9951-4032-4a4a-abd7-ba27e9ab2e90,4,2,Suburban,Deep Red,SWh-3088
+e2127a06-8a2d-4465-ac84-0aca2877967a,5,4,Altima,Blue,Xbx-7365
+6d3505bb-b8f5-49dc-852e-cfa3d776c29a,2,4,Civic,Red,rtz-3122
+285880ec-e3d7-4028-a6fa-35a02bb36366,1,2,Corolla,Gray,BHp-9831
+c7fd9a63-d737-4d2a-850d-8700c9c46e54,2,4,Civic,Silver,RLw-3706
+a2aef849-8317-4b8c-a053-b0b3947b07d5,2,4,Civic,Deep Red,QMS-0455
+b941a62d-e10a-41cc-b8c9-6d0f2363e9b6,6,3,3 Series,Deep Red,ABT-8949
+b346154d-7058-402d-9bef-91ce0980ec52,1,4,RAV4,Pearl White,DzA-8381
+63f03404-ce1d-4c35-993b-4a5cfc59fa61,3,3,Explorer,Midnight Black,bSu-3004
+b527c55a-4492-4c52-8389-7341a442b74e,1,3,RAV4,Black,zKb-9079
+82030450-a2fb-48ee-9785-28d0b4dc1c8c,1,2,Highlander,Dark Blue,gzv-1871
+e19cfc3d-ad15-422c-bc92-ba8f7a09238f,1,1,RAV4,Silver,byK-0488
+059d1c6d-6855-4279-8b3b-e3334fe213f9,3,4,Mustang Mach-E,Black,RMU-5919
+f0843cb9-27dc-47e3-b6e1-6523427e8473,3,1,Mustang Mach-E,Silver,Gxb-2858
+77beba1a-c5f0-4edc-96e0-2e4cd0717664,6,1,5 Series,Red,JGZ-9656
+8c6d0aca-28dd-4f4b-a8fd-b4ccda51461a,4,1,Suburban,Silver,RPs-8834
+1fadc3d4-7f79-4f7f-88d2-7c7f6475c6f9,7,5,C-Class,Deep Red,Kbm-5058
+dba3a0b0-1ed4-4fc5-a037-08ec964b4e92,5,4,Pathfinder,Pearl White,NoG-1822
+3e54eb1e-3546-43fc-8313-696650829e12,2,5,Accord,Pearl White,yiL-5508
+c6f4bfa2-9792-4732-9b7e-d1ff4355cdca,7,1,GLE,Silver,jDE-7827
+02243bad-fddd-4c04-8cbd-5000133dff6f,1,4,Camry,Blue,jjB-6937
+f13a105f-f745-486c-ad29-567badd8cd83,3,4,Edge,Glacier White,Jtc-1142
+8e10ad8a-fe06-4f37-9a3c-ef6beb5477a4,7,3,C-Class,Silver,JaM-2207
+cde096a1-65d4-44d1-beb4-f95d3efc89a7,2,3,CR-V,White,jhy-7823
+df990694-be2c-453b-9495-5ba57e59734e,1,2,Camry,Gray,vxL-5524
+6bbc7c3e-beb0-443a-acb4-5880a7dd66f7,5,3,Rogue,Black,odv-4354
+3b238e3d-b279-4baa-a42f-79772006b204,1,5,Corolla,Gray,abx-1573
+9aef2655-86a9-4a50-aad8-11ff91e1942a,1,5,Prius,Deep Red,trD-9390
+315df602-4fa9-4d32-be17-8855c0219ec3,2,2,Civic,Midnight Black,VSQ-6208
+34567939-8354-4313-912f-3c5d516ac51e,3,1,Fusion,Dark Blue,wQK-8683
+9af26cd0-5adb-47ce-9a45-8a73b8ace982,7,5,S-Class,Silver,ulj-0560
+bf748ebe-64e0-4395-bba0-5782a7b3500a,3,3,Edge,Midnight Black,Xcn-8102
+f7110b8d-d3ae-4472-984d-5814748c7f6d,1,4,Highlander,Midnight Black,LKi-6735
+335f0992-3f87-469f-9ef1-8372af892ef2,5,3,Altima,Gray,pvG-4191
+7efdbd25-8b13-4daa-9ba4-32ba4f14d193,6,4,X5,Black,NYB-9062
+501158d8-80b4-44bf-a5bb-f8ede1a5e9b5,3,2,Explorer,Pearl White,oYo-9809
+5aa0fc99-b126-4ccb-aaa9-c11a2f21c11d,1,3,RAV4,Glacier White,FTT-7251
+9c52129c-de7d-42dd-910f-a079339e34ff,4,2,Tahoe,Red,qwJ-1680
+7f120a71-aab8-475f-8444-0bc4606870c6,4,4,Silverado,Silver,CUm-4399
+ba559161-258e-41a9-9543-261f482f770b,6,2,X3,Silver,HCN-9585
+af5a7026-49af-4702-aa33-8b5b26607531,6,1,X5,Blue,jWi-2291
+1bfc560e-741d-4b71-bef8-6519042444bd,5,1,Sentra,Glacier White,GMQ-7113
+b5c02b58-6efd-4c61-af0b-53f792588642,2,2,HR-V,Glacier White,KOd-7165
+43092ca2-b6be-4ca9-bbb9-fc874149c5a3,2,2,Accord,Gray,lWP-0919
+133efc36-5e6d-4083-8a9a-108c7a7b4333,3,5,Edge,Midnight Black,icU-2786
+57ecaed5-9167-4973-a43e-695f3e2d9d21,2,4,Accord,Red,EJT-0977
+1025dffc-a0fa-4f71-b47a-a7f07d7e6988,4,1,Equinox,Blue,cLi-5434
+65695483-f84f-489e-98df-d53864ee487f,4,4,Equinox,Silver,DNr-1143
+6fdaea21-1ce1-4a49-9f56-5cf684a0859f,5,3,Pathfinder,Silver,IqD-4442
+f9921248-863a-4d0b-a3f8-6f1030ac95bb,6,2,5 Series,Silver,jRw-2399
+50f0e83c-3cb0-45f5-88ed-d9302f219993,2,2,HR-V,Red,TCv-5064
+7572477e-0927-474e-b521-072bd42100e2,4,4,Malibu,Blue,Afr-5314
+71c33bcb-b249-4674-9c37-56199ca8fd01,5,2,Sentra,White,wFJ-4990
+8a0c5f5d-668c-4fa4-99b0-c4784f73bd52,3,3,Explorer,Midnight Black,gIc-8685
+d4644655-64cb-4582-9c30-fe2d8826a8aa,6,3,7 Series,Red,fvj-7520
+6c24bd65-5c69-4fa9-aa01-bbcc87a88e41,4,5,Tahoe,Pearl White,EBG-3051
+0a055e21-aef5-4c68-842c-bfdd28c838c1,6,3,X3,Black,dPN-6646
+d3935344-cad7-4903-af98-0f23e1c213cf,5,1,Maxima,Midnight Black,WxZ-8073
+93284bd5-7f41-4831-8f90-a23b2ef6fbba,7,5,C-Class,Gray,hBq-1519
+fad4ccad-55c7-4149-b23f-5b62c96d1a7e,2,4,CR-V,Glacier White,yRr-0122
+1b2957b0-95fa-46ee-9842-26dd47adf0eb,6,4,X5,Gray,Ito-6929
+156fd2f8-eb09-4ee7-ae2e-6a169cf49c3f,1,1,RAV4,Pearl White,ZbY-0260
+8c2bc024-68aa-4d5e-a860-2e98ca042b53,2,2,CR-V,White,JOa-5542
+55681f47-3439-4766-a845-ce090f271645,3,5,Fusion,Deep Red,BRk-0619
+b39a51d7-96db-4be5-8595-880ab539bbad,1,3,Camry,Red,uXB-1615
+17f29b57-7323-44e7-aa2c-c8cfbff5edf1,5,1,Altima,Midnight Black,Cki-7456
+ddb019f5-dbf2-4477-b125-ce34c6b7d285,3,2,Escape,Pearl White,hDk-5666
+e6bb7f12-671d-4bf7-942c-6e83e5dd89d3,6,5,X5,Glacier White,CdU-6031
+6e14c2d0-5e58-4f22-a464-e5a01c44e590,6,3,5 Series,Glacier White,IqO-7980
+664e0515-5401-4bee-b546-d735505c169f,4,4,Malibu,Glacier White,feG-1183
+c5f3b1ce-5303-468d-841b-435378810458,2,2,CR-V,White,osF-7399
+ac9dbcb5-c775-4337-8593-a2cade2b0e5f,5,3,Maxima,Silver,kzP-3903
+e2d42890-bf0b-44e8-acc6-5acddf6ed806,3,3,Mustang Mach-E,Glacier White,FsM-3948
+8ade753c-50fc-4c5f-a47c-5f3cd7a335f0,7,1,GLC,Midnight Black,Jgb-4759
+0e2320b0-6d0d-4b24-a9b5-e367773e279a,3,4,Explorer,Midnight Black,YEJ-9298
+349d1dd4-a69c-4742-962c-7ee7f3347812,6,1,3 Series,Red,Evz-0415
+44e198e2-3036-4549-8ef7-93abaa5a828b,1,5,Corolla,Glacier White,Bbw-3886
+49eb6535-842f-4f22-81b1-964cfa1fd597,6,1,X5,Midnight Black,tuH-2432
+a2049d54-85a8-4bae-8e0a-32bb3639e5f9,2,2,Accord,Pearl White,mLQ-7122
+fb3a38f6-f8c2-4d4d-94ce-cdf268f32f82,4,4,Tahoe,Gray,thE-7625
+ad3fde30-7780-43a9-a16e-338ee8117dca,5,5,Altima,Black,qgB-5499
+c4b61680-a330-4cc5-aa70-c4aae57628c4,6,4,7 Series,Glacier White,MPe-9116
+df27e96e-2ec7-424b-addb-028b490bb390,1,1,Highlander,Silver,bLO-2156
+23b1d4fb-26c2-45d8-9c7e-f8c3f831730a,1,4,Corolla,Blue,KCB-0101
+49c31545-153a-4a9d-9b18-dae9542eeb60,4,1,Malibu,Silver,WRA-4249
+dd3d2eee-b717-4434-803b-a3e5c76ff468,2,4,Pilot,Black,XrR-6110
+3f44942a-985a-4b27-a35f-5386d7b2b3b9,4,4,Silverado,Black,vsa-0489
+189bebbc-f572-43d1-b23d-ba4b59008a04,4,3,Malibu,Silver,UGc-5631
+870171fc-dc37-4286-8c11-9b5545192c32,4,2,Suburban,White,WjN-2567
+23f531dd-35e5-4202-832f-5692b13fb24c,5,2,Sentra,Blue,aoq-2812
+cc971540-1bb1-4fe6-861b-f2deefb410b6,5,1,Altima,Pearl White,FGv-5874
+9fba1471-473d-4839-bd0d-8b927e0d58e8,5,4,Altima,Red,xpo-3682
+238dfabc-2e53-41b6-947e-b49ec925ac1e,5,1,Sentra,Black,Qsk-4751
+e3a60877-f294-4fb9-87d1-051647dcee85,7,3,S-Class,Glacier White,Bai-1339
+255144c8-604c-48aa-9b11-b7fbb3b3be59,2,2,Pilot,Glacier White,tYD-1854
+d48bc16c-6743-40cd-a140-0571cd4b068b,6,4,7 Series,White,XqW-6910
+691b34f0-cfe0-49cd-9aec-567211266bb0,5,5,Altima,Silver,oQD-5307
+087926e0-080d-46bb-bf8a-8105b309614f,1,5,Corolla,Gray,EUt-5870
+a9afbfcf-a077-4c90-badf-d4fff673f677,7,3,C-Class,Pearl White,PYO-4411
+db82fb0b-7792-42c4-93eb-5d5a6acb92fb,7,5,C-Class,Silver,niw-8948
+8b9727de-d6f9-4f86-ba0f-1322a21ab2f7,7,5,GLE,Silver,etn-1200
+f39dd8bd-06f4-4906-8a5f-9aa70c70fa67,1,4,Highlander,Midnight Black,nWi-0904
+c5d1ce7b-263c-4ca7-a621-49d27cb4c1ac,3,1,Escape,Red,hOr-7276
+f4b10b96-bf5a-4174-a9af-8c03a354d5d5,5,5,Pathfinder,Dark Blue,FUf-7475
+f6ce48c6-5077-46cd-aaa3-8c3727320006,2,4,Pilot,Red,XWg-6249
+4aaf9f15-345a-4ac1-a86c-6486231b6b35,1,1,Camry,Glacier White,Rln-8148
+979965eb-46a4-4981-bbac-3e8d75afd8d6,7,2,GLC,Dark Blue,jIZ-8672
+1ec84ea1-5529-4fcd-93c0-c606dea8068d,5,3,Rogue,Deep Red,SPe-2435
+836f3ee7-0248-4b21-aa4d-75e7a8df419a,1,1,RAV4,Dark Blue,kPX-9807
+722a69ba-207e-4333-99ae-5a7fe1a89e85,5,3,Altima,Silver,gNw-0485
+500049d0-eef1-4624-9097-c18c19307d55,1,3,Corolla,Red,Dda-4454
+7cb90562-838b-4a49-ad16-a5cb56324bd9,1,4,Prius,Pearl White,odm-5135
+f487d955-0e50-4864-813e-812e836f0560,4,1,Suburban,Deep Red,lvo-2634
+57e84d32-f579-4da7-a96a-a576d2e18be8,1,5,Highlander,White,TXZ-8382
+9e6bc37a-37eb-43b2-b168-3a2e2888edb6,1,2,Camry,Silver,yVQ-1623
+81d3cd72-e444-4ce2-8a55-3193988004ae,5,3,Pathfinder,Deep Red,qFc-8268
+126e260b-9274-4df9-85c0-9f4c0a0b409e,4,1,Equinox,Glacier White,FwQ-3660
+4310023c-a06f-4653-851d-39731a35a0de,2,5,CR-V,Glacier White,YVW-9152
+0acae678-fac2-4988-94ce-41b1026e5cc2,3,5,Fusion,Blue,VAU-7573
+baacc107-5768-4097-8466-744b67bff3f9,2,2,CR-V,Dark Blue,Nqy-5051
+131a988d-07f5-4239-bb77-3c0b2ccde7f3,4,2,Silverado,Gray,xHr-8643
+86950207-5628-469e-b456-db4c830b1916,2,4,HR-V,Red,byH-9585
+fb0f6710-0a35-4216-9b72-4a71fc89a41e,1,4,Highlander,Blue,uMX-5086
+072605d9-960e-4233-a519-802b8f5c33c7,1,1,Corolla,Gray,ljQ-3839
+b0e25fca-938a-4463-9050-46d3ae7caee4,3,3,Fusion,Midnight Black,Nme-4040
+022a793a-2fc6-4a4e-9f9d-9c6d714dfb5f,5,3,Maxima,Dark Blue,EBs-5473
+0b65bbc1-6ea4-49f7-8e54-e12efa6ed2b3,5,4,Maxima,Midnight Black,aBW-0337
+dc47a2c2-2b76-46dc-8d49-f17179efa734,2,5,Civic,Gray,sHg-9502
+3c69f409-6281-4061-b313-8348f1ee67d2,6,5,X5,Black,KPN-6082
+eb86b91a-d505-48f0-828e-46e4b2c28acf,6,2,3 Series,Red,xJL-1976
+fab87268-8038-458d-a382-5002d47b6249,2,4,Civic,Silver,Yeq-6164
+2ffc202d-2753-47bb-a998-9706581e20b4,4,4,Malibu,Glacier White,Udd-7526
+1ae98e6f-4df6-404d-9daa-0a7811969a1b,4,2,Suburban,Silver,IuF-8876
+117d6097-3d61-4147-a156-dc4568b28c99,1,1,Corolla,Gray,iHs-4672
+ae9e6e10-8a46-4c2b-821b-ac054af72166,6,4,X3,White,rdk-8201
+9a61ea73-cfe8-4d30-9547-92953c235291,3,3,Escape,White,ORB-5214
+458dd9dd-09ed-49ea-9748-fccf79fa09a3,7,3,E-Class,Deep Red,gIx-4164
+0c68e14c-abcf-4684-a889-71603001f755,2,5,Accord,Gray,FIK-1089
+6a8fb7a3-59d5-40ad-a148-5032c7eeb849,2,4,Accord,Blue,LzB-6726
+4cd232ee-0c10-41b0-9926-eeea02f42daa,7,5,E-Class,Blue,oUW-4027
+2849baf0-927d-49d6-838b-c21c8ad845a6,1,4,RAV4,Red,ZVg-0557
+d76ee985-f519-4adc-95d4-006d6dd3b4d4,3,3,Explorer,Deep Red,DyH-0417
+5d5a31ce-6646-4dc1-88f2-9c85da1f5a75,5,4,Maxima,Gray,ZXd-7672
+c1f0ccf2-fa5e-4ad2-9cc0-e58654603bd7,3,3,Mustang Mach-E,Dark Blue,XDj-5211
+614d0c1b-94aa-4f6f-81fd-fcf08e22c958,3,2,Explorer,Blue,wBz-2223
+87993764-845e-4782-8fc1-32ffce31831b,1,4,Prius,Midnight Black,Iwp-0248
+3ec81b7d-f9c3-4091-9669-4342e1233369,1,5,Prius,Black,UUz-5086
+9a4f3371-a7b3-4dca-acd2-08a04791742c,2,3,Pilot,Dark Blue,GNw-1013
+84ab71fb-cc58-4443-a168-a3e912bbf4ab,4,1,Silverado,Black,LXo-7729
+a8344d02-f5f4-4023-b9c8-c0f4175c6fdd,7,3,S-Class,Dark Blue,ynb-7763
+24914f83-d3ec-4b9c-812c-061fca923871,7,2,S-Class,Deep Red,EJq-3666
+b1f356f8-c5f8-457c-822f-5b309e06c596,3,4,Escape,Silver,HAr-8698
+1fe2a2cb-3100-44e4-bcf0-8e27c5ac5964,2,3,HR-V,Blue,GWG-6393
+b81ce2a1-2107-4088-a726-910508e6b5aa,2,3,Accord,Midnight Black,xvw-1849
+31dd14d2-235c-4b17-aaa1-934ee655789d,5,3,Pathfinder,Glacier White,QKl-2754
+201b0fe5-b216-48e1-afaf-9f0b354ee62b,7,2,S-Class,Black,CkJ-3842
+15aa73cf-2d23-43d0-a1ac-7ec1c18885bb,3,2,Escape,Red,QCN-3919
+675d112c-5177-4aa4-b053-ffef56c35d1b,5,4,Altima,Gray,jpA-2424
+0aaafacc-9995-49ec-a8b4-c03cbdbb1ea1,6,4,X3,Glacier White,QRY-8841
+18cd8511-0bf0-4fe8-ab64-dda72e3772a7,5,5,Pathfinder,Gray,aPe-1908
+d3384ffb-128f-45be-abcf-1ca1b4716cd7,3,2,Mustang Mach-E,Blue,CSr-7679
+a75d119a-5c91-428e-8ff8-cbdfd99a31c0,2,4,CR-V,Blue,WDQ-4286
+27094000-b2a3-4ab7-9505-90e27f0b6acb,5,3,Pathfinder,Silver,iUC-0960
+bbab9876-35f2-4e14-b28f-c36c32a8d99f,1,5,Camry,Silver,aId-3203
+faa5a172-d296-4de3-9520-79c629517c71,6,3,5 Series,Midnight Black,aGm-6016
+28ebb954-ab44-433d-bf93-2b7872f81f1b,6,5,X3,Pearl White,bsb-7420
+a1bf8609-50f0-4a1c-8961-e4ccd13dac1c,3,3,Explorer,Dark Blue,fKa-7972
+78d080d0-7c06-432c-9200-b75ef72f6ff8,4,5,Equinox,White,lXC-5924
+527829f4-573c-4e29-b4b9-9931d0709cb4,4,3,Tahoe,Gray,zAq-1365
+77e46ac8-cf9b-4d06-83b9-1afadf793030,2,1,Pilot,White,rax-7461
+f0020aed-fe78-4db8-b6ed-7901babedd86,1,4,Camry,Midnight Black,yMb-4887
+f23648bf-b2ed-40b0-b172-6bf63274a94b,1,5,RAV4,Glacier White,Yyc-8180
+429ec831-d3d6-4b56-a18e-e95719de9a61,4,2,Equinox,Red,kqU-1708
+541541e5-9133-490f-8628-2d0627a34f6c,6,5,X3,Pearl White,Blx-8137
+912cdc04-c1ad-490a-8313-d90f4de70f9a,7,2,C-Class,Glacier White,TRM-3906
+b75a446c-2cea-4e9b-a322-8ab5eacb6071,7,2,GLE,Blue,cfv-9939
+d96c90d4-ca39-4c19-88de-b743d79a003d,5,3,Sentra,Red,Okm-0133
+3ab03288-a577-489a-97e3-1f31d5a44290,3,4,Escape,Dark Blue,pBI-9176
+f2025d47-e389-4c52-a44d-72becc94b0a3,1,2,Highlander,Glacier White,Pxe-9091
+cdd25d2c-7229-4b4d-a6b7-bbc8653077e9,7,2,GLE,Glacier White,FdQ-0370
+c9a8b858-90bb-4744-8ac7-2dd4e58f64ea,3,2,Edge,Silver,UtP-7319
+42e7f391-854b-4031-ba64-098363f7f688,4,2,Suburban,Blue,ZOT-8208
+d9a601f3-307f-458e-a93e-86a570b40e18,3,5,Edge,Gray,szW-7483
+086263f5-8d58-497d-85f4-6ebc66858162,6,3,X3,Black,Gqx-2759
+59e824f0-1abd-49d2-80cb-216158cc59b2,1,2,RAV4,Red,lzm-0606
+94d14d35-a454-4d80-8bc6-9798bb3df60d,5,3,Altima,Midnight Black,hJl-5403
+b47be13d-495c-4178-9889-fec71df095d2,7,5,GLC,Pearl White,SKb-0514
+628d61e6-e5bc-4215-8f49-9b241f79d5f6,7,5,E-Class,Midnight Black,qcj-5206
+69784bfa-2657-4b9b-901e-fc361386026e,4,4,Tahoe,Dark Blue,mBp-1934
+e2deaac6-54e1-40f1-8e11-8d4b03c04d36,3,4,Fusion,Blue,afX-3759
+e8457a67-c3d7-45ca-93b9-bb401fc64745,1,1,Highlander,Silver,Dek-8332
+d6154824-a9d9-4f16-8af3-dea681fca4b2,7,3,S-Class,White,Ucl-3670
+524bbc0e-9254-4a45-a9f1-3faf6632557c,5,2,Maxima,Silver,Nil-2169
+aadc4967-3a62-4dbd-a5bc-0fbd8d73c032,7,5,S-Class,Dark Blue,fhj-8635
+d5518e50-7331-485b-afde-ea8f6e438509,4,1,Tahoe,Black,SLN-7696
+ef1aa6b5-4434-4e07-a05a-9fa24c372e3e,4,4,Silverado,Blue,vRK-5424
+9583a4ba-9e1b-4152-861e-73f39c4157db,3,3,Escape,Deep Red,EWK-2993
+4e02ff88-f211-4ad9-a6aa-64772c2b2dcb,5,2,Maxima,Gray,fdm-6995
+94d62da7-bdba-4ef2-b006-34a6f46c725a,6,1,X3,Midnight Black,tyV-6561
+5ca67dda-8dc4-46ee-b18f-a23a4f771417,5,3,Pathfinder,Gray,LtX-0573
+f7c00648-7402-416b-89cf-f535b24cbd1b,5,1,Rogue,Dark Blue,XNK-3534
+9d0d7405-f2bb-41db-a36d-20a19c57bbad,2,1,HR-V,Dark Blue,kEF-0940
+aeb67a9f-e106-4f6a-b3fd-95f8e6c2d6f6,2,1,CR-V,Deep Red,xmB-4822
+a397dc97-5b2a-4f5e-a8fc-05205ed7495a,3,1,Edge,Silver,aiK-6655
+ccfc973d-755f-4e63-8d81-98b795efb9ae,1,5,Highlander,Pearl White,MyT-3264
+4121f852-86dc-4a94-83a9-691ffd57acaf,6,3,5 Series,Pearl White,XWh-7597
+f293104a-6496-4458-a392-2de10e29ec8f,2,4,HR-V,Dark Blue,bfX-2736
+9e50f533-5f8c-4546-9e98-180053b758bd,3,4,Fusion,Dark Blue,JFE-0146
+8a32be57-375c-49db-994d-6c1fe1cbcabd,7,5,GLC,Dark Blue,KRN-9892
+636dc4dc-2c33-44a6-8a3f-962c052cde98,2,1,Accord,White,yAi-7600
+cf31f0df-c07d-47f9-b18b-018b694b00c2,4,3,Suburban,Silver,ecc-0734
+ca21cae0-0fc2-4a72-bd9d-16e30e5d6cee,1,1,Highlander,Deep Red,Tjm-0864
+1a8cd5d0-902d-47cd-a7b2-af016b5fbc4a,2,1,HR-V,Glacier White,JPI-0829
+d3ba098e-e468-4efa-9226-27edceae7037,6,1,3 Series,Gray,YsQ-5269
+56d8ae6f-5d10-4dea-a14a-545d063c76be,4,1,Malibu,Blue,dSR-7878
+614d61dc-5e74-405a-aed3-d9bd08c086a5,4,3,Equinox,Red,qjW-6545
+abc116ce-6734-487c-8f30-a0c483c6ad33,6,2,X3,Pearl White,EAc-9892
+f7d0df77-72d8-4fd3-b140-0e3ac57b7df3,5,5,Rogue,Glacier White,MMQ-2698
+bef0e5dc-3812-49aa-8b60-281d80e57094,4,3,Suburban,White,yVj-6482
+4f37229b-ea44-4bf4-89ed-15bfcebc8046,3,3,Explorer,White,cLN-8327
+c1845c42-8388-4361-904e-284736bf7e92,6,1,5 Series,Glacier White,Thg-8917
+2b96f7de-c616-41cf-bd71-06ff320bce24,6,4,3 Series,White,cXH-9516
+519ae2ed-70b2-47a9-a02c-9148bdc0a457,1,5,Highlander,Blue,vgC-7592
+195d417e-8dfb-4857-8a3d-23fb608663d4,3,1,Fusion,Deep Red,ylT-2886
+e6a86488-4aa1-4ce9-8ae9-3c4a46dab530,4,2,Equinox,Pearl White,Pym-6352
+5c96930d-a816-419a-b646-e5ba59d452d1,7,5,C-Class,Deep Red,YhC-1100
+51e83d36-4938-4906-891f-6c915a3b2bf9,5,1,Sentra,Silver,LrQ-7047
+ad8274c1-9439-4455-adef-70a0418b57ee,4,4,Equinox,Black,Nrv-8426
+aa11ef5e-0a6b-4d41-a5a2-501bda33f53f,3,5,Explorer,Silver,yZB-9013
+57a2ec83-7651-4dc8-a7fe-ae4d666f327c,1,3,Highlander,White,nUb-6286
+dfda3860-0366-4f6f-9a98-f840961a4abc,3,3,Explorer,Dark Blue,mwD-3314
+92426693-6aff-477f-ba89-3bb64653fefe,5,1,Maxima,Red,hoT-5477
+3301cb40-f2c5-4350-82ec-4ab70eb3ce0d,4,5,Equinox,Pearl White,Jvh-5114
+c861ab21-01f4-4475-b0fd-0f927d1d0a1e,4,5,Equinox,Red,zOW-9656
+b255e4e3-14e6-4286-9edf-c5c34a566061,7,3,GLC,Midnight Black,lVG-6289
+5364029f-af31-42d8-8c00-cc77c5bdfb52,6,1,5 Series,Deep Red,zlE-8346
+d6723687-3f48-4f62-8684-e26a2712a904,1,5,Highlander,Black,uVa-1057
+6eb6dd93-1adc-49d6-8ab0-60b2cfae43aa,7,2,S-Class,Silver,BcV-1737
+67a25c53-3c0d-4f55-a6ab-e69d3220785a,4,3,Silverado,Dark Blue,pXs-2386
+1b5f1e87-004c-4eac-bff1-2728c19ff6b9,6,4,5 Series,Silver,faU-3710
+e2b83161-61c2-4ef2-8627-7af5d5232c08,7,4,GLE,Midnight Black,gaE-0938
+4eb206e1-c80f-4d51-b3bc-915a23bcdc20,6,3,5 Series,Silver,Qte-8637
+28eb86bb-2c9a-4bae-ad1f-f1e36c3783a3,5,4,Rogue,Glacier White,ugB-1986
+54dd218f-352f-49a3-8ebb-a9cfa4851688,6,2,X3,Dark Blue,zgV-8915
+b1eb2b46-2436-47f1-aaa5-c1849498dd10,3,2,Mustang Mach-E,Pearl White,whD-4028
+98ef9d1e-bca5-4848-bc58-e8fb0d0b10e6,2,1,Civic,Pearl White,sac-5669
+0393b53d-bde7-44ab-b1ac-739f3dccb623,5,4,Maxima,Midnight Black,iFx-0928
+8aebac21-020c-45e7-b30c-12fcaaa5f2ec,4,3,Malibu,White,cQw-1697
+86c5778a-4501-424e-a5e9-d4efd98ada40,2,5,Accord,Silver,uXf-6523
+f6f223d2-9b23-4026-9cfc-8e3bccafad1e,4,3,Suburban,White,FPc-2345
+bb75ac80-b364-4b67-9563-a7e5699d5574,3,2,Fusion,Pearl White,GkH-6981
+ac61b4a4-6657-446c-85ad-c4f80ca72a50,4,5,Equinox,Dark Blue,EUt-5029
+1d633967-95ef-4dda-b4dc-8a8eaaa2c330,5,3,Maxima,Red,jmp-5820
+c3c988e8-90e6-49f0-9ac9-312d10b6365e,3,2,Escape,Gray,xxg-4555
+855e9342-db36-4d18-b54c-9371c20030cb,2,5,CR-V,Dark Blue,hpO-3884
+9efb2166-f866-435f-b4e2-affdf56b7925,3,3,Fusion,Midnight Black,Ljh-1437
+3583d86c-9d90-4262-b1b2-d00f1c0bc076,7,4,GLC,Deep Red,EcZ-5942
+aa93b4be-12a7-4f2d-b01f-2588482d2653,7,2,E-Class,Black,lES-6751
+9bf5c6bb-4a36-474d-855b-044713c40e9f,7,2,GLC,Pearl White,XeK-9269
+2dfc5382-4190-4da5-93b3-525256cfe537,2,3,CR-V,White,ipT-5976
+cd9e4f29-8851-4701-9406-2091f4d87ba7,1,4,Prius,Dark Blue,HEw-4094
+bff61c79-6c92-4284-9b04-29423b9ad3cd,2,3,CR-V,Pearl White,UuT-2140
+24bdbf24-0258-4e59-b714-c871ba36b857,5,5,Rogue,Silver,kMz-2431
+81fae372-e099-4bdf-aaf8-172d84dd8ea4,4,4,Suburban,Dark Blue,Wdz-7074
+fbd85ed0-a300-4ee5-ae75-5c85c31c9526,7,4,C-Class,Dark Blue,WuY-4049
+433dca54-c72a-47b7-8cbe-821341399f53,4,5,Malibu,Glacier White,xMI-5822
+8a409a86-5861-4bd6-891c-2e10d358915a,3,3,Explorer,Red,fVo-9577
+403f178d-692c-4af8-8831-1a6fd5065dff,6,4,5 Series,White,vYM-9020
+bdfb7af2-b05b-456d-b79e-8355237a20c6,5,4,Rogue,Blue,OrX-1213
+66510645-5b08-4e2c-80e6-56092658ec22,5,4,Pathfinder,Midnight Black,xiw-1055
+760d2605-7649-4043-a3d1-40ec94603cad,1,1,Camry,Blue,pdC-5916
+b05007a6-1a96-4681-baaa-b6e62bb8bb2d,1,3,RAV4,Black,Iao-6578
+583b40cc-b6af-4bc7-8ea0-2e4fcd5879dc,5,1,Altima,Midnight Black,ZrF-6060
+6d2722d7-52ef-4818-ba71-4f95088c0b0f,2,3,Accord,Midnight Black,Hxv-0819
+293b4d9a-b7b3-4e8e-a4d6-bf78253b819e,2,5,Pilot,Black,kUK-4193
+b84fc6e6-383f-4305-ac03-5ec181a0947a,6,1,X3,White,SBS-9703
+2112e894-2dc2-43d6-b0f6-b3a42c626551,6,4,3 Series,Black,GEx-6548
+6584fd5a-a0dc-43fe-b018-8eb7bf7e4691,7,3,GLC,Deep Red,ONv-8959
+51305cda-a905-499b-8db9-3850fe16e6e0,5,5,Sentra,Silver,fRw-2022
+fbbdaf7a-db8f-4ae6-8742-8bbc33d15083,3,1,Fusion,Silver,mOX-0223
+4ca85485-cad5-4cee-998d-28e5e359fccd,3,1,Mustang Mach-E,Dark Blue,MLb-8731
+a26f51cb-4a4c-4717-8737-4a5c8aeffba6,2,3,HR-V,Black,jRq-9314
+5dad5670-514a-4402-8669-e3277c3af75b,7,4,GLE,Midnight Black,XnY-3594
+5301867a-b557-490b-9d21-eafce979a3e0,6,5,5 Series,Silver,PNJ-5980
+cc58f1e1-08d4-4ed7-a634-7efed06fbaf3,5,3,Sentra,White,TUS-9146
+11ff5ea6-7fb1-4101-b64a-8f04f34044f6,1,4,Camry,Midnight Black,LaD-0725
+1e5306ec-8ede-4170-b919-0f5507df848f,2,3,CR-V,Midnight Black,NaK-6126
+fa64ba97-1e82-41d0-bc2c-4a97d20afa1f,6,1,3 Series,Red,PKk-9332
+f48067cb-6824-4408-93c9-1680c9f3d901,1,4,Camry,White,gRC-0912
+35f42031-7e30-4264-8b2a-a5eee84d9e81,4,4,Suburban,Midnight Black,tgT-3151
+ee08e217-9988-409d-805f-d865cdc3b4f0,6,5,X3,Deep Red,BJO-9624
+283ed164-1617-4af9-b963-ea795a9194c0,5,3,Altima,White,WUE-4131
+b82a8c3a-00b7-494a-ba92-9a880a31cc9d,4,2,Equinox,Blue,wby-4518
+4bad06bc-f135-4317-931b-b905c1ca3449,3,5,Mustang Mach-E,Midnight Black,VBT-7289
+2297ca35-81b4-49ce-b93a-38fd5bb380ae,6,3,7 Series,Red,jmP-8834
+d77e81f7-2949-4b78-9ada-381cdd747bd2,2,4,Accord,Red,nbu-2777
+b774b3db-b356-4875-90ff-bf189187eb51,1,5,Corolla,Silver,nQI-9852
+7910feb1-f4c9-4ae4-a34f-3769e2d39211,7,2,E-Class,Black,NNp-3968
+5d3f4484-7583-4d7c-b1e5-88b578c9d5af,7,1,C-Class,White,Mqp-0746
+022cf66d-897d-4941-a8d4-d0c16054be6b,1,5,Prius,Red,eEA-1927
+1a22922b-5aa6-4d88-870a-61406c86d827,6,3,X5,Red,Qae-1955
+a3ec215a-1350-4ba0-9a68-da1ff26eaa5f,2,5,Pilot,Red,mvM-3029
+c06b4ef0-dd30-4a12-92ba-f55e0534cb11,3,5,Fusion,Silver,oiH-1085
+0dc78bad-4361-4481-9063-9c3944641917,5,5,Sentra,White,ZmS-7333
+118e5fdb-119a-4287-9ae1-e89393557a58,2,3,Pilot,Red,hmO-4668
+921aa85d-4ba7-43ea-a320-601b93952b85,2,5,Accord,Gray,vHA-0590
+c3ee1a08-be64-4546-94e4-5a0a98bbb011,5,3,Altima,Dark Blue,ycI-0927
+84332245-4294-40f8-a66f-4b03586277fa,7,4,GLE,Dark Blue,Kfq-4617
+46147e03-4a08-4a71-b5f0-237ed3c11446,2,3,Accord,Red,vIM-6841
+262df467-3f90-4455-9900-6a6dbc85a05f,1,1,Corolla,Black,xpK-6721
+9778782d-6010-4c14-b8ba-470620c28dfd,5,1,Maxima,Silver,tyR-3965
+95849390-740b-4976-983f-0e2d40ef52c1,2,1,Accord,Pearl White,xlF-0729
+a3195cca-ee68-4a99-b358-003f4e01cc89,2,4,Accord,Midnight Black,szc-5146
+a8d4b840-5995-480f-bee0-9c2f9f98c4dc,1,4,Camry,Blue,OOJ-5985
+853ec2ce-86b9-4557-9042-788c0e47f393,4,2,Malibu,Black,lBx-2941
+4eb672d2-7eb7-4b9d-8b4a-618ca95a7cd6,3,1,Edge,Gray,Axa-2677
+a4e4a909-01ad-42d8-99cf-0a04dd44a330,5,5,Altima,Silver,xrV-4626
+e57b808b-e7cc-481b-8c32-ff620e86da4d,6,3,X3,Midnight Black,jOh-2346
+78b5b95f-89eb-42af-b45e-7a4cbcecf5d6,4,3,Equinox,Silver,Tab-0660
+bac64cbf-caa2-4d8f-8448-de4f6a7e615b,3,2,Explorer,Gray,iNP-5706
+328bf574-7dc5-470f-9d6b-b452c25f6841,2,5,CR-V,Pearl White,zsb-4056
+81880292-3579-40e0-b5c8-4227b2c80b5f,5,5,Rogue,Dark Blue,PNA-0648
+bf35d5e8-11b8-439b-ab09-6c7467cedbf8,3,1,Mustang Mach-E,Glacier White,njx-1659
+f6d93228-00c6-41fc-8e30-38f2e40b05b2,4,2,Equinox,Glacier White,ZYA-6806
+44a16414-33ad-4348-8fd6-8717abd9ceec,1,3,Camry,Silver,XsL-5582
+660991f7-2c55-45a3-810a-2b377aa3937d,5,3,Altima,Red,jZn-7582
+a74bbf78-29ff-48bc-baae-f91ea90a7fba,4,4,Malibu,Red,NuZ-2819
+1909526b-0bd1-4d54-96e0-6cbd216b1a15,3,2,Mustang Mach-E,White,ulr-1968
+cdb440b9-01ad-4ec9-945b-b2428408f2b1,1,5,Prius,Black,Hnd-6970
+7df7ea0f-e1c7-455c-b3cf-b3593d5e7a93,5,2,Rogue,Glacier White,eLC-0429
+dd6deced-4bee-48ab-bdaa-9805a0e30a62,5,4,Maxima,Black,PQH-2446
+ffbb2455-b5ed-46b0-9368-cc9e22ca1d9e,2,2,HR-V,Black,ptu-6907
+ff6c5556-d2bc-4d91-ba29-516c4dc6bad3,5,1,Pathfinder,Blue,Nmb-0626
+5fd03645-dbfd-4dcf-b2e6-66d961fbf0a4,3,2,Explorer,Deep Red,zeq-1169
+8e314ef8-058e-4c8e-9129-65e5e6fb90c6,7,1,S-Class,Blue,JpM-9454
+7b292eb0-66dc-4e06-b9b3-d956fa0320ec,1,1,Highlander,White,IgG-6962
+15380856-00ad-43c5-b08f-1b5273766a73,3,4,Escape,Midnight Black,jUE-5593
+e680afc8-2d8e-4b12-8948-9473accfd114,7,4,S-Class,Glacier White,YKn-8804
+be25cbd8-e403-4e74-9c36-b05e1518a4c1,2,4,Accord,Silver,DRa-3622
+f37e8e5c-e47e-4a0e-adb3-48032cd0ca64,3,2,Escape,Pearl White,NcP-2818
+04c78471-87d1-4566-a360-93069f8fda0b,2,2,CR-V,Red,uzN-2868
+a00a057f-5735-4f15-9317-47702395f993,1,2,Prius,Red,enp-0584
+52072956-c2f2-406f-b2f2-9ed36c3462cc,3,1,Escape,Midnight Black,Zju-2062
+e0809c6c-d424-45d0-8cb9-65322762591e,2,2,CR-V,Silver,udn-7178
+009fe477-566a-4e0a-bf6b-e21cd03296a2,1,3,Prius,Red,VIW-3923
+684f6512-f419-4545-95ad-fc31742ad285,6,5,X5,Gray,gtJ-2779
+c5c9ad63-d0bf-4bc7-acfa-e6de961f24dc,5,4,Altima,White,vLr-0785
+240ccdac-af54-4a12-89d9-e1777d9d9f96,7,3,GLE,Dark Blue,OrB-5216
+c1c9c8f0-cdda-4ff0-a4e4-d85cac58a923,7,5,GLC,Deep Red,JPt-6259
+83fd8a10-eaec-4325-bd31-840a91a81afc,5,3,Altima,Red,wvz-5381
+4b7af37f-805f-467d-9538-b413c05f4416,2,2,CR-V,Blue,IgX-0582
+84f50631-fe75-4f11-ac61-fef5da9cf817,7,1,GLC,Black,DZz-3861
+c68d239c-c46d-4c69-9ea6-e7f94fbbe94d,4,3,Suburban,Glacier White,KqG-9282
+55d26cbe-2c75-462c-898f-ba107d0677ff,1,3,Camry,Glacier White,Xlj-3510
+59d64ce9-775b-41cc-94b1-62e27dc06cd6,2,1,Pilot,Glacier White,wTL-6202
+76ca7b61-77b3-4030-aba7-9782f9b8434a,1,4,Camry,Dark Blue,iiI-1772
+c69229ec-09bb-4ed9-85a7-369432a3913e,4,4,Malibu,Dark Blue,lwo-0579
+b0785cab-99e1-402d-8727-8dbc4f4aab34,5,5,Pathfinder,Glacier White,gwE-0779
+8def18ba-f80a-46ee-b08e-894d21fb628e,1,4,Camry,White,NIF-3897
+0cde7252-21ab-4090-8033-b1190c320a59,6,1,3 Series,Pearl White,zlk-7973
+2daea9a8-eb23-41f3-8acd-242b8793f247,3,5,Mustang Mach-E,Black,Mxb-8121
+38c4a894-8a6e-4404-8842-430ac4a9862c,5,3,Sentra,Deep Red,OOU-2458
+86138be7-e1f6-4891-9c0f-3301f9e7be44,4,2,Silverado,Glacier White,oMX-0117
+9554647a-1192-4ba9-ad17-75277f58046c,4,2,Equinox,Deep Red,DBz-7958
+718a6b01-6a9e-43bc-ad5d-14341865e732,6,5,5 Series,Black,adR-6063
+9ff27e6d-db5e-4370-8aca-8899d8316b32,4,3,Malibu,Dark Blue,jmd-2515
+d8673a51-7268-4f8f-a786-1a866499a623,5,1,Sentra,Black,AOs-0358
+dfd98d2c-f2d0-49fb-a3da-cca756f3974b,2,4,Pilot,Blue,kPc-1381
+11086a01-3adc-4d68-a562-bf0478478581,1,1,RAV4,Pearl White,Zpi-1060
+24e03ec0-3d0c-4ac3-bbe7-cd91daecf4bf,3,3,Escape,Pearl White,vEF-9270
+68954bff-cf87-4370-ac80-e778d7952cb7,4,5,Malibu,Deep Red,BWy-9503
+31f2a0e1-da42-471f-9c38-e70e7fa550bf,4,3,Malibu,Silver,HXH-2921
+99c0d560-0839-4af8-a8be-4c192bd166d6,7,3,GLC,Dark Blue,iWI-2744
+424f88d3-8de9-4d92-8b0d-c4d9ef1c1d7a,6,1,X5,Deep Red,kmK-6377
+54a172c8-c152-4312-b3f4-69be8058db55,7,1,GLC,Pearl White,Oxi-9033
+94e6c7b0-5c12-42d1-8642-59789c1aaa1f,4,3,Suburban,Glacier White,Eqz-1595
+4af0388c-82f6-44c5-a37c-247da4741ae5,4,5,Tahoe,Gray,OHT-8619
+49110832-57b4-4c0f-b791-9279e5236a38,5,1,Pathfinder,Glacier White,CFY-1207
+81561d64-c9e1-426e-85b9-4859e463ff30,7,2,S-Class,Black,xcN-5290
+5357d6ba-4ef0-4539-bf9f-755f706d61ad,1,2,Camry,Deep Red,GCR-2764
+59bcb440-12cf-404b-9a57-19c830c621bd,2,1,Accord,Red,aaJ-4712
+8e24e9e5-ba92-4af2-9642-83551821db1f,5,3,Pathfinder,Midnight Black,mNF-0385
+25664bbb-091b-4541-9078-20093d133d07,4,3,Tahoe,Deep Red,WQG-2644
+aceba94c-49ff-46f2-89b9-c6883e081102,6,5,X5,Gray,Nxi-2302
+ce836f42-e135-4ff0-9454-ba36604f3a29,6,2,X3,Red,tWT-3506
+70c284dd-0538-4b45-b15b-598f597835c8,2,2,Civic,Gray,qwf-5553
+712f3058-86e2-411e-b3cf-7bb5d981ba6c,2,4,Pilot,Red,HIT-0194
+c15a4ada-2d61-463d-bea3-d615e3cf24d5,1,5,Prius,Gray,gCR-5929
+ac119e6f-d93f-4d54-af3e-4338864d411a,1,4,Corolla,White,NoF-9529
+f20cceec-563a-4051-b1d7-99728548ad03,7,1,GLC,Black,gvU-0429
+a8efe56e-ed8f-447c-ba01-898736327bd1,6,3,X3,Midnight Black,LGA-1844
+dedf006f-4e75-488a-86bd-a3666f48251a,3,5,Escape,Blue,DJX-8550
+7c5804ca-52ec-4591-b247-69b6b75d39dc,4,4,Equinox,Silver,Gjr-2243
+e9de72f6-7a3c-4479-a9d3-d4f2cd123bcd,7,1,GLE,Midnight Black,AmM-8258
+a4950a65-ced6-4158-9815-91a899ba792d,6,2,3 Series,Red,gUf-6420
+def4118d-795d-4826-9287-dc274dcc608f,4,5,Suburban,Gray,hSW-7981
+37ed2628-cd99-4de0-b580-26acaffa34cd,7,5,C-Class,Blue,kmA-4319
+328716da-1f7f-45f6-b1c4-eca41dfce7cd,4,1,Silverado,Black,DoT-3864
+65fd99f2-d25c-4c75-abc7-f88b94849654,6,5,7 Series,Gray,tsV-6268
+7cb7d78e-f24f-476e-baf3-eeb8453e2aa4,6,3,3 Series,Black,eDY-0360
+32325077-0410-479c-be27-58fa3425a36b,3,3,Escape,Midnight Black,TeU-2761
+84a46642-1b59-439b-aee4-98543430f529,4,2,Tahoe,Midnight Black,XDh-7496
+8286a2bb-9261-4210-a839-1b6878029776,2,5,Pilot,Dark Blue,Nxs-8687
+7f00897c-a56c-44ff-8834-7ae940887de5,4,2,Suburban,Red,mec-7581
+39a90402-c0f1-4b23-b9b0-0b472f6c9fe1,5,2,Altima,Blue,jNY-8131
+1ccf1d46-0267-4b8d-8854-7ff2ceaf85a9,7,1,S-Class,White,fuG-6396
+bd277474-3b68-4754-b28c-af07d9f6521f,7,1,S-Class,Black,Tqo-5542
+07f87f4a-7fce-4678-86bd-16b3495b98c6,1,3,Corolla,Glacier White,DWK-8988
+8ee304e2-d48f-4d6b-bcba-abe79d2ae89a,5,5,Altima,Blue,JtR-3423
+d04a406b-033e-487b-ac92-f37dcefd4399,3,5,Fusion,Silver,vaD-7681
+4506d538-208c-4759-865b-afb2f62c521e,4,4,Suburban,Gray,SFA-3439
+aabf96ba-3c78-4ed1-abcc-160fc86b09e6,1,5,Corolla,Midnight Black,sTV-0690
+702d30b7-4128-4ab2-9a47-d775ec22178e,5,3,Pathfinder,Red,VlJ-8852
+e40ed89d-9fea-4144-86ca-5c6121cc1811,7,2,E-Class,Midnight Black,XGk-5905
+93f2a6d8-b2fe-47e5-bfbf-ef6aa2a557ad,6,1,7 Series,Black,kUk-3114
+45287fd8-2bdf-4118-a8e2-298d44450f06,2,2,CR-V,Blue,YGD-5633
+f9de4b85-aae6-4e89-a315-aa76d61d8f30,4,5,Equinox,Black,txK-2523
+565ca741-f143-47b7-9be2-c965540fab60,3,5,Fusion,Gray,uJo-0419
+8d7c616b-71fc-47c4-8e8d-c0f07832c817,4,4,Tahoe,Deep Red,Lqt-6799
+f9d8553b-e29d-426f-87f0-93d802b366ab,1,4,Corolla,Pearl White,NQH-9185
+071f0e5b-1e7c-4553-b062-27c0d74d4cc6,2,1,CR-V,Midnight Black,RUB-8384
+6392fbdd-7d4a-435c-b202-5724f8192c69,2,4,HR-V,Dark Blue,nsY-0082
+8dc933cb-ce24-419c-abde-e30e84b881f5,6,5,5 Series,Gray,XYA-2191
+375ef3f0-36b5-4244-bee3-2e38a992ece9,7,1,S-Class,Pearl White,RjW-7728
+5ae26bb0-006a-44b4-a791-a542121d4262,6,5,X3,Blue,EZd-9665
+767e4b81-3b1d-4e32-a90d-be79080a1389,7,2,S-Class,Dark Blue,IJn-4297
+92d8a1ad-1f39-4be1-b345-cf4ddf87b841,2,4,HR-V,Gray,nNs-1335
+90470e0e-67b2-4660-a431-3ff83db35cac,1,4,Corolla,Gray,Qtm-4492
+4f417431-be89-4cea-b322-367f6ebc8b4e,4,2,Silverado,Glacier White,oAF-9003
+58779e89-bf7a-41ea-82b0-49639820c2d2,5,4,Pathfinder,Pearl White,lhs-4910
+7aefcecc-694e-4f52-b9ce-88edac129298,6,2,X5,Pearl White,xpr-9388
+be52c42c-21e2-459b-8239-f1bbe21511d7,1,2,RAV4,Dark Blue,vYD-9106
+caf43745-3b6c-4ec0-960b-4713b9dc89e8,2,2,Accord,Midnight Black,YjF-6086
+4f096a23-05fb-4496-add7-7239a2368216,4,2,Malibu,White,ZER-4597
+c4a5db8c-8bad-46db-9644-f1901eb6caec,2,2,Pilot,Black,mTF-5846
+9f874da7-f55f-477f-8ddd-0c73de2c7bd7,7,5,GLC,Black,lvz-7806
+9ae656d6-1cc8-4100-805e-0daec65633ed,6,3,X5,Midnight Black,uRq-4091
+ba06d08f-894e-4f43-a17c-7a64d2992acb,7,5,E-Class,Black,enh-8915
+489f46b8-c305-4296-9d45-249f5bdea058,7,5,S-Class,Dark Blue,AZi-7083
+5a9dcdba-4c09-4889-8e45-ec12577a29a4,7,5,S-Class,Gray,zCO-2805
+2cdc565c-a175-419b-a49f-3146ed1a8b0d,7,1,E-Class,White,yrm-4759
+0defdf22-590d-4b13-99f9-2f71ada57ea2,7,5,S-Class,Midnight Black,HhF-5193
+cbd4b48e-36e0-4129-baa4-583769f068a0,3,5,Mustang Mach-E,Silver,HOK-1958
+8a638c8b-230c-4b8c-a5ce-6e72da01314e,1,5,Prius,Dark Blue,Jji-1460
+fb456484-9043-48e3-aada-ed68c2d0546f,5,3,Altima,Deep Red,IaY-2832
+8027acd7-ab74-49dd-9ee6-6f889c1428cc,6,5,X5,Blue,dEA-6330
+be6325d5-8c82-4d73-af1b-d50caea121d5,1,1,RAV4,Blue,ail-1950
+7acf1b2d-74be-4e4d-8b1d-e86e8a032f9d,7,3,GLE,Deep Red,lRx-5410
+0583c5ca-397b-472d-af42-47efda6d5156,6,4,7 Series,Silver,ctX-0809
+431d6ff4-e12e-4368-a678-4c3e81b6cf56,7,1,GLC,Gray,aRV-8307
+2b38ab32-3703-4289-b9e4-4bc128a58c5f,2,1,Civic,Dark Blue,vhh-5946
+162ebec2-a1dd-4a29-a712-04cd2523edcc,4,1,Equinox,Dark Blue,lKj-8053
+9b08aaef-9766-47de-8a0d-46cac61dcf35,2,2,Pilot,White,UgY-6456
+3b4a5ef9-78cc-4d3d-8bd9-e65fbe505dd6,5,2,Rogue,Pearl White,yiK-6003
+a25ecc89-ccf6-4a14-b76d-d2b63359f1c1,1,3,Corolla,Blue,GSZ-9763
+b058413a-2810-4436-b489-faed1729b774,7,3,GLC,Deep Red,Lpj-1564
+1183d8ac-5043-4df7-9069-98596a869293,7,2,GLC,Black,UPX-7667
+59891a19-8d91-4766-a90c-9bdd325b280a,4,1,Equinox,Midnight Black,kzg-4201
+2e156e0d-e2da-4ccf-819e-d04cf9906fd2,7,5,GLE,Silver,tPA-9271
+ba5c9574-1797-44b2-8ae7-1f227b9de1a9,7,4,S-Class,Midnight Black,Git-2659
+07ad8c2d-3c4c-44fc-aa97-eeb273231d83,2,4,Civic,Gray,dTW-1961
+3fe78eef-0890-4c0d-95ca-2644cb22ec6c,3,3,Fusion,White,Bqz-3833
+ab2bd490-ab82-44ba-ad6c-f409caf29a1c,2,1,HR-V,Pearl White,DvU-5087
+05c56ccf-1407-4256-b47b-fbdf3c427edd,7,5,S-Class,Midnight Black,HUk-8302
+0ecec1f3-ad2a-4c93-bce0-8debce8ebc87,5,4,Sentra,Pearl White,WfC-3622
+bd047b9c-3e88-4c19-a255-63965d8f54fe,2,3,HR-V,White,Fhc-3085
+5f2068d2-08cf-464e-949e-58921334c115,5,5,Altima,Silver,wqR-8733
+68f1a1d4-015f-4e94-91ef-c633d43c22c6,6,3,X3,Midnight Black,yRT-7740
+aea1f91b-2916-45fe-8c05-e91442fd1691,6,3,7 Series,Glacier White,qoN-2725
+8678789d-c639-48c7-9261-91c64d240539,6,3,X3,White,Dat-9444
+157757df-b166-48e2-bc31-9e3871a1315d,6,4,3 Series,Black,LXw-3070
+45ba6527-5e75-4a71-80ef-650fba80940b,6,3,X3,Dark Blue,POw-2105
+25106f5c-ad0a-46d2-8c6e-1cd75995ea70,6,5,X5,Dark Blue,rGJ-6039
+a7f6f692-c558-44bf-8000-34db07f0fab6,7,4,GLC,Gray,MPq-2878
+ff0cf266-17f4-49ea-bc06-e397522128aa,4,4,Silverado,Deep Red,ieZ-7195
+f95710d4-f3db-4e89-801c-770e05f066be,1,3,Camry,Deep Red,hev-8932
+a49b5c2d-ee5e-4574-be9f-7b2883e6b2cc,7,4,GLE,Red,yYL-7438
+cd8a8a3a-db80-4660-9632-8ac47da33036,4,4,Suburban,Deep Red,bLJ-8536
+2085d705-b7c3-492e-8a15-c10fb98b2bb4,5,1,Maxima,Glacier White,RWc-3461
+2300b01d-4b7f-42f5-bd8c-72a144e6b4d1,4,3,Tahoe,Deep Red,XKG-4096
+8bd47427-3bd6-4589-9a0c-4c1d25f1a6bb,3,5,Mustang Mach-E,Pearl White,VfI-0886
+98694922-03c7-440c-bdf4-7a2f489f8c35,6,4,X5,Deep Red,Rrz-7588
+014d552d-9c27-43cf-8fab-8237ee190ccd,6,5,7 Series,Pearl White,npd-9114
+129292ac-d67a-4401-9b8f-b535a5db3d5d,5,3,Rogue,Black,ogj-1876
+cb8b96ad-c03d-4889-a8e8-677212a6fdb1,4,3,Malibu,Black,FAB-2721
+7cff07a7-0967-487f-a482-5c9c8103fbf2,6,5,5 Series,Red,nSD-4320
+53c5f805-cca9-4120-9762-1d75a8ef9754,7,5,E-Class,White,hMY-8068
+0a926d58-cc0c-4394-8fca-000c48c96e3b,7,2,E-Class,Silver,raa-0123
+d1762c68-73bc-42b3-b487-d8b7f5f79d04,6,3,7 Series,Gray,hcq-6759
+7226d104-a651-4431-8808-bb9fcfcc3bbe,3,5,Mustang Mach-E,Pearl White,fUw-6278
+dd3e2840-2320-464e-9adb-b1f91f421353,7,2,S-Class,Black,qvJ-9767
+b52531e7-8567-47d0-b702-9a8bf3ab1fb5,4,1,Tahoe,Blue,bxd-9606
+32ec92e6-975c-438d-830f-cd1bf0c0d86c,3,5,Edge,Silver,boh-7177
+562d80ba-d645-4154-998e-af8652f019b4,4,5,Equinox,Blue,gzp-4222
+7c37070e-b2b1-4952-8cbb-7ed4f1f04744,2,4,Accord,Pearl White,OWe-9155
+a8e1b687-5e65-4b9f-9f99-72907459f801,6,2,7 Series,Blue,ILL-2456
+f64b56ef-a920-49ef-bfdf-4708fe76b2f5,5,1,Maxima,Black,oPa-6815
+31f093fa-3a19-4477-aed2-987e23bd9e2c,1,1,Camry,Pearl White,Lte-5524
+4d573557-6f87-49e3-857b-9ebab98ade41,1,5,Camry,Pearl White,KVM-7420
+e2fa293b-8d4b-47f1-a734-17f271a9e32a,3,3,Explorer,Blue,nsZ-1132
+f0570d09-739a-4586-95e4-aac88734961b,6,2,5 Series,Glacier White,jYt-9932
+6ed43a39-63e9-4dca-bbde-3c11014f0161,1,2,Camry,Midnight Black,GLK-0819
+356f535b-9296-46fd-8528-bfe37833821b,4,2,Silverado,Gray,GMJ-9565
+ca9ba7d0-31f4-44cd-a42f-4c0c124477bb,4,4,Tahoe,White,QPo-8822
+8c895b6a-cb43-4200-a7cf-9098ac9e47d0,3,3,Explorer,Midnight Black,Uob-5768
+9ba69ba5-39c8-44e2-a920-d39ac6789c40,1,1,Prius,Glacier White,lYi-8449
+3331585e-fa60-4797-b023-f01e3359b593,5,3,Altima,Pearl White,XcJ-8497
+efe8f2e8-58b3-4622-8c0b-8db36fa3c81c,4,4,Suburban,White,xTS-5440
+c744c6c3-2d3b-4265-9190-6e6d0b9578cc,6,4,5 Series,Pearl White,mCx-9301
+83d91f03-378a-4976-bf4e-ce097d2bfb7a,7,5,GLE,Glacier White,OrI-8487
+68343abf-0ac3-4788-b1ec-6a7ffac6b6f7,5,4,Altima,Glacier White,eAG-2267
+6061b13a-55eb-4e9b-8c04-e0b761c27090,7,3,GLC,Blue,CsF-9062
+c6a17b9e-bfe1-43da-a498-b1296bf354ab,4,3,Tahoe,Dark Blue,hlX-6784
+5e0a400c-6a32-4b8f-aa42-1c17e7431d78,5,4,Sentra,Silver,Ljx-8383
+74934f3b-1de0-4b0d-b19c-f666a77887c3,7,1,GLE,Deep Red,bgF-3087
+6f311c6e-9a3a-4af2-9e38-bb4750092b3b,7,4,GLC,Red,KpR-1826
+d679fdaa-b4db-4a24-a60b-c4c1d9401279,2,4,CR-V,Black,Vgu-0071
+d38af8e5-6842-4da2-b178-4f944cd66283,5,1,Sentra,Silver,hEu-2710
+339bdd78-b0ec-4bba-8651-7c9db88134d2,4,5,Tahoe,Red,NxU-0148
+673a5dcd-2ba2-4bb8-a9db-8c81ae5e81bc,7,4,C-Class,Blue,Nsb-9093
+e28ce1b3-662b-43c1-bc94-694d1d487d2d,5,5,Sentra,Gray,piX-6335
+a70d7442-d5fb-49dd-8057-a9924bcea62e,2,4,Pilot,Silver,awZ-1532
+e900f3ec-9e3a-4b95-bf3b-0b8375be20df,4,2,Tahoe,Gray,hhJ-8101
+0150c997-d0aa-4835-8945-cd7b46b97213,5,5,Sentra,Midnight Black,fps-9238
+f1b8165a-99ad-473f-ae92-fd41b077a72a,1,4,Highlander,Black,apF-2358
+0619afb5-f05e-417e-a65a-c29cf0f0ba22,1,2,RAV4,Red,MEr-9932
+794452a6-0063-452f-b8e4-bf364ee3dd0b,2,3,Civic,Dark Blue,fdy-5166
+9831b488-a2b9-47ef-84cb-053402591627,7,1,S-Class,Midnight Black,EqE-4851
+97422331-6b06-4f48-b0ef-ab0285360877,1,3,RAV4,Dark Blue,fBq-8932
+7a312045-e8f1-4ea5-a782-ddc47f6379b0,6,2,X3,Dark Blue,AiJ-9670
+2123b628-c1cf-461c-b1e2-d479c8aed406,1,3,Corolla,Silver,zwN-0424
+08895db6-4a81-4090-986d-8b32d888ca67,5,1,Rogue,Red,upz-6350
+25803c1b-fcc7-4b2b-8ec0-bf4e4cee8246,5,5,Sentra,Pearl White,gqQ-1305
+d6993aba-4df0-4227-87be-7feb847b32a5,7,5,S-Class,Deep Red,lUZ-1539
+94e277c7-0388-46a5-8d91-5018e3ab8574,4,3,Malibu,Gray,ZZm-7345
+ef99ff6c-e34a-43a1-8f3b-5ae64a5ada8b,2,3,CR-V,Blue,FwJ-3553
+9c29eeda-2827-4a08-a2be-4bcb9a3aae73,6,2,X5,Glacier White,Sls-7896
+eb21a6d6-7e45-47d5-812e-74251bfe4a30,4,5,Malibu,Dark Blue,TQE-7669
+bd47c02a-069b-4ad2-9fe5-66ebccffafff,5,2,Altima,Black,mbL-8254
+6e4d58da-1fda-41ed-b5e4-ad1621389de7,3,3,Edge,Gray,cXZ-9481
+839358fa-6b1a-4826-9627-110a2765757c,6,1,X3,White,bYN-4036
+fb49a8ad-de96-424a-afd2-0fd3c3c912f9,4,4,Silverado,Silver,TSk-3782
+fbe5cbd6-23f9-4e59-8ccf-062ddc11b108,1,4,Camry,Glacier White,lOy-8177
+ba2103ec-6393-4619-97df-af098ee98a35,3,5,Escape,Dark Blue,pwV-7764
+198cd705-cf02-4706-b0af-5a7626d57c6c,7,1,S-Class,Dark Blue,pPo-2298
+0713f681-21af-41e1-bf35-b9ee1236d77a,2,4,Accord,Dark Blue,etP-6436
+a271cda7-10da-4c34-ba1f-092b0a2fad1b,3,3,Edge,Pearl White,ENT-2253
+0fe62401-76ed-4726-9622-38ced4ff2746,5,4,Pathfinder,White,cOo-3715
+f617f80a-b9a8-4b92-9465-9a5e4e2ee712,2,3,Pilot,Dark Blue,zZC-5985
+cf4cff58-3a62-4ea1-aae0-313bfd5ea6aa,6,3,X3,Midnight Black,LHV-2197
+2ecffd33-72a3-4598-9027-c48930e53557,3,4,Explorer,Midnight Black,owm-0482
+32c2f820-bf4a-4da3-ac5d-16464d93ec99,6,1,X3,Silver,ZbF-9652
+85962c7f-61f3-458a-9ed4-b41d96de94fd,3,3,Escape,Glacier White,Rxm-3445
+fc217ac4-77db-4fa9-a638-39092c1b9ef5,1,2,Camry,Gray,Kck-2002
+c18740b3-b4c3-4f85-9571-375901226ea6,6,4,7 Series,Red,Bnd-2533
+fb7c29d9-e493-4008-9504-df0af9d66776,4,2,Tahoe,Black,iXS-0174
+98064496-93cd-44fe-a8d6-854161705c22,4,4,Equinox,Black,gZp-0735
+663b3619-164a-4db1-af5a-466a54f9e4cf,7,4,GLC,Pearl White,kKC-2471
+79d080c0-b03b-439d-9c25-bff83c2c3854,3,4,Escape,Deep Red,VbU-4484
+c7ee7bbe-bdc1-4da2-a7db-2642c3c44a6e,1,1,Camry,Pearl White,xfR-7879
+69553c96-0cdb-4cff-98e1-9f2e57baf4fd,2,4,Accord,Red,ZkF-1749
+9f60e624-eecf-4ec9-bc86-90e071361d24,2,4,HR-V,Silver,yNb-1707
+8f629ec9-ff22-4ba7-9b2b-4053fe5b8353,5,2,Rogue,Pearl White,SlU-2084
+f9b70db0-c25e-403e-bd82-31380d2ca1ec,4,5,Tahoe,Red,TaB-0590
+581ebbf5-0c40-49ea-9021-1a8da88d7029,1,1,Prius,Deep Red,AMa-7897
+10f57ddc-777b-48b9-994d-25ab1f4e13a2,1,5,Corolla,Gray,NCF-3551
+47ba50f6-f284-4b01-a2f9-a456af35e4e3,3,4,Fusion,Glacier White,ocT-1911
+016ebbe6-9e03-4993-81d1-ca08a04154a3,2,1,CR-V,Silver,wth-3655
+0871b48c-3cfc-47dd-a27b-0415c5125a9a,3,2,Mustang Mach-E,Pearl White,Mnu-9755
+dc80d058-e395-49d7-acfa-403e5ce42af0,3,1,Mustang Mach-E,Glacier White,Icx-8976
+c8ee1eae-4e0c-4618-b38f-e30bb864c8af,7,5,GLE,White,bdy-5650
+4e96f199-d224-462c-93a8-e54a72ab04d1,3,3,Mustang Mach-E,Red,jaQ-3116
+cb455481-8e69-4126-a961-2951e88c1547,1,3,Camry,Red,NMh-8193
+3e111051-f1c8-4de9-abcc-9d7b4893ce1a,7,2,E-Class,Gray,SeI-6895
+8a832b71-3bae-46b1-8755-ad31ca4f1bb6,2,1,HR-V,Red,jJs-5336
+49d44e3e-ebe0-4846-8acb-4142f1afe79e,4,5,Suburban,Pearl White,Yda-2794
+1057d5f6-d71d-4aff-ac69-b50ef149d4ab,7,4,C-Class,Blue,qLw-5235
+33ac7b2a-8386-4092-af4f-335fb2a40f3e,7,1,E-Class,Glacier White,Ncc-6956
+15c10589-eca9-4dcd-9284-a9af5e0328bf,7,4,GLE,Deep Red,UmL-0228
+3244dcfa-eec9-440a-a74b-edba6f755eed,4,1,Tahoe,Deep Red,wCx-4915
+e0cca85d-6c09-499c-9832-0cadeb6dc278,7,5,C-Class,Deep Red,jAX-1012
+ec328d63-4bd6-44ed-bf1b-c47a8e7afaf3,5,4,Rogue,Blue,hsc-8142
+58460ab0-f76e-407a-a986-004bdfb70b13,2,5,Pilot,White,fDE-7275
+f60b4611-7ad5-4183-9c64-64333b6b4ddf,1,5,Corolla,Dark Blue,nnT-4110
+6a3a0a9e-aae4-4273-b24d-214d44b6a077,4,5,Tahoe,Gray,mut-5010
+3049c24f-cacf-4485-a66a-0cee89c016ce,5,5,Sentra,Glacier White,LcM-9008
+242fc0d5-b743-4851-a404-5431192cbb7c,3,1,Explorer,Silver,VeC-8627
+676fa267-476e-420a-8567-791015e8511c,4,4,Suburban,Black,Pag-2482
+12d5d440-84d2-41b4-a285-088ca5b20b29,1,5,Highlander,Black,jgZ-6408
+828e6677-1a02-4816-89f4-a8abb515479b,4,4,Silverado,Blue,zkG-4299
+e0365a54-c13c-4f6f-80c2-22e32db76856,3,1,Fusion,White,uRV-5289
+71653d92-90ea-4e12-b8f6-e04249f5c359,3,1,Escape,Pearl White,bVr-2237
+739a8a0b-f108-4033-aa7e-057f17244743,5,2,Sentra,Midnight Black,Umb-6681
+46344dd6-2e9d-4db2-ab94-265b44f8c500,3,1,Edge,Silver,hTa-1353
+480b1102-2672-4199-aebb-9e719fbe49db,5,1,Altima,Gray,Bna-3707
+7e154475-fd5d-41f2-81d2-ec130a0c694f,7,2,C-Class,Dark Blue,bcP-4681
+11db8782-2d54-4762-a64d-309b45bcfd5f,6,4,X5,Blue,aOl-6880
+d0b444b0-e8a3-4a15-8761-6494ead73117,4,4,Tahoe,Gray,phm-3058
+035eec73-aba6-419f-9bee-0b356374da34,4,1,Suburban,Gray,akN-7574
+70ba50e7-c496-45d3-a981-5f72328a37c3,7,3,GLE,Silver,Tws-8800
+71a3be90-4912-43c1-b613-44897c8edc82,5,1,Pathfinder,Red,iPv-8897
+32a6ca00-0a09-448f-b07c-6af1b5ccec59,1,1,Prius,Silver,nam-3639
+b0db36c2-da06-4f79-a943-1be2b3685ae7,1,4,RAV4,White,Fpl-8375
+a10ddbf4-ff04-4a5b-9b04-a84fa62dec7d,3,1,Edge,Gray,GmK-4502
+9394b56c-f8cd-45ec-8e64-ea601042aa7c,4,3,Silverado,Dark Blue,NHI-6953
+996bd44e-d85d-4e3b-8367-085a60577ad8,4,1,Suburban,Dark Blue,qal-5580
+0a78ae2b-989d-46c6-9f92-a2db0d5a4427,1,2,RAV4,Silver,jxr-2270
+58e5c4b4-c86c-4a89-bc03-7a38103f3c13,2,1,HR-V,Pearl White,CwC-4904
+b48ca8ec-101a-4c0c-b1a9-9e314a9aff88,6,3,X5,Midnight Black,yhi-1790
+7f7dc715-a23f-4d5c-ad66-c205bd5f03b7,3,5,Fusion,Gray,kDD-5622
+18f7c033-992d-4944-9775-f52e9bffa91d,2,3,Civic,Pearl White,aNJ-0484
+d2ada82c-1a60-4b02-a8da-5d3b4ba51429,7,3,S-Class,Dark Blue,sHR-3407
+6dd3453f-fcbf-4f26-88b1-a392761332ed,4,5,Malibu,Gray,AcT-1313
+12491180-b754-4379-a232-b16472e054c4,2,2,Pilot,Midnight Black,CMU-2114
+34a063af-cd8c-4478-9516-87baaa5c6ffa,7,5,C-Class,Glacier White,XzI-3211
+df8967ad-d708-4171-b111-132ef3afef69,4,2,Silverado,Midnight Black,Coa-4494
+07f89f8e-a581-4f35-8aad-c341335223a6,3,5,Mustang Mach-E,Midnight Black,VBR-4242
+767c981e-5b3b-4105-b582-a5597cd5c70e,2,1,Accord,White,CYQ-6893
+9a8336af-3cb6-4b28-88e8-13bc21c48750,1,1,RAV4,Midnight Black,oiZ-5782
+69a66060-2004-47e4-aea3-1d6df9daa2bd,2,2,Civic,Silver,mMo-9537
+148f7cf8-a73d-4c94-89a3-e7e1623f533f,1,4,Highlander,Red,WOn-7387
+9dd1b754-6e2c-4d54-9934-06ceebc4136a,4,4,Silverado,Silver,ZAG-8856
+ff0d56a3-d927-4176-8bb8-792da90f9a45,4,5,Suburban,Blue,ups-7765
+004d6e92-4982-436b-b5ec-6e7f976c8323,5,3,Maxima,Dark Blue,PBK-5897
+d79b3e17-2369-4ea3-9eac-5a85e6760517,5,4,Maxima,Pearl White,DBY-8204
+51628057-791e-4844-af72-4cb6488ff533,4,3,Silverado,Gray,GgQ-3541
+e2e5b3d3-4607-4a3d-b327-60346e6a0cd1,2,1,Pilot,Blue,NBT-5819
+e4d4ebba-7f2b-4dc0-b11a-dc3b4515cc64,3,4,Escape,Pearl White,Ene-2204
+0849af75-c331-485a-84be-016a06cd285f,6,3,5 Series,Glacier White,iCK-9134
+32027156-e299-4e3b-954e-f7dc71a6ef4f,5,4,Altima,Pearl White,XUL-6005
+bc921f3d-1638-409f-8168-3e91ef3f3001,3,2,Explorer,Pearl White,zEA-9648
+75e21626-d1bf-4343-bd9d-1f3e50e4b314,3,1,Fusion,Gray,kxY-2057
+db2e5d6d-3b8d-4ca6-ac25-e933fc0e49dc,4,4,Tahoe,Black,DzD-4439
+0bbf6010-39c9-41bf-848e-e7d1c576d4d5,1,4,RAV4,Black,nIl-2861
+3c75b5a9-9184-49e2-996e-3397cf20dae8,2,3,Pilot,Blue,ncR-5774
+b100f909-9cc4-4283-b1b8-8b088f3c56b8,6,3,3 Series,Deep Red,ohE-5405
+1c19810d-6715-4da1-b3a1-943f598367d4,2,1,CR-V,Deep Red,MfP-0959
+dadfe16c-a211-41a8-add9-5a33d69365a5,4,3,Tahoe,Glacier White,PhB-6446
+7db5474b-1c79-4529-b3f4-c6457183d2a3,6,1,3 Series,Midnight Black,XrR-6395
+4654f2ba-cac0-4552-bce0-bc41150749ba,6,1,3 Series,Silver,qzC-9095
+943e0415-a11a-49de-a404-0a39a8cb6f32,7,3,GLE,Pearl White,osQ-0818
+e27de76a-4f7b-4560-900c-961d1464a01f,1,3,Camry,Red,sQP-1829
+a280d963-d6d0-458c-bdaf-badde121d243,7,2,GLC,Deep Red,xmP-6890
+f3cf9c49-9354-4e49-96b7-f4255700bf08,6,3,X5,Deep Red,plx-6584
+744ecc39-bcb5-4832-b42d-d8174696bfcf,7,5,S-Class,Pearl White,LRa-5089
+62395b62-f6b4-4e15-a3bf-10a6cdf8ce30,5,1,Altima,Red,Wuf-9385
+700c1a63-8c4a-4315-83dd-c2776298a500,4,2,Tahoe,Black,uhk-3858
+58f9fba8-42b0-4794-8493-63ff0c4c70a0,7,2,C-Class,White,eGK-4097
+95de1cf9-74f2-4d98-8431-12a6b83b6319,1,4,Corolla,Midnight Black,gqv-5942
+b92b554b-f7eb-4503-a3d0-0c18a8d87506,7,2,C-Class,White,kpZ-8494
+6d574ab7-427e-46a0-b7d0-a1d5d1380d96,5,2,Sentra,Black,gAN-9670
+57531904-8711-43b9-9ae4-de1fdf351744,7,2,S-Class,White,XUg-4424
+8cdbbad0-8bdf-4f5c-af8d-76f5fdf76e43,2,5,CR-V,Glacier White,miU-5440
+a8eb0f9c-63b1-488a-997c-93ccbc311089,6,2,3 Series,Black,lRD-9569
+78723d4e-bf60-4159-9b93-e2d34f07d76e,3,4,Escape,Pearl White,Yqn-5411
+bf77633f-6488-4301-9a8b-4d8aad07cc52,5,3,Sentra,Glacier White,SZQ-9294
+a0e58a1f-977f-49cc-bc9f-b9a4c85d621b,3,2,Fusion,Deep Red,qOB-0901
+86b4b6ba-f8fb-4b80-a6ba-cef534085b2f,2,1,Civic,Dark Blue,nlt-3553
+d0f8617f-f19d-4ead-aa47-9e192d0d9ee4,4,2,Silverado,Dark Blue,oaH-5874
+97f54338-93ce-4168-b47b-935028fb4cf6,2,4,CR-V,Midnight Black,lkQ-8727
+3280b872-747b-4336-acaa-759e6814c4fe,2,1,HR-V,Red,gBV-2309
+a048a994-8c38-4fbf-99b4-30a507341984,5,1,Maxima,Blue,rIf-7740
+1ac37560-a5e5-4744-aced-1eabd177886c,4,5,Tahoe,Deep Red,dKZ-9103
+d35ef19a-9a6d-4bc1-978e-a3ce21fef5eb,3,5,Mustang Mach-E,Midnight Black,ikJ-0821
+2ae075df-c3bc-4251-adbc-aa0cebe285be,5,4,Altima,Gray,aYL-9080
+5cd0aed4-c527-4bbe-bb2a-ca339e53e810,7,2,C-Class,Midnight Black,zPH-6896
+4136d7cf-abcc-43c7-b121-4bac7be56ae2,2,3,Civic,Deep Red,KFB-1731
+27ebf1b6-ffa8-4106-9e1a-adc0e59fcd72,3,1,Fusion,Gray,Hsl-9428
+d41a149a-0b56-4723-9b3d-a1ca2ca1fa37,1,3,Highlander,Deep Red,pvP-5162
+3e11e19c-9c2f-4587-9476-3d88440119b4,3,2,Fusion,Glacier White,mqz-8333
+c2189ea3-4266-4ab5-ba28-f1190cbda6e1,7,2,GLC,Red,suR-1905
+53420ad0-059a-43a7-94c4-0014d395dab2,5,5,Sentra,Black,Bqh-6338
+a4aa4ea0-5352-4662-a03c-f884d602c5a6,4,1,Tahoe,Glacier White,jer-9785
+477c535d-78f5-41a8-9fdc-847cb66cb629,2,3,Civic,Gray,zkG-0026
+6b86772d-9de4-40bb-a8be-748e88adc0ba,4,5,Equinox,Silver,uKG-0588
+c9f62f0d-2bc9-43f8-9abb-9aa644fc6630,1,1,Highlander,Red,LOJ-2583
+29c269ba-5b80-4e86-9c04-633165333b06,1,5,Highlander,Gray,PGb-6011
+4bb923cb-fefa-4db7-9388-0e9447e4c297,3,2,Escape,Deep Red,ZQW-8701
+d03ac211-0903-410e-ad39-f9a4ce023d6b,3,2,Escape,Silver,isD-6496
+fb238fd5-a9a4-4d4f-b62e-4a5cb3c7ecae,6,1,X5,Red,Oes-6627
+403e66c5-e8b6-405a-85e2-5a49925cb2f8,6,4,7 Series,Gray,VGE-0844
+a2a856a9-ca0b-47c0-87ad-fdc265ff6f81,6,5,X3,Gray,EUo-0881
+e7576d39-513a-4500-8319-d94efca90b59,2,2,Accord,White,mwv-2285
+cc0c11c0-c944-4074-8c18-5bea99c6a61a,5,5,Sentra,Pearl White,efx-9254
+fc13f2fb-8863-4089-a550-d49eeed44fdc,3,3,Edge,Deep Red,XwY-9008
+2fe4cd9d-90ab-4c26-90f8-097ac7f2f6b4,7,2,GLE,Glacier White,RTv-2164
+1d4922d8-c615-4f57-b1dd-ad7d408142a5,5,3,Sentra,Black,xAh-9673
+da8ef6f7-2c5e-4ee5-be10-055f9627e3b9,2,1,CR-V,Silver,XsO-8088
+ea31aaa7-a37e-44d0-9ea8-4bb1c18b1c2a,1,3,RAV4,Red,wwb-9895
+11289051-d24b-42cb-a8ab-81b43b59d150,4,5,Suburban,Dark Blue,LHw-5493
+3882ec55-d589-425b-ad83-dc3dcc050aaa,6,3,X5,Red,ysr-4539
+13eb9dc5-e659-485f-94e4-b5b7fb11bc67,3,2,Fusion,Dark Blue,GcD-9414
+62cb3aa4-dd18-4495-bf7f-b962140baebe,6,3,X5,Midnight Black,FEe-7872
+7c8edda9-ae04-43f3-a764-7c911eb7fc86,5,2,Sentra,Gray,yEz-4212
+eba5a54e-e12d-4beb-b9d9-af86f0fce583,5,3,Maxima,Silver,kCy-2150
+f35141ab-4fbe-496e-a3ce-f6c0fde0a767,7,2,E-Class,Blue,vwq-8676
+79ac89d4-6917-47da-8a8d-3b569b8b6a76,5,1,Altima,Silver,pyz-0921
+acde76f8-1a4d-4130-a097-5bcebb64d7b5,6,1,X3,Blue,Uup-8580
+5d827712-83a1-480f-a7fb-352af757b6db,7,1,C-Class,White,qWc-6743
+100b3e78-e9b1-4015-a598-0be28539d656,6,3,3 Series,White,ZNj-3053
+46c68321-bd19-49f5-a395-70c513ede4da,7,5,GLC,Pearl White,jNN-4426
+7695ee64-3627-4b57-8769-d543b8eb7fa1,2,3,Pilot,Black,Rwb-0498
+94808fd8-dae4-4ff3-880d-5f7d4d542ad2,6,3,X3,Blue,QEJ-3452
+bcc9f0ac-3b00-4a15-84c1-c24c221d9ef5,3,2,Escape,Black,OxP-2044
+3982ba40-c7a8-4614-a4e5-def99158f18c,7,4,C-Class,Deep Red,AjX-8953
+81925984-3f77-4428-9125-055c9bfd222c,5,2,Sentra,Pearl White,Jsl-0680
+9074a65c-85aa-4248-98d3-f23929bf89b3,6,4,X5,Pearl White,pqB-0251
+c9bf53e8-00a6-4911-9f91-f8adeb94a106,1,2,Highlander,Blue,WmX-4934
+465bf64e-51c5-4650-a5f6-61a276db637c,6,3,7 Series,Blue,OxL-6292
+2574a058-2aef-462d-bd33-dd80c923a5fa,7,3,E-Class,Red,wht-3912
+a3a2405e-ad2b-4ad5-86fb-03815e5fb3da,4,4,Equinox,Blue,YHv-6332
+3eff8e11-5b17-4172-8353-dbce13faec08,2,1,Accord,Red,uHL-1824
+e3707ec7-6a0d-4fa2-85b8-548c20c896b1,5,4,Maxima,White,mok-3212
+4240951d-3ca0-4d6f-ac86-02ca6e45f9ee,2,2,HR-V,White,tyL-6020
+3e53b6d6-00ce-4eaa-8de9-e60cf57c1a91,7,3,GLC,Midnight Black,EZk-4249
+1578ab56-3dc9-41f9-aa2d-454f712b99d3,7,4,GLE,Silver,Hqw-6571
+a43d6db0-c779-47d4-81fc-4376def389a6,1,3,Corolla,Midnight Black,dbk-9664
+28a5f533-4e9d-4e45-9ae8-461d0f9ee476,6,5,X5,Deep Red,EaV-3152
+cc643824-5f0f-44e2-9689-b2720642977b,2,4,HR-V,White,Ccd-7095
+2ea0b0ee-a3be-45f9-9bb1-cdf496f86818,5,2,Pathfinder,Pearl White,IgB-6893
+cc65d0b9-c9be-4546-b498-6c508c1a8220,2,1,CR-V,Blue,YCW-7896
+a8504c69-7a2e-4f4f-8be0-5a48fee9da4a,5,5,Sentra,Black,YZB-6398
+6966caea-de05-446f-8f42-337947fe3bc3,4,2,Malibu,Midnight Black,lef-3113
+f088ae44-d636-4420-bc03-ded277169faa,7,2,GLE,Deep Red,oMa-8605
+0de007d2-9bb3-49a5-90ec-ebc4ecce037a,7,3,C-Class,Red,Dgz-3208
+b231a91d-3aaf-4548-b666-9d40378d443b,2,2,Civic,Glacier White,KxY-7789
+45d363f3-c525-43a6-b198-8b46909c082c,7,1,C-Class,Silver,ENe-7386
+c9cd1209-1461-44fa-89bf-ea77208d1d25,3,3,Edge,Deep Red,wdn-7521
+1bae47ec-d424-45b0-940d-a949a561f82e,2,4,CR-V,White,foX-3811
+962f8aed-507c-4b2d-98cd-4b4f3310636a,1,1,Camry,Midnight Black,DFc-6570
+a2b7f994-c4a5-4ab8-bd47-2dfbf0610269,5,3,Sentra,Glacier White,ziJ-5795
+8fe7d5fa-928c-4137-8c4f-455f52ebaded,2,2,HR-V,Gray,xrT-8124
+646d48d1-6fbd-4e44-a6ca-9f0ec95fd667,4,2,Malibu,Black,IJr-2964
+6c681afe-d790-4bdf-8a3c-7be8eeb77af1,5,3,Rogue,Gray,TBs-0892
+dfa1f717-28e8-4aa6-aacf-fff6f3b0e9a9,4,5,Silverado,Pearl White,XOx-9444
+38474229-2463-45ec-85bf-596af8f535ce,1,4,Corolla,Gray,RIR-9269
+ccc3a182-3ec2-41cc-a33e-b5fdcd50350c,5,4,Pathfinder,Pearl White,Tve-8743
+586ee671-059f-4238-906e-276f6087c767,3,1,Edge,Silver,JYr-4464
+38af422f-20ff-497d-9c63-7730e6aef9e6,2,3,CR-V,Deep Red,xLF-9076
+44ba9b17-141d-4535-ba82-3bfa56394f53,1,1,RAV4,Blue,ZOs-4607
+3536a205-fb69-4172-82ef-c14e2e520066,4,1,Silverado,Pearl White,ahG-7817
+b636e9ec-b72d-4b05-810c-bc63d112aac8,4,5,Suburban,Glacier White,NQY-0783
+4fe60edb-23e4-4f98-82bc-67a7bc963508,1,5,Prius,Silver,Hiy-2673
+976905dc-0a3b-44de-a667-9a253161daab,1,1,RAV4,Pearl White,Kit-2280
+a1299ff6-2647-40d1-ba2d-2995d2b983d4,3,4,Escape,Gray,YAr-5748
+ca62f319-8673-40a4-9c4a-6899d6301c92,7,2,GLC,Dark Blue,nEF-9288
+fc4c6e2a-cf85-4022-bc6d-174b5a949802,2,1,Civic,Red,gSq-8576
+f161ed80-ccc8-4ee4-939a-cdd9ed0b8b06,4,5,Equinox,White,bJC-3810
+353305f2-8869-4c45-a814-8043ad327882,3,1,Fusion,Black,XBQ-9280
+6dc29e78-b5b7-4b18-863f-33fcf4f238bf,6,2,7 Series,Blue,mvl-9686
+366c6a21-c9f6-44e2-98bf-6563f1ed4d6e,6,4,3 Series,Midnight Black,OvO-9499
+d0fca045-9c72-407c-af8d-7b5dcb76c8fd,6,5,X5,Red,DcV-3892
+3825199c-fc3f-4598-b65a-facd2d92d4b0,4,3,Tahoe,Deep Red,VsQ-6092
+fccb8223-040e-4039-8197-2fd483b6b514,4,5,Malibu,Blue,glu-9573
+1385a1e7-2ee9-47a3-b9f8-e595a1dc96fc,5,5,Sentra,Gray,dfm-0863
+60bf7705-3063-47dd-89a6-36da07a8faa8,6,3,7 Series,Blue,lib-4953
+8cb8c2f6-75a7-482a-8fd3-4b67cf75a1f9,3,1,Explorer,Silver,kwp-9623
+42467e9a-3be9-4b73-b46f-29edbc6365c1,1,5,Camry,Midnight Black,wCc-7884
+cba080fe-94d1-4163-ad9b-ae7be12f81d0,6,3,X3,Gray,gkI-4535
+649d2ae9-bee2-4246-8600-ca4e3c5da96f,1,3,Highlander,Glacier White,WFR-3513
+cea1d499-10a5-473b-bfb2-5f0fb7b1d95b,3,4,Mustang Mach-E,Glacier White,yVs-3199
+1ecceb17-5aa9-43f1-a981-c60d1116e93d,7,2,C-Class,Deep Red,aAF-7148
+d5fc9ba2-bc27-4545-8aeb-7fcdfc9f70b0,5,4,Sentra,Red,VrH-6933
+0eaf2211-137f-46d7-9793-e4a468221dde,5,5,Pathfinder,Deep Red,mNt-3011
+abb0d42b-0fb3-475e-88a0-b4542cf28a4c,4,5,Silverado,Gray,UdA-3735
+2f1370b6-67b5-4520-9cbf-81a20c42a940,2,3,Accord,Dark Blue,RZg-8642
+73046956-af23-4227-ba8b-1019e6cb7a9d,3,3,Edge,White,IgB-2459
+82a2f959-1143-40df-bf7f-a16b38243573,6,2,X5,Midnight Black,XkQ-1512
+78078281-1211-41ea-bcc4-69ba5d1c4b03,5,1,Pathfinder,Dark Blue,lMN-7050
+0236f23e-40d1-424c-8d0f-85fe6491f1ca,4,2,Malibu,Blue,lhb-1983
+c7f35d0b-d791-4ced-a023-e7cc5a51402e,1,3,Camry,Glacier White,hJe-0294
+3967b2ba-6b97-4756-9f5d-a5fcf06f37d5,2,1,Pilot,Deep Red,GvD-6103
+7e50dbf2-3605-4365-889f-fb36cf26a4f7,6,4,3 Series,Dark Blue,cyY-7032
+14aacf26-fcf5-40eb-9ab0-708d4d0d511c,3,2,Mustang Mach-E,Silver,KBX-1734
+c3940e6b-3507-477e-b523-915ec8b0b447,2,5,Pilot,Blue,kTh-7200
+136bb45b-01fb-4992-960a-2b55efafa416,7,2,GLC,Pearl White,wSo-7187
+939964d8-56ef-48d3-a6bf-3de56266cfcb,2,2,HR-V,Black,MhR-7072

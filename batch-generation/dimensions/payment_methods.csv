@@ -1,0 +1,5 @@
+payment_method_id,payment_method,is_card,requires_auth
+1,Credit Card,True,True
+2,Debit Card,True,True
+3,Digital Wallet,False,False
+4,Cash,False,False

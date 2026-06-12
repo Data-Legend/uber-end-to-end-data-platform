@@ -1,0 +1,1 @@
+{"event_id": "190e58dc-fe56-4c0a-ab18-7d3d103ac358", "event_type": "ride_started", "event_timestamp": "2026-05-09T04:21:28.497609", "ride_id": "0331a21a-a6c9-4e28-a722-3888f7f2427a", "driver_id": "45d541c0-49e9-4a53-ad8d-616cf093ca32", "pickup_timestamp": "2026-05-09T04:21:28.497609", "ride_status_id": 1}
